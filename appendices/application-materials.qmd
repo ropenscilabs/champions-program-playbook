@@ -1,0 +1,32 @@
+# Application materials {#sec-app-application}
+
+Forms, questions and FAQs that applicants use. The process is described in @sec-recruitment.
+
+## Champions application {#sec-tpl-champions-application}
+
+*Used in:* @sec-recruitment.
+
+-   [Champions Airtable application form](https://airtable.com/shrAsYlSXU0coJ5Ld). This form is closed if we don't have an open call for applications.
+
+-   Champions application questions in [English](https://ropensci.org/champions/files/champions_template/) and [Spanish](https://ropensci.org/champions/files/champions_template_es/).
+
+-   [Frequently Asked Question (FAQs) for Champions](https://ropensci.org/champions/programdetails_2023/#frequently-asked-questions)[^1]
+
+[^1]: After the first year of applications, we created FAQs which helped people get responses to typical queries more quickly.
+
+## Mentor application {#sec-tpl-mentor-application}
+
+*Used in:* @sec-recruitment.
+
+-   Mentors Airtable application form *(clean template to be added)*. This form is closed if we don't have an open call for applications.
+
+-   Mentor application questions in English *(clean template to be added)* and Spanish *(clean template to be added)*.
+
+-  Frequently Asked Questions for Mentors *(clean template to be added)*[^1]
+
+::: callout-warning
+## To do
+- Add a clean copy of the mentor application form (list of questions and fields), in English and Spanish.
+- Add the mentor FAQs.
+- Add the first mentor application form template (2022-23) only if it is still useful.
+:::

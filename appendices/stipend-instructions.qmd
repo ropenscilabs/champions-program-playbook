@@ -1,0 +1,45 @@
+# Stipend payment instructions {#sec-app-stipend}
+
+*Used in:* @sec-administration. The program manager sends these instructions to every Champion. Fill in the amount and the grant name for each cohort.
+
+## Instructions for receiving the stipend {#sec-tpl-stipend-instructions}
+
+1.  Champions must submit an **Invoice** with the following information:
+
+    -   Champions name, address, and email address
+
+    -   Address the invoice to *NumFOCUS, Inc., PO Box 90596, Austin, TX 78709*
+
+    -   The current date
+
+    -   Invoice number
+
+    -   Description: *"rOpenSci Champions Program stipend"*
+
+    -   Amount: *[stipend amount] USD*
+
+2.  Send the payment request using NUMFocus form.
+
+    -   The form will request your bank account information or *PayPal* account.
+
+    -   In *Project Name* choose *rOpenSci*.
+
+    -   In specific grant write *[grant name]*
+
+    -   In *Item/Work Description* write *rOpenSci Champions Program Fellowship*
+
+    -   Upload your invoice in PDF format.
+
+        ::: callout-note
+        Each Champion will need to fill out a W form for US taxes. There are different forms to fill out according to Champion's status as a US Citizen.
+        :::
+
+3.  Payment is issued within 30 days after approval by project leaders.
+
+    ::: callout-important
+    ## Know issues
+
+    -   The information on the name holder in the bank account must be the same as in the payment request form.
+    -   PayPal can apply fees to the payment.
+    -   Countries have different regulations and processes about payments in a foreign currency. Each champion must know their country's details in order to get pay.
+    :::

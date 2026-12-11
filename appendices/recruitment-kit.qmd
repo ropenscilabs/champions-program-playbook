@@ -1,0 +1,230 @@
+# Recruitment communication kit {#sec-app-recruitment}
+
+Examples and lists used to announce the open call. The communication plan is described in @sec-recruitment.
+
+## Announcement blog posts {#sec-tpl-rec-blog}
+
+*Used in:* @sec-recruitment.
+
+-   Announcing the open call for Champions 2022-2023 ([English](https://ropensci.org/blog/2022/09/22/launch-champions-program/), [Spanish](https://ropensci.org/blog/2022/09/22/launch-champions-program-es/))
+-  Announcing the open call for Mentors 2022-2023 ([English](https://ropensci.org/blog/2022/10/20/mentors-champions-program/))
+-   Announcing the open call for Champions and mentors 2023-2024 ([English](https://ropensci.org/blog/2023/07/14/call-champions-program/), [Spanish](https://ropensci.org/es/blog/2023/07/14/launch-champions-program-es/))
+
+::: callout-warning
+## To do
+- Add open call for the last cohorts (2025-2026 y 2026-2027)
+:::
+
+## Newsletter announcements {#sec-tpl-rec-newsletter}
+
+*Used in:* @sec-recruitment.
+
+- [September 2022](https://ropensci.org/blog/2022/09/23/ropensci-news-digest-september-2022/#we-are-thrilled-to-launch-our-champions-program)
+- [October 2022](https://ropensci.org/blog/2022/10/21/ropensci-news-digest-october-2022/#ropensci-champions-program-call-for-champions-and-call-for-mentors)
+- [July 2023](https://ropensci.org/blog/2023/07/21/news-july-2023/#open-call-for-ropensci-champions-program-applications)
+- [August 2023](https://ropensci.org/blog/2023/08/25/news-august-2023/#open-call-for-ropensci-champions-program-applications)
+
+::: callout-warning
+## To do
+- Add exmaples for the last cohorts (2025-2026 y 2026-2027)
+:::
+
+## Social media posts {#sec-tpl-rec-social}
+
+*Used in:* @sec-recruitment.
+
+![Announcement of the Champions Program and Reminder of the last day for send the application](images/social-media-examples-1.jpg)
+
+We also shared and boosted posts by former mentors and Champions spreading the word about the call
+
+<div style = "text-align: center">
+<iframe src="https://fosstodon.org/@Drmowinckels/110887359753029105/embed" class="mastodon-embed" style="max-width: 100%; border: 0" width="400" allowfullscreen="allowfullscreen"></iframe><script src="https://fosstodon.org/embed.js" async="async"></script>
+</div>
+
+Post in Portuguese, Spanish and English sharing the open call for the second cohort:
+
+<div style="text-align: center">
+<iframe src="https://hachyderm.io/@rOpenSci/110941222050340164/embed" width="400" allowfullscreen="allowfullscreen" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms"></iframe>
+
+<iframe src="https://hachyderm.io/@rOpenSci/110889507639370269/embed" width="400" allowfullscreen="allowfullscreen" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms"></iframe>
+
+<iframe src="https://hachyderm.io/@rOpenSci/110889472496549500/embed" width="400" allowfullscreen="allowfullscreen" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms"></iframe>
+</div>
+
+![Post with important dates and a community partner post sharing the second cohort call](images/social-media-examples-2.jpg)
+
+## Presentation slides {#sec-tpl-rec-slides}
+
+*Used in:* @sec-recruitment.
+
+- [English Slides](https://docs.google.com/presentation/d/1Bah05iiIFM4lgOmqSAFNP8dZAfn3LXgoTjlIBxQg5nw/edit?usp=sharing) - Abuja RUG 2022-2023 ([Recording](https://ropensci.org/events/abuja-2022/))
+- [Spanish Slides](https://docs.google.com/presentation/d/1amYxhEIUTUsulOsrJezqjwW4On6ftw-S9Ozbxv-NFaI/edit?usp=sharing) - RenBaires RUG 2022-2023([Recording](https://ropensci.org/events/renbaires-2022/))
+- [Spanish Slides](https://rocp2324.netlify.app) - R-Ladies Buenos Aires and R-Ladies Santa Rosa 2023-2024 ([Recording](https://vimeo.com/854320485))
+
+
+::: callout-warning
+## To do
+- Add more examples for the last cohorts (2025-2026 y 2026-2027)
+:::
+
+## Communities where we share the call {#sec-tpl-rec-communities}
+
+*Used in:* @sec-recruitment.. The same list is tracked as issues in the cohort GitHub project (@sec-app-scripts).
+
+This is an example of Slack work spaces were we share about the Champions Program 2022-2023 cohort:
+
+-   AsiaR
+-   CS&S
+-   CSCCE
+-   CSV Conf
+-   CZI
+-   French Speaking R Slack
+-   GitHub Partners
+-   LatinR (Spanish, Portuguese and English)
+-   Life Science Trainers
+-   MiR
+-   Notebooks Now!
+-   NumFOCUS
+-   Open Science Community Saudi Arabia
+-   R User Groups Organizers
+-   R-Contributors
+-   R-Forwards
+-   R-Ladies Community (English, Spanish)
+-   R-Ladies Organizers (English, Spanish)
+-   R-Ladies Remote
+-   RConsortium
+-   ReproHack
+-   rOpenSci
+-   RSE
+-   RStudio Certified Instructor
+-   The Carpentries (English, Spanish)
+-   The Turing Way
+-   useR! 2021 Conf
+-   useR! 2022 Conf
+-   Women+ in Geospatial
+
+## Slack message {#sec-tpl-rec-slack}
+
+*Used in:* @sec-recruitment.
+
+> Hi Community !! :wave: :mega: At rOpenSci we are thrilled to launch our Champions Program!
+>
+> The rOpenSci Champions Program is part of a series of activities and projects we are carrying out to ensure our research software serves everyone in our communities. That is why this program focuses on people who belong to groups that are historically and systematically excluded from the open software and research software communities and who are interested in contributing to rOpenSci and the broader open source and research software communities.
+>
+> If you are selected as a Champion, over the course of a year you will develop a project, get training, and be mentored. You will also receive a small stipend.
+>
+> :calendar: You can apply until November 7, 2022 using a form. You can read more details in this blog post.
+>
+> And, of course, you can contact me if you have any questions. :slightly_smiling_face:
+>
+> Please share widely with people who may be interested. Thank you! :pray:
+
+## Mastodon posts {#sec-tpl-rec-mastodon}
+
+*Used in:* @sec-recruitment.
+
+-   First post on Monday:
+
+    > 📢 We are thrilled to launch the rOpenSci Champions Program pilot!
+    >
+    > Champions programs aim to identify, recognize & reward emerging leaders within a community.
+    >
+    > Info on eligibility, timeline, curriculum, application process, etc. is on <https://ropensci.org/blog/2022/09/22/launch-champions-program/> 
+    >
+    > Apply by Nov 7!
+    
+    > 📢 Estamos felices de lanzar el programa piloto rOpenSci Champions.
+    >
+    > Tenemos como objetivo identificar, reconocer y premiar a líderes emergentes dentro de la comunidad.
+    >
+    > Info sobre elegibilidad, agenda, curriculum, aplicación en https://ropensci.org/blog/2022/09/22/launch-champions-program-es/
+    >
+    > Aplica antes de Nov, 7!
+
+-   Second Post, Tuesday (morning)
+
+    > rOpenSci Champions Program is for people from systematically excluded groups interested in contributing to rOpenSci and the broader open source and open science communities.
+    >
+    > \+ Info (eligibility, timeline, curriculum, application) https://ropensci.org/champions/
+
+    > El Programa de Campeonas/es de rOpenSci está dirigido a personas de grupos sistemáticamente excluidos interesadas en contribuir a rOpenSci y a las comunidades de código y ciencia abierta.
+    >
+    > \+ Info (elegibilidad, calendario, cursos, como aplicar) https://ropensci.org/champions/
+
+-   Third Post, Tuesday (afternoon)
+
+    > Champions Program Eligibility
+    >
+    > \* Identify as a member of a systematically excluded groups
+    >
+    > \* Anywhere in the world
+    >
+    > \* Know how to develop using R
+    >
+    > \* Solid idea for developing an R package or
+    >
+    > \* Have your pkg peer-reviewed or
+    >
+    > \* Become a reviewer for us
+    >
+    > Apply now!
+    >
+    > https://ropensci.org/champions/
+
+-   Fourth post, Wednesday (morning)
+
+    > We have developed a 12-month-long program, including cohort-based training, project development, and personal mentorship.
+    >
+    > After training, Champions will develop their project:
+    >
+    > \* create a new pkg, or
+    >
+    > \* peer-review their pkg, or
+    >
+    > \* be a reviewer
+    >
+    > +info: https://ropensci.org/blog/2022/09/22/launch-champions-program/
+
+-   Fifth post, Wednesday (afternoon)
+
+    > Champions will be trained in:\
+    >
+    > -   Plan & facilitate engaging & inclusive workshops to support participants’ success,
+    >
+    > -   Channels for contributing to rOpenSci and R projects, and
+    >
+    > -   Technical skills in software development & review.
+    >
+    > \+ info: https://ropensci.org/champions/
+
+## Application support events {#sec-tpl-rec-events}
+
+*Used in:* @sec-recruitment.
+
+Community Calls:
+
+- [2022-2023 Community Call](https://ropensci.org/commcalls/oct2022-champions/)
+- [2023-2024 Community Call](https://ropensci.org/commcalls/july2023-championprogram/)
+
+::: callout-warning
+## To do
+- Add the comm calls for the last cohorts (2025-2026 y 2026-2027)
+:::
+
+Application clinics:
+
+- 2022-2023 Champions Program Application Clinic *(clean template to be added)*
+- [2023-2024 Champions Program Application Clinic #1](https://ropensci.org/events/coworking-2023-08-17/)
+- [2023-2024 Champions Program Application Clinic #2](https://ropensci.org/events/coworking-2023-08-23/)
+
+::: callout-warning
+## To do
+- Add aplication clinics for the last cohorts (2025-2026 y 2026-2027)
+:::
+
+::: callout-warning
+## To do
+- Add a clean list and draft text for the communication channels (it was an internal document for the 2022-23 call).
+- Add a template for the personal invitation email.
+- Add the champions and mentors testimonials as videos.
+:::

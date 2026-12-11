@@ -1,0 +1,80 @@
+# Training session kit {#sec-app-training}
+
+Checklist and materials for each training session described in @sec-training. The content of each workshop is in the [Champions curriculum](https://champions-curriculum.ropensci.org).
+
+## Session checklist {#sec-tpl-session-checklist}
+
+*Used in:* @sec-training.
+
+There is a check list of task to fo for each training session.
+
+* **One day before the training session**: 
+
+1. Use the template (@sec-tpl-session-notes) to create the collaborative note taking document. Remember to check with Champions if the tool is accessible for them. 
+
+2. Send and email and post a message on the Slack channel with a reminder of the training.  Include the link to the zoom meeting and the session material.
+
+* **Before the start of the training session**:
+
+3.  One hour before the training session send and email and post a message on the private Slack channel using the [at]channel tag with a reminder of the training.  Include the link to the zoom meeting and the session material.
+
+4. Start the meeting between 10 and 15 minutes early.
+
+5. When the instructor join, give co-host permission. Check audio, video and screen sharing. Check access to the document and link to the materials. 
+
+* **During the training session**:
+
+6. Remove the waiting room and allow all participants to join.
+
+7. Welcome the attendees and mention we will record the session.  Start the recording. All the material is only shared with the cohort. 
+
+8. Mention the Code of Conduct and share the link to the text, share the link to the collaborative note taking doc, introduce the instructor and pass the lead of the session to them.
+
+9. Share on the chat the links to the collaborative note taking document (when new people join, before to go to breakout rooms, when people ask for the link).
+
+10. Manage the breakout rooms.
+
+11. Share the anonymous feedback survey (last 5 minutes) for people to fill before they leave.
+
+* **After the training**
+
+12. Check the feedback survey and decide what can be improve for the next session.
+
+13. When the video recording is ready, share it. You can share in different ways: create a folder for the session in the Google drive for the cohort and upload all the necessary files.  Edit the video if necessary, and summary the content with timestamp.
+
+14. Then send the email and post the message in Slack sharing the following materials:
+
+  - Slides.
+  - Video.
+  - Video summary with timestamp (this is generated with Zoom tools).
+  - Automatic Subtitles. 
+  - Chat.
+  - Transcript.
+  - Shared notes.
+  - Link to Feedback Survey.
+  
+
+::: callout-note
+Video summary with timestamp, automatic subtitles, transcript and chat are tools to increase the accessibility of the material. 
+
+The summary with timestamps was also a request from Champions of the first cohort to check the material without the need to watch all the video.  
+:::
+
+## Collaborative notes template {#sec-tpl-session-notes}
+
+*Used in:* @sec-training.
+
+::: callout-warning
+## To do
+- Add the collaborative note-taking template (also usable in pad.riseup.net).
+:::
+
+## Session feedback survey {#sec-tpl-session-feedback}
+
+*Used in:* @sec-training.
+
+::: callout-warning
+## To do
+- Add the questions of the anonymous survey shared at the end of each session (what you liked most, what you liked least, rating from 1 to 5).
+- Add the reminder emails and Slack messages sent the day before and one hour before each session.
+:::

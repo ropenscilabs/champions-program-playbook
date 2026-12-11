@@ -1,0 +1,32 @@
+# Evaluation instruments {#sec-app-evaluation}
+
+Instruments for the evaluation described in @sec-evaluation.
+
+## Exit survey {#sec-tpl-exit-survey}
+
+::: callout-warning
+## To do
+- Add the questions of the anonymous exit survey for Champions and mentors.
+:::
+
+## Interview guide for Champions {#sec-tpl-interview}
+
+::: callout-warning
+## To do
+- Add the guide for the one-to-one interviews with Champions.
+:::
+
+## Focus group guide for mentors {#sec-tpl-focus-group}
+
+::: callout-warning
+## To do
+- Add the guide for the mentors focus group.
+- Add the guide for the one-to-one interviews with mentors.
+:::
+
+## Follow-up at 12 and 24 months {#sec-tpl-follow-up}
+
+::: callout-warning
+## To do
+- Add the follow-up questions sent 12 and 24 months after the end of the program.
+:::
