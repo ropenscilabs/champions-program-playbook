@@ -30,20 +30,20 @@ Potential Champions Program applicants are encouraged to attend an optional Comm
 
 ::: callout-note
 ## Internal Documents
-The first [Champions Application form template](https://docs.google.com/document/d/18V38IdipJXNL8w714Xdoj8XHd9j-mr8aDQl0TqOIAEg/edit#heading=h.d3uqayuakf9e) for the 2022-23 application call.
+
 :::
 
 ### Mentor application materials
 
--   [Mentors Airtable application form](https://airtable.com/shrlrLdQbb4wphosK). This form is closed if we don't have an open call for applications.
+-   [Mentors Airtable application form](). This form is closed if we don't have an open call for applications.
 
--   Mentor application questions in [English](https://ropensci.org/champions/files/mentors_champions_template/) and [Spanish](https://ropensci.org/champions/files/mentors_champions_template_es/).
+-   Mentor application questions in [English]() and [Spanish]().
 
--  [Frequently Asked Questions for Mentors](https://ropensci.org/champions/programdetailsmentors_2023/#frequently-asked-questions)[^1]
+-  [Frequently Asked Questions for Mentors]()[^1]
 
 ::: callout-note
 ### Internal Documents
-The first [Mentors Application form template](https://docs.google.com/document/d/1HdyQW-xIbj21UxjEEKl9-XDyaDXjtNqbnu-MBhk1ejA/) for the 2022-23 application call.
+The first [Mentors Application form template]() for the 2022-23 application call.
 :::
 
 ## Communications plan {#sec-comm-plan-recruitment}
@@ -54,7 +54,7 @@ Before beginning, decide which languages the recruitment materials will be trans
 
 ::: callout-note
 ### Internal Documents
-The materials outlined below are saved in the Google Drive folder: [2. Communications plan](https://drive.google.com/drive/folders/1UlW185xJI3NQ1soPnu4GhwvaMd85W1aD).
+The materials outlined below are saved in the Google Drive folder: [2. Communications plan]().
 :::
 
 ### Update program web pages
@@ -69,14 +69,6 @@ The [Champions Program webpage](https://ropensci.org/champions/): present the in
 
 -   Application timelines (example from the 2023-2024 call):
 
-    **2023-2024 Application timeline**
-
-    | Date        | Event                                                                                                                                                        |
-    |-------------------|-----------------------------------------------------|
-    | Jul 14      | Call for Champions and Mentor Applications opens 🎉                                                                                                          |
-    | Jul 25      | \[OPTIONAL\] Community Call - Learn from other Mentors and Champions and get tips for submitting your application                                            |
-    | Aug 17 & 23 | \[OPTIONAL\] Coworking Champions Application Clinics in different timezones (Aug 17 and Aug 23): receive help with your application to the Champions Program |
-    | Sep 4       | Call for applications closes                                                                                                                                 |
 
 -   Training materials.
 
@@ -294,7 +286,7 @@ This is an example of Slack work spaces were we share about the Champions Progra
 
 ::: callout-note
 ### Internal Documents
-List and draft text for the 2022-23 program for [Communications channels](https://docs.google.com/document/d/1tqtvKjCIsiDixVdxRU2GEI9hIdiRXc_ocZhptJYZ9Ws/edit).
+List and draft text for the 2022-23 program for [Communications channels]().
 :::
 
 ### Host application support activities
@@ -346,7 +338,7 @@ The reviewers should consider all their assigned applications using the screenin
 
 In a slack private direct message group, the team discusses any doubts during the review. The doubts may be related to the rubric, to details in the application, etc
 
--   [rOpenSci Champions Mentors rubric template](https://docs.google.com/spreadsheets/d/10nEclohvEKZNyma7tz1ztvkJOz4gERZGfuahGWNp1mE/edit?usp=sharing).
+-   [rOpenSci Champions Mentors rubric template]().
 
 ### Step 4: Meeting to discuss mentors applicants and final selection (1 week)
 
@@ -376,7 +368,7 @@ In a slack private channel, the team discusses any doubts during the review. The
 
 The team should take care to write substantive feedback as we attempt to provide each applicant with feedback that may be helpful to them in the future.
 
--   [*rOpenSci Champions screening rubric template*](https://docs.google.com/spreadsheets/d/1ZySOzrMSYq6OlMgWpYOBZedO9FVkOsPe_e-lqcUYQyQ/edit?usp=sharing)
+-   [*rOpenSci Champions screening rubric template*]()
 
 ::: callout-tip
 The full application is provide in the spreadsheet, but that format can be hard to read. We also provide a document in PDF format of each application when reviewers requested. 
@@ -421,7 +413,7 @@ When the review takes longer than planned, we inform the applicants the status o
 
 ::: callout-note
 ## Internal Documents
-[Google doc with templates for acceptance - rejection for Champions and mentors](https://docs.google.com/document/d/1mB6_Fdn16XMkh4ORN7bZMSRtiGnvl_iZWNeEzQIZ6Iw/edit#heading=h.wskca8x07uq9).
+[Google doc with templates for acceptance - rejection for Champions and mentors]().
 :::
 
 
