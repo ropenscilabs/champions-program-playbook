@@ -312,7 +312,7 @@ For the first community call, you can invite people from other Champions and amb
 rOpenSci has 2-hour monthly coworking sessions organized in different time zones each time.
 We organize extra coworking sessions specifically as a space for people to come and work on their applications together in real time, where they will have the chance to review their proposals and to ask questions about the program.
 
-- [2022-2023 Champions Program Application Clinic](https://docs.google.com/document/u/0/d/1axO9nP4uFBY1GH5AZU-BTmINl3_V4m9RKCHmHy5aYyo/edit)
+- [2022-2023 Champions Program Application Clinic]()
 - [2023-2024 Champions Program Application Clinic #1](https://ropensci.org/events/coworking-2023-08-17/)
 - [2023-2024 Champions Program Application Clinic #2](https://ropensci.org/events/coworking-2023-08-23/)
 
