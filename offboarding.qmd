@@ -54,13 +54,6 @@ The program manager emails the Instructions for receiving payment for your fello
 
 The very last full cohort and mentor meeting provides an opportunity for Champions to reflect on their projects and progress, offer thanks to each other and their mentors, and talk about next steps.
 
-::: callout-note
-## Virtual Notes
-
-These are the [virtual notes](https://docs.google.com/document/d/14uVy79h7F-qiqJbqjnFNxfRyaCldbhsgbQxZcaCyhxI/edit#heading=h.nt54rmdn6k7z) from the 2022-2023 final meetings. 
-
-Only accessible for rOpenSci Champions Program Team and First cohort attendees.
-:::
 
 The meeting is mandatory for Champions but optional for mentors. The agenda for the meeting is:
 
