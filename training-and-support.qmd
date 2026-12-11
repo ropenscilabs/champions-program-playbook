@@ -113,13 +113,7 @@ Video summary with timestamp, automatic subtitles, transcript and chat are tools
 The summary with timestamps was also a request from Champions of the first cohort to check the material without the need to watch all the video.  
 :::
 
-#### Invitation mail template
 
-> “Dear Champions and Mentors. This is the invitation to our next training session on [topic]
-> 
-[Name of the instructor] will be our speaker. [Name of the instructor] is [short bio].
->
-> This training is open to all. It is especially important for Champions who are going to send a package for review or are going to become a reviewer. It is optional for mentors.”
 
 ## Post-training programming
 
