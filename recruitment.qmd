@@ -6,6 +6,11 @@ The recruitment process for Champions and mentors should begin at least four mon
 
 Each call receives many applications (for example, 98 Champions and 28 mentor applications in 2023), so this process can take a significant amount of time. The numbers for every cohort are in @sec-evolution.
 
+::: callout-warning
+## To do
+- Change the map for the full data application for all the cohorts.
+:::
+
 ![](images/applications-map.jpg){fig-alt="World map with a colored scales representing the number of applications. America is almost all colored with the maximun number of applications, followed by Europe, Oceania, Africa and Asia."}
 
 To ensure a broad range of applications from people across the world, we strive to offer information about the program in different languages. Applications are written in the working language of the cohort: English for the first two cohorts and Spanish for the Latin American cohorts.
@@ -20,6 +25,15 @@ Potential Champions Program applicants are encouraged to attend an optional Comm
 
 Application materials for Champions and mentors (forms, questions and FAQs) are in @sec-app-application.
 
+### Eligibility rules and priority topics
+
+Some rules come up often in questions from applicants. State them clearly in the call and in the FAQs (@sec-tpl-faq):
+
+-   **Individual applications only.** People cannot apply as a team. One person applies, and team members who do not contribute to the project need a note confirming team membership and permission.
+-   **One cohort as a Champion.** People who were Champions in a previous cohort cannot apply again as Champions, but they are encouraged to apply as mentors.
+
+**Priority topics depend on the funder.** Depending on who funds the cohort, the call can prioritize projects on different topics. For example, the 2026-2027 call prioritized projects related to health and biomedicine. Decide the priority topics during planning (@sec-planning), explain them in the call, and make clear in the rubric what they include and what they do not (@sec-rubric-design).
+
 ## Communications plan {#sec-comm-plan-recruitment}
 
 rOpenSci’s standard communication channels are used to spread the news about the Champions Program. There is a dedicated [webpage](https://ropensci.org/champions/), a blog post announcing the program, and accompanying communications to promote the opportunity on social media and various listservs. In addition, the community manager hosts a Community Call about the program. The community manager may also speak at events and meetings hosted by other organizations to ensure the broadest possible reach.
@@ -30,19 +44,24 @@ Before beginning, decide which languages the recruitment materials will be trans
 
 First, review the program webpage text and update as appropriate with new **key dates and application materials**.
 
-The [Champions Program webpage](https://ropensci.org/champions/): present the information about:
+The [Champions Program website](https://champions-program.ropensci.org) presents:
 
 -   General information like goals, format, and training.
 
--   Specifici information for [Champions](https://ropensci.org/champions/programdetails_2023/) and [mentors](https://ropensci.org/champions/programdetailsmentors_2023/) including eligibility criteria, benefits of taking part, expectations, timeline for the program, FAQs, and templates.
+-   Specific information for [Champions](https://champions-program.ropensci.org/champions/) and [mentors](https://champions-program.ropensci.org/mentors/): eligibility criteria, responsibilities, time commitment, stipend, benefits of taking part, timeline for the program, and how to apply.
 
--   Application timelines (example from the 2023-2024 call):
+-   [Frequently asked questions](https://champions-program.ropensci.org/resources/faq.html) (@sec-tpl-faq).
 
--   Training materials.
+-   Application timeline and key dates.
+
+-   Training materials, in the [Champions curriculum](https://champions-curriculum.ropensci.org).
 
 -   Events and blog posts about the Champions Program.
 
--   Once selected, a list of Champions and Mentors for each cohort.
+-   Once selected, a gallery with the Champions, mentors, projects and outreach activities of each cohort.
+
+Also update the [Champions Program page](https://ropensci.org/champions/) on the rOpenSci website, and remove the open call from both sites when it closes.
+
 
 ::: callout-tip
 When creating the website from scratch for a new program, it is important to carefully consider the program objectives, measures of success, format, target audience, and languages.

@@ -33,6 +33,24 @@ The selection durations add up the steps in @sec-selection. Each phase is a mile
 
 From the closing of the call, it took about 10 weeks to announce the mentors and about 15 weeks to announce the Champions.
 
+### Planned schedule for mentors
+
+The [mentors page](https://champions-program.ropensci.org/mentors/) of the 2026-2027 call planned 3 to 4 hours per month, from March 2026 to March 2027:
+
+| Planned for | Activity | Hours |
+|---|---|---|
+| March 2026 | Review, rank and select up to three projects to mentor | 2 |
+| March 2026 | Kick-off meeting | 1.5 |
+| April 2026 | Mentor training | 2 |
+| From May 2026 | Meeting with their Champion, once a month | 0.5 each |
+| May 2026 | Champions present their projects and receive feedback | 1.5 |
+| May to September 2026 | Connecting Champions with experts and resources | 0.5 |
+| August 2026 | Cohort meeting (optional) | 1.5 |
+| December 2026 | Reflections on the program | 1.5 |
+| March 2027 | End of the program, closing of the cohort and evaluation interview | 2 |
+
+The plan placed the selection and the kick-off in March 2026; mentors and Champions were announced in May and June. Leave room in the calendar for a selection that takes longer than planned, and keep applicants informed (@sec-tpl-selection-emails).
+
 Sources: [open call](https://ropensci.org/blog/2026/01/12/programchamps2026/), [news digest January 2026](https://ropensci.org/blog/2026/01/29/news-january-2026/), [news digest February 2026](https://www.r-bloggers.com/lang/tag/eoda-news), [mentors 2026](https://ropensci.org/blog/2026/05/06/mentors-2026/), [Champions 2026](https://ropensci.org/blog/2026/06/09/champions-2026/).
 
 ::: callout-warning
