@@ -1,0 +1,121 @@
+# Recruitment {#sec-recruitment}
+
+## Overview
+
+The recruitment process for Champions and mentors should begin at least four months before the program start date to ensure there is adequate time to promote the opportunity, review applications, and communicate with successful and unsuccessful applicants.
+
+Each call receives many applications (for example, 98 Champions and 28 mentor applications in 2023), so this process can take a significant amount of time. The numbers for every cohort are in @sec-evolution.
+
+![](images/applications-map.jpg){fig-alt="World map with a colored scales representing the number of applications. America is almost all colored with the maximun number of applications, followed by Europe, Oceania, Africa and Asia."}
+
+To ensure a broad range of applications from people across the world, we strive to offer information about the program in different languages. Applications are written in the working language of the cohort: English for the first two cohorts and Spanish for the Latin American cohorts.
+
+Below are details about the recruitment process for both Champions and mentors including the applications and the communications plan. The selection process is described in @sec-selection.
+
+## Applications
+
+The application process for both Champions and mentors is intentionally lightweight and consists of an Airtable form and accompanying list of questions that applicants can review prior to submission.
+
+Potential Champions Program applicants are encouraged to attend an optional Community Call to learn more about the program and the application process. They may also attend an optional coworking session to work on their applications together, and/or book a brief 15-minute meeting with the community manager to get feedback on their applications.
+
+Application materials for Champions and mentors (forms, questions and FAQs) are in @sec-app-application.
+
+## Communications plan {#sec-comm-plan-recruitment}
+
+rOpenSci’s standard communication channels are used to spread the news about the Champions Program. There is a dedicated [webpage](https://ropensci.org/champions/), a blog post announcing the program, and accompanying communications to promote the opportunity on social media and various listservs. In addition, the community manager hosts a Community Call about the program. The community manager may also speak at events and meetings hosted by other organizations to ensure the broadest possible reach.
+
+Before beginning, decide which languages the recruitment materials will be translated into and identify translators if necessary. Remember to consider all the materials that will need to be translated (blog posts, Community Call video captions, social media posts (Mastodon, LinkedIn, Slack), slides, and emails).
+
+### Update program web pages
+
+First, review the program webpage text and update as appropriate with new **key dates and application materials**.
+
+The [Champions Program webpage](https://ropensci.org/champions/): present the information about:
+
+-   General information like goals, format, and training.
+
+-   Specifici information for [Champions](https://ropensci.org/champions/programdetails_2023/) and [mentors](https://ropensci.org/champions/programdetailsmentors_2023/) including eligibility criteria, benefits of taking part, expectations, timeline for the program, FAQs, and templates.
+
+-   Application timelines (example from the 2023-2024 call):
+
+-   Training materials.
+
+-   Events and blog posts about the Champions Program.
+
+-   Once selected, a list of Champions and Mentors for each cohort.
+
+::: callout-tip
+When creating the website from scratch for a new program, it is important to carefully consider the program objectives, measures of success, format, target audience, and languages.
+This can be a large amount of work the first time. However, it will be much more straightforward for future cohorts.
+:::
+
+### Announcements
+
+Once the web pages have been updated, the community manager drafts text to announce the the opportunity. This includes announcements through blog posts, newsletters, and social media.
+If possible, these posts are translated into other languages and blog posts may be linked to in additional outreach efforts such as social media posts and newsletters.
+
+The program should be first announced on the rOpenSci blog, newsletter, Slack, and social media sites.
+
+Examples of blog posts, newsletter announcements and social media posts from previous calls are in @sec-tpl-rec-blog, @sec-tpl-rec-newsletter and @sec-tpl-rec-social.
+
+### Further promotion
+
+Once the program has been announced in rOpenSci-specific channels, 
+further promotion through rOpenSci and promotion on other mailing lists and/or Slack workspaces can begin. 
+
+#### Presentations
+
+To ensure a broad range of applicants it may be helpful to give short presentations about the program at events or meetings hosted by other organisations or communities.
+
+Update the timeline for the application, but also add material regarding the outcomes of the previous cohort, such as the type of projects and training topics.
+
+After a presentation, make sure to post the recordings on the rOpenSci Event Page.
+
+Example slides and recordings from previous presentations are in @sec-tpl-rec-slides.
+
+#### Personal emails
+It is also useful for the community manager to reach out individually to prospective mentors and Champions 
+and invite them to apply to the program.
+
+::: callout-tip
+Email messages were the best media for individual outreach. 
+In the message, it is important to include when and where the program manager knows the person and why they think they are a good fit for the Champions Program.
+
+Remember to provide a way for individuals to be removed from future communications about the Champions Program.
+:::
+
+#### Other communities
+
+We create checklists with all the social media, Slack workspaces, and mailing lists where we will share the open call of the Champions Program. 
+These checklists are created as an issue on GitHub (called [task list](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/about-task-lists)). 
+This issue helps to keep track of our dissemination task. 
+We also note in what language is best to do the communication in each space to create the content.
+
+The list of communities where we shared the call is in @sec-tpl-rec-communities.
+
+### Example Messages
+
+Example Slack and Mastodon messages are in @sec-tpl-rec-slack and @sec-tpl-rec-mastodon.
+
+### Host application support activities
+
+The community manager should plan two live sessions to support potential applicants: 1) a community call, and 2) a coworking session.
+
+#### Community Call
+
+The Community Call is a place where applicants can ask specific questions about the application process. 
+The call will involve former Champions and mentors sharing their experiences and providing advice on how to apply.
+
+Recordings of previous Community Calls are listed in @sec-tpl-rec-events.
+
+::: callout-tip
+## First Community Call
+
+For the first community call, you can invite people from other Champions and ambassador programs to share how these programs benefit participants and their communities.
+:::
+
+#### Coworking 
+rOpenSci has 2-hour monthly coworking sessions organized in different time zones each time.
+We organize extra coworking sessions specifically as a space for people to come and work on their applications together in real time, where they will have the chance to review their proposals and to ask questions about the program.
+
+Previous application clinics are listed in @sec-tpl-rec-events.

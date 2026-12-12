@@ -1,0 +1,26 @@
+# Planning a cohort {#sec-planning}
+
+Before the call opens, the team makes the decisions that shape the whole cohort. Most of them are hard to change once the call is public.
+
+## Decisions to make
+
+1. **Funding and stipends.** Confirm the budget and the stipends for Champions, mentors and instructors (@sec-administration).
+2. **Language and region.** Choose the working language and the regional focus of the cohort. The first two cohorts worked in English with applicants from anywhere; since 2025, cohorts work in Spanish with a focus on Latin America (@sec-evolution).
+3. **Translations.** Decide which materials will be translated and who will translate them: blog posts, captions of the Community Call video, social media posts, slides and emails (@sec-recruitment).
+4. **Number of places.** Decide how many Champions and mentors the cohort will have. Cohorts have had between 9 and 11 of each.
+5. **Calendar.** Set the key dates of the call, the selection and the program (@sec-calendar).
+6. **Curriculum and instructors.** Review which workshops to offer, update the [Champions curriculum](https://champions-curriculum.ropensci.org) and confirm the instructors and their contracts (@sec-training).
+7. **Rubric and application questions.** Review them with what you learned in the previous selection, and test the questions with people from the communities the program is for (@sec-rubric-design).
+
+## Setting up
+
+- Create the cohort GitHub project from the issues of the previous cohort: download them, edit the CSV and create the new project (@sec-app-scripts).
+- Update the application forms, questions and FAQs (@sec-app-application) and the program web pages (@sec-recruitment).
+- Review the templates in the appendices and update dates, amounts and links.
+- Plan the Slack channels and Drive folders for the new cohort (@sec-infrastructure).
+
+::: callout-warning
+## To do
+- Say who approves the budget and when.
+- Add any other decision the team makes before the call.
+:::

@@ -1,0 +1,28 @@
+# Inclusion, languages and accessibility {#sec-inclusion}
+
+The program brings together people from many regions, languages and circumstances. This chapter collects the practices that make participation possible across those differences.
+
+## Time Zone Concerns
+
+Given the explicit goal of including a diverse range of people in the
+champion program, the issue of time zones has emerged, we have
+a expand of 14 hour time differences. 
+It is important to organize training sessions accommodating these time zones, and to take into account that some part of the world have Daylight Savings time in March and November which disrupt typical time differences.
+
+An important solution is to ask for the applicant’s time zone in the
+application form for the champion program to ensure match mentor-menttee with some working-hour overlap in which they are able to meet.
+
+A helpful resource for planning across time zones is this [*Time Zone
+Converter – Time Difference
+Calculator*](https://www.timeanddate.com/worldclock/converter.html)
+which allows you to compare times in several time zones at once and
+determine whether it is during waking hours or not.
+
+::: callout-warning
+## To do
+- Accessibility of materials: captions, transcripts, summaries with timestamps, accessible note-taking tools, screen readers.
+- Running the program in several languages: cohorts in English and Spanish.
+- Outreach by the program (and the champions) in English, Spanish, Portuguese, Turkish, French. 
+- The curriculum in three languages, and peer reviews in other languages.
+- Cultural differences when applicants present themselves and when reviewers evaluate them (from the 2026 rubric blog post).
+:::

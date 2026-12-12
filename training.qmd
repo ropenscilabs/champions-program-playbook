@@ -1,0 +1,54 @@
+# Training and support for Champions {#sec-training}
+
+## Overview
+
+Champions receive training in collaborative software development, R package development, software peer review, and community management and outreach. Mentors receive their own training on mentoring. The sessions are supplemented by ongoing peer connection in a private Slack channel, so that Champions expand their professional support networks while gaining new skills.
+
+After training, Champions organize peer groups in communities in which they are embedded. They promote participation in peer review and contribution to rOpenSci open source software, infrastructure, and documentation and gather feedback on where rOpenSci’s current programming might be improved to meet the needs of all who wish to participate. The tenure and responsibilities of each cohort have clear start and end dates and Champions receive a stipend.
+
+## Trainers
+
+While the Community Manager has led and helped organize many of the training sessions, trainers have come from outside of the Champions Program. Having a diversity of trainers helps support the mission of the Champion Program to increase access to the R ecosystem.
+
+## Workshops
+
+The content of every workshop, with slides, exercises and notes for instructors, is in the [Champions curriculum](https://champions-curriculum.ropensci.org), in Spanish, Portuguese and English. Version 4.0 has two-hour sessions in five areas:
+
+| Area | Workshops | Sessions |
+|---|---|---|
+| [Mentoring](https://champions-curriculum.ropensci.org/mentoring/mentors.html) | Mentor training and orientation | 1 (mentors) |
+| [Collaborative software development](https://champions-curriculum.ropensci.org/git/software-community-intro.html) | Developing software together; basic and advanced Git (history, collaboration) | 4 |
+| [R package development](https://champions-curriculum.ropensci.org/packages/code-quality.html) | Code quality and style; package development mechanics for beginners (3 sessions); advanced package development; generative AI and R package development | 5 |
+| [Software peer review](https://champions-curriculum.ropensci.org/review/review-process.html) | How rOpenSci does peer review; hands-on review workshop | 2 |
+| [Community management and outreach](https://champions-curriculum.ropensci.org/community/oss-contribution.html) | Contributing to open projects; how to give a memorable talk; how to organize a wonderful event | 3 |
+
+How the workshops changed since the first cohort is in @sec-evolution.
+
+::: callout-warning
+## To do
+- Confirm the number of sessions: the table and the text has 1 session of difference (15 or 16)
+- Explain the generative AI session.
+- Detail which workshops are open to applicants who were not selected.
+:::
+
+## Training Session Organization
+
+### Schedule
+
+Champions share their availability in a poll and the Community Manager select with the instructor availability the best day of the week and time during the day for maximizing attendance.
+
+Half of the weekly session are schedule and the invitation are sent with a detail of the topic of each workshop with the material we will use in advance. When half of the session were completed the time of the session changes to accommodate better those Champions that can't attend the first option synchronously.
+
+This configuration is a good mix between flexibility in the timing of training and knowing the schedule in advance.
+
+### Workshop Session
+
+Each training session follows a checklist for the day before, the hour before, the session itself and the follow-up. The full checklist and the list of materials shared after each session are in @sec-tpl-session-checklist.
+
+## After the training
+
+Cohort meetings, office hours and coworking sessions are described in @sec-mentoring. Support for Champions' outreach activities is in @sec-projects-outreach.
+
+## Open training and program materials
+
+Training materials are open. They are published in the [Champions curriculum](https://champions-curriculum.ropensci.org) in Spanish, Portuguese and English, under a CC BY 4.0 license, and we summarize some of the content in [blog posts and tech notes](https://ropensci.org/tags/champions-program/) so the rest of the R community can use it. This playbook shares how we organize the program.

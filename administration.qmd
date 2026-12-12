@@ -1,0 +1,19 @@
+# Administration and stipends {#sec-administration}
+
+Payments, contracts and reports to the funder.
+
+## Champions Stipend
+
+NUMFocus is the rOpenSci fiscal sponsor and is responsible for paying the stipend. They have set up a process for payment requests.
+
+The program manager emails the Instructions for receiving payment for your fellowship as a rOpenSci Champion to every champion.
+
+The full instructions are in @sec-tpl-stipend-instructions.
+
+::: callout-warning
+## To do
+- Contracts and payments for instructors and mentors, not only Champions.
+- Approving invoices.
+- Interim and final reports to the funder, and requesting a no-cost extension when needed.
+- US tax forms and known payment issues by country.
+:::

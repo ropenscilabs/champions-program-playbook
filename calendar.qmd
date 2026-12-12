@@ -1,0 +1,42 @@
+# Annual calendar {#sec-calendar}
+
+A cohort takes about a year and a half from the call for applications to the end of the program: around 4 months of recruitment and selection and 12 months of program, followed by evaluation and follow-ups at 12 and 24 months.
+
+## Phases
+
+| Phase | When | Duration | Chapter |
+|---|---|---|---|
+| Planning | Before the call opens | [to be confirmed] | @sec-planning |
+| Call for applications | Opens at least 4 months before the program starts | About 6 weeks | @sec-recruitment |
+| Mentor selection (steps 1 to 5) | After the call closes | About 6 weeks | @sec-selection |
+| Champions selection (steps 6 to 11) | After mentors are selected, because they review the applications | About 8 weeks | @sec-selection |
+| Onboarding and kick-off meetings | Before the training starts | 2 to 4 weeks | @sec-onboarding |
+| Training | First months of the program | Two-hour sessions, usually weekly | @sec-training |
+| Mentoring and cohort meetings | Whole program | Monthly one-to-one meetings, quarterly cohort meetings | @sec-mentoring |
+| Projects and outreach | During and after the training | Until the end of the program | @sec-projects-outreach |
+| Offboarding and payments | End of the program | Final meeting, then payments | @sec-offboarding, @sec-administration |
+| Evaluation | End of the program, and 12 and 24 months later | | @sec-evaluation |
+
+The selection durations add up the steps in @sec-selection. Each phase is a milestone in the cohort GitHub project (@sec-app-scripts).
+
+## Example: the 2026-2027 cohort
+
+| Date | Milestone |
+|---|---|
+| 12 January 2026 | Call for applications opens |
+| 21 January 2026 | Community Call about the program |
+| 5 February 2026 | Application clinic |
+| 23 February 2026 | Call closes (extended from 20 February): 81 Champions and 14 mentor applications from 23 countries |
+| 6 May 2026 | Blog post introducing 11 mentors; the selection of Champions is complete |
+| 9 June 2026 | Blog post introducing 11 Champions, who have already started the training and met their mentors |
+| Mid 2027 | End of the 12 months of program |
+
+From the closing of the call, it took about 10 weeks to announce the mentors and about 15 weeks to announce the Champions.
+
+Sources: [open call](https://ropensci.org/blog/2026/01/12/programchamps2026/), [news digest January 2026](https://ropensci.org/blog/2026/01/29/news-january-2026/), [news digest February 2026](https://www.r-bloggers.com/lang/tag/eoda-news), [mentors 2026](https://ropensci.org/blog/2026/05/06/mentors-2026/), [Champions 2026](https://ropensci.org/blog/2026/06/09/champions-2026/).
+
+::: callout-warning
+## To do
+- Add the kick-off and first training dates of the 2026-2027 cohort.
+- Confirm how long planning takes before the call opens.
+:::

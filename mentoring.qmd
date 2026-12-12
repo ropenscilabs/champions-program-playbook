@@ -1,0 +1,91 @@
+# Mentoring and ongoing support {#sec-mentoring}
+
+Mentoring and peer support run through the whole program. This chapter covers the one-on-one meetings between mentors and Champions, the cohort meetings, office hours, coffee chats, and what to do when a Champion is disengaged. The templates are in @sec-app-mentoring.
+
+## Champion and mentor 1-on-1 meetings
+
+Mentors are positioned to help Champions progress their projects, answer questions, 
+and provide motivation and support. 
+One way for the pair to keep up to date with each other is by monthly 1-on-1 meetings, 
+of which they are expected to have around 10 and can have more. 
+The meetings should be about 30 minutes, 
+but can be shorter or longer depending on both people’s needs and availability.
+
+::: callout-note
+The program expectation is that mentors will contact their mentee and organize the first meeting.  
+One of the topic to discuss during that meeting is how they will work together during the program.
+:::
+
+Mentor and champion pairs are expected to decide on meeting times and platforms with each other and are provided with a
+[*list*](https://ropensci-org.github.io/champions-mentor-guidelines/mentors-tools.html#meeting-tools) of potential collaboration platforms including Zoom, Slack, WhatsApp,
+Google Docs, and When2Meet. 
+They are also expected to read, implement, and abide by rOpenSci’s [*Code of Conduct*](https://ropensci.org/code-of-conduct/) 
+in their meetings and interactions.
+
+After the mentor orientation, the mentors are given a
+template (@sec-tpl-first-meeting)
+for their first meeting with their mentees and asked to set an agenda with goals, 
+possible areas they can investigate, and expectations for each other. 
+Mentors are expected to complete a form to confirm with the
+community manager that these monthly meetings are taking place.
+
+Subsequent meetings between the two will be structured as a check-in to ensure that the champion is keeping up with their goals and to answer any questions they may have. 
+The meeting template document also provide agenda suggestion for these meetings. 
+The final meeting will offer an opportunity for both to celebrate their accomplishments and offer feedback. 
+More details about the meetings can be found in the [*Mentorship Meetings*](https://ropensci-org.github.io/champions-mentor-guidelines/) section of the Mentor Guidelines book.
+
+## Cohort meetings
+
+We plan four cohort meetings, one each quarter, of 90 minutes each. Mentors are invited to participate.
+
+The topic of each cohort meeting is in @sec-tpl-cohort-meetings.
+
+::: callout-note
+The last Cohort Meeting was also a good moment to present the results of each project and to celebrate what all Champions accomplished.  
+:::
+
+Mentors also have cohort meetings each quarter, to share tips and tricks and update on their progress. Champions are not invited to participated.
+
+## Office hours and co-working sessions
+
+After training sessions, the Champions may benefit from office hours and / or co-working sessions to ask questions about what they’ve learned and apply it to their own package development projects.
+
+rOpenSci staff can hots this office and co-working hours.
+
+## Coffee Chats
+
+The Community Manager should set up coffee chats for the Champions. This is a great way to give them permission to reach out to one another outside of facilitated chats, 
+and allows them to connect outside of official meeting times. 
+It will add to the sense of camaraderie and community if they have personal connections to one another; 
+Champions have already noted and interest in engaging with each other outside of training sessions.
+
+## What to do when Champions are disengaged from the program
+
+In the first year, the rOpenSci Community Manager noted that three of
+the ten Champions were slightly off track from the goals of the program.
+One champion had a project idea that was out of scope, while two were
+not showing up to the training sessions and meetings.
+
+Each situation will be unique, and so it is important to consider the
+champion’s specific circumstances and tailor an intervention to the
+needs of the situation. However, some general guidelines can be helpful
+when Champions are off track:
+
+- *Have one-on-one meetings with the champion and / or their mentor.*
+  Often, just talking through the problem can be enough to generate
+  solutions.
+
+- *Intervene early and check-in often*. Don’t let the problem get out of hand 
+
+– at the first hints of an issue, reach out to the mentor or champion and make sure they are feeling supported.
+
+- If a champion can’t participate for whatever reason, offer the
+  opportunity to another applicant.
+
+- Make expectations for the program clear from the start in early communication, and disclose that lack of proper engagement may lead to removal from the champion program.
+
+In the three specific situations listed above, 
+speaking with the mentors and Champions allowed the Community Manager to co-create solutions that fit everyone. 
+The out of scope project will have a different status in the R ecosystem, 
+but will still benefit from the rOpenSci review process and therefore be fast-tracked to publishing in a journal. 
+Meanwhile, the disengagement was handled by changing training schedules to be more accommodating.
