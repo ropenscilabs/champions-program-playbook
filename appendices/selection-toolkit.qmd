@@ -1,0 +1,52 @@
+# Selection toolkit {#sec-app-selection}
+
+Rubrics, review materials and emails for the selection process described in @sec-selection.
+
+## Mentors rubric {#sec-tpl-rubric-mentors}
+
+*Used in:* @sec-selection. Step 3.
+
+::: callout-warning
+## To do
+- Add the mentors rubric: dimensions, scale and what each score means.
+:::
+
+## Champions rubric {#sec-tpl-rubric-champions}
+
+*Used in:* @sec-selection. Step 7.
+
+::: callout-warning
+## To do
+- Add the Champions rubric: dimensions, purpose and limits of each criterion, scale, and examples.
+:::
+
+## Review spreadsheet {#sec-tpl-review-sheet}
+
+*Used in:* @sec-selection. Steps 3 and 7.
+
+::: callout-warning
+## To do
+- Add the columns of the review spreadsheet (application ID, reviewer, one score per dimension, reasons, feedback for the applicant).
+:::
+
+## Reviewer assignment and agreement analysis {#sec-tpl-agreement-analysis}
+
+*Used in:* @sec-selection. Steps 2, 6 and 8.
+
+Reviewers are assigned with `assign_reviewers.R` (@sec-app-scripts).
+
+::: callout-warning
+## To do
+- Add the agreement analysis script (ordinal Krippendorff's alpha and mixed-effects model), without participant data.
+- Add a short guide for the reviewer calibration session.
+:::
+
+## Acceptance, rejection and status emails {#sec-tpl-selection-emails}
+
+*Used in:* @sec-selection. Steps 5 and 11.
+
+::: callout-warning
+## To do
+- Add clean templates for: acceptance and rejection for mentors, acceptance and rejection with feedback for Champions, and the status update when the review takes longer than planned.
+- The acceptance letters with next steps are in @sec-app-onboarding.
+:::

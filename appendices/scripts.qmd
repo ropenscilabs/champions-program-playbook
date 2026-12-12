@@ -1,0 +1,18 @@
+# Scripts and automation {#sec-app-scripts}
+
+These scripts automate repetitive parts of running a cohort. The code and full documentation are in the `scripts/` folder of this repository (see `scripts/README.md`).
+
+| Script | What it does | Used in |
+|---|---|---|
+| `github_projects/gh_project_manager.R` | Creates a GitHub Project v2 for a cohort, with every program task as an issue (labels and milestones included). Downloads a cohort's issues to reuse them in the next one. | All chapters |
+| `github_projects/issues-cp.csv` | The task list for a cohort: 98 issues in 8 milestones. Base for the next cohort. | All chapters |
+| `assign_reviewers/assign_reviewers.R` | Randomly assigns two independent reviewers to each application, with balanced workload, conflicts of interest and a connected reviewer network. | @sec-selection |
+
+**Never commit data about participants.** Use application IDs instead of names and keep links to internal forms as placeholders.
+
+## Yearly workflow for the cohort project
+
+1. Download the issues of the previous cohort's project to a CSV, without assignees.
+2. Edit the CSV: replace `YYYY-YYYY` in the label with the new cohort, fill in assignees, and add, remove or update tasks.
+3. Create the new cohort's project and issues from the edited CSV.
+4. At the end of the cohort, download the issues again: that CSV is the base for the next cohort.

@@ -1,0 +1,36 @@
+# Cohort meetings and offboarding {#sec-app-cohort-meetings}
+
+Agendas and activities for the cohort meetings (@sec-mentoring) and the final meeting (@sec-offboarding).
+
+## Cohort meetings {#sec-tpl-cohort-meetings}
+
+*Used in:* @sec-mentoring.
+
+* First Cohort meeting: Project Presentations. Champions give 5 min presentations of their projects (package review or development) and receive feedback.
+
+* Second Cohort meeting: Project Reflections. Champions will be invited to share takeaways from their projects with the cohort.	
+
+*	Third Cohort meeting: Reflections on events.	Champions will be invited to share their ideas for their outreach activity and takeaways from their events with the cohort.	
+
+* Fourth Cohort meeting: Reflections on program. Champions will be invited to share takeaways from the program with the cohort and start to define future roles for Champions.
+
+## Final Reflections activity {#sec-tpl-final-reflections}
+
+*Used in:* @sec-offboarding.
+
+In the shared documents. Find your name under each title and add your reflections. 
+
+After you've added your own reflections, review each other's posts and add comments or likes (+1)
+
+-   Title 1: Participating in the rOpenSci Champions Program enables me to …
+
+-   Title 2: I felt like a “change agent” for rOpenSci when …
+
+-   Title 3: General notes of gratitude
+
+The wrap-up slides used in the final meeting are linked in @sec-offboarding.
+
+::: callout-warning
+## To do
+- Add mentors cohort.
+:::

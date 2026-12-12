@@ -1,0 +1,40 @@
+# Mentoring templates {#sec-app-mentoring}
+
+Templates for the mentoring relationship described in @sec-mentoring. The [Mentor Guidelines](https://ropensci-org.github.io/champions-mentor-guidelines/) explain how to use them, and [Supporting rOpenSci Mentors with Practical Tools](https://ropensci.org/blog/2025/04/08/mentoring-tools/) describes them.
+
+Original list in the playbook:
+
+- Meeting Templates - Google Doc Format *(clean template to be added)*
+
+- Mentors Monthly Charter Template - Google Doc Format *(clean template to be added)*
+
+- Meeting Report Template - Google Doc Format *(clean template to be added)*
+
+## First meeting template {#sec-tpl-first-meeting}
+
+*Used in:* @sec-mentoring.
+
+::: callout-warning
+## To do
+- Add a clean copy of the first-meeting template: agenda, goals, areas to explore and expectations.
+- Add the agenda suggestions for follow-up meetings and the final meeting.
+:::
+
+## Monthly charter {#sec-tpl-monthly-charter}
+
+*Used in:* @sec-mentoring.
+
+::: callout-warning
+## To do
+- Add clean versions of the mentors and Champions monthly charters (tasks and activities by month).
+:::
+
+## Meeting report {#sec-tpl-meeting-report}
+
+*Used in:* @sec-mentoring.
+
+::: callout-warning
+## To do
+- Add the fields of the form mentors use to report each monthly meeting.
+- Decide if this appendix is necessary, we have everything in the mentors handbook.
+:::
