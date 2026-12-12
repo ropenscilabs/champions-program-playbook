@@ -3,19 +3,50 @@ project:
   output-dir: docs
 
 book:
-  title: "rOpenSci Champions Program Internal Playbook [DRAFT]"
-  author: "Yanina Bellini Saibene"
-  date: "2026-09-25"
+  title: "rOpenSci Champions Program Playbook"
+  author: "Yanina Bellini Saibene, Maëlle Salmon, Francisco Cardozo"
+  editor: "Steffi LaZerte"
+  date: "2026-12-12"
+  repo-url: https://github.com/ropenscilabs/champions-program-playbook
+  repo-actions: [edit, issue]
   chapters:
     - index.qmd
     - introduction.qmd
-    - program-overview.qmd
-    - recruitment-and-selection.qmd
-    - onboarding.qmd
-    - training-and-support.qmd
-    - communications.qmd
-    - offboarding.qmd
-    - evaluation-and-assessment.qmd
+    - part: "The program"
+      chapters:
+        - program-overview.qmd
+        - roles.qmd
+        - calendar.qmd
+        - evolution.qmd
+    - part: "Running a cohort"
+      chapters:
+        - planning.qmd
+        - recruitment.qmd
+        - selection.qmd
+        - onboarding.qmd
+        - training.qmd
+        - mentoring.qmd
+        - projects-outreach.qmd
+        - offboarding.qmd
+        - evaluation.qmd
+    - part: "Cross-cutting topics"
+      chapters:
+        - communications.qmd
+        - infrastructure.qmd
+        - administration.qmd
+        - inclusion.qmd
+  appendices:
+    - appendices/application-materials.qmd
+    - appendices/recruitment-kit.qmd
+    - appendices/selection-toolkit.qmd
+    - appendices/onboarding-templates.qmd
+    - appendices/training-kit.qmd
+    - appendices/mentoring-templates.qmd
+    - appendices/cohort-meetings.qmd
+    - appendices/stipend-instructions.qmd
+    - appendices/evaluation-instruments.qmd
+    - appendices/communication-examples.qmd
+    - appendices/scripts.qmd
 
 format:
   html:

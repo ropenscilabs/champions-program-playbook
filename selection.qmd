@@ -1,0 +1,127 @@
+# Selection and matching {#sec-selection}
+
+The program team (usually rOpenSci staff) selects the mentors first, using a screening rubric. Selected mentors, together with mentors from previous cohorts, then review the Champions applications, and the mentors make the final selection of Champions. How this process changed over the cohorts is in @sec-evolution.
+
+Below are details about each step of the selection and matching process, including suggested timelines.
+
+## Designing the rubric {#sec-rubric-design}
+
+A rubric helps reviewers read and compare many applications with a common base of important aspect and scores. It also decides what we ask, what counts as evidence and what we leave out. Review the rubric and the application questions before every call. The current Champions rubric is in @sec-tpl-rubric-champions.
+
+What we learned from measuring agreement between reviewers in 2026:
+
+- **Make the purpose and limits of each criterion explicit.** Words such as *community*, *impact*, *leadership*, *open science* or *health* seem clear until several people try to turn them into a score. In 2026 we wanted to prioritize health-related projects, and applicants described medicine, environment, biology, prevention and well-being. Give examples that guide reviewers and applicants without becoming a list of the only acceptable answers.
+- **Say what a good answer describes.** If we expect a package, ask for the problem it solves, who could use it, its development stage and the scope of the work during the program.
+- **Ask for concrete situations, not self-assessments.** "Do you work well in a team?" leaves the interpretation to the applicant and the reviewer. We asked a concrete example of a collaboration, the applicant's role, how decisions were made and what was achieved. This gives a clearer basis. 
+- **Be careful with only reward self-promotion.** Talking about one's own work is not culturally neutral: in many communities, emphasizing achievements sounds presumptuous. A short answer does not necessarily mean a weak track record; it may mean the question was not concrete enough. Reviewers also bring expectations about how a motivated person sounds or what leadership looks like.
+- **Make non-code contributions visible.** A repository shows code, but a track record can include documentation, translations, tests, teaching or supporting users. If we want to value them, we have to ask about them.
+- **Do not require past actions as proof of motivation.** Not everyone has had the same opportunities to join projects, attend events or find collaborators. Ask about the reazon to join this program, about the concrete problem or opportunity they will work on, the communities that could benefit and what the applicant hopes to do during the program.
+- **Treat availability as a conversation about feasibility and support.** State any minimum time commitment clearly. Turning PhDs, several jobs, moves or care responsibilities into a score favors people who control their time, and scores their living conditions instead of their proposal.
+- **Test the questions with people from the communities the program is for.** Translating the words is not enough when assumptions change across regions, languages and backgrounds.
+
+
+## Step 1: Two rOpenSci Team members review application to confirm completion (2-3 days)
+
+After the application deadline, the community manager with other team member review *Champions* and *mentors* applications and set aside any candidates that don’t meet the basic criteria. Those application that are not complete or the project is not on the scope of the Champions Program are remove from the list. The team take notes to provide as feedback when communicating the results.
+
+## Step 2: Community manager assigns **mentors** applications to reviewers (1 week)
+
+The community manager can evenly assign applications to each reviewer, taking into account any conflicts of interest. Each application has two reviews.
+
+Assignments are random and balanced, so that each reviewer gets a similar number of applications and the reviewers are linked through shared applications. This lets us compare how strictly each person scores. We use `assign_reviewers.R` (@sec-tpl-agreement-analysis).
+
+
+## Step 3: Selection team reviews their assigned mentors applicants (1 weeks)
+
+The reviewers should consider all their assigned applications using the screening rubric and set aside any candidates that don’t meet the basic criteria.
+
+In a slack private direct message group, the team discusses any doubts during the review. The doubts may be related to the rubric, to details in the application, to the scope of the project, etc.
+
+-   Rubric: @sec-tpl-rubric-mentors.
+
+## Step 4: Meeting to discuss mentors applicants and final selection (1 week)
+
+The selection committee should meet to discuss the top applicants. The goal of this meeting is to settle on a final list.
+
+Before the meeting the community manager reviews all the applications with their scoring and prepares the final list for mentors ordering the applications according to the score they obtained. The program manager marks with different categories according to the scoring: definite yes, possible yes, or unsure.
+
+The reviewers initially consider the definite and possible yeses which may be up to twice as many candidates who can be selected. Reviewers should take into account not only the ranking but also the country/region they come from, type of project they want to mentor, languages spoken, and gender. 
+
+## Step 5: Inform mentors applicants (2 weeks)
+
+Once you have selected the top applicants, prepare individual messages to each person to inform them and request them to confirm their participation by a certain date. If for some reason a successful applicant can no longer participate, you can invite the next best applicant to take their place.
+
+After all selected mentors have confirmed their participation, prepare and sent messages to inform applicants who were no selected.
+
+## Step 6: Community manager assigns **Champions** applications to reviewers (1 week)
+
+The community manager can evenly assign applications to each reviewer, taking into account any conflicts of interest. Each application has two reviews.
+
+Assignments are random and balanced, so that each reviewer gets a similar number of applications and the reviewers are linked through shared applications. This lets us compare how strictly each person scores. We use `assign_reviewers.R` (@sec-tpl-agreement-analysis).
+
+Mentors for the current cohort are reviewers. Because of the high number of application we also invite mentor from previews cohort to review. We aim to assign between 10 to 20 applications to each reviewer.
+
+
+## Step 7: Selection team reviews their assigned Champions applicants (2 weeks)
+
+The reviewers should consider all their assigned applications using the screening rubric.
+
+In a slack private channel, the team discusses any doubts during the review. The doubts may be related to the rubric, to details in the application, etc
+
+The team should take care to write substantive feedback as we attempt to provide each applicant with feedback that may be helpful to them in the future.
+
+::: callout-tip
+## Recommended: calibrate and record reasons
+Before scoring, hold a calibration session: reviewers read a few applications together, compare their reasons and discuss which information supports each score. The goal is not to erase differences but to find ambiguities in the rubric before they affect real decisions. A guide is in @sec-tpl-calibration.
+:::
+
+-   Rubric: @sec-tpl-rubric-champions.
+
+## Step 8: Consistency Analysis, and Diversity and Representation Review (1 week)
+
+A quantitative analysis examines the agreement among reviewers, to find where reviews diverge and to make comparisons between applications fairer.
+
+- **Agreement by dimension.** We use ordinal Krippendorff's alpha, which works with an incomplete design where not every reviewer reads every application. A value of 1 means perfect agreement and 0 means agreement no better than chance. In 2026, agreement was highest for experience (1.00) and repositories (0.71) and lowest for health (0.37) and availability (0.11).
+- **Reviewer severity.** Some reviewers tend to give higher scores and others lower ones. A mixed-effects model separates, as far as the data allow, the assessment of each application from the tendency of each reviewer. This adjusts for differences in how people score, not for differences in how they understand a criterion.
+- **Dimensions with low agreement.** Read low agreement together with the questions, the applications and the reviewers' comments. If a dimension is hard to define, consider removing it from the total. In 2026, health and availability no longer counted towards the adjusted total.
+
+The alpha shows *where* reviewers disagree, not *why*. High agreement does not prove that a criterion is fair: several people can agree and share the same blind spot. The adjusted result does not replace deliberation; it shows how much a comparison could change because of the severity of the people who reviewed it. The analysis script is in @sec-tpl-agreement-analysis.
+
+With a focus on diversity and representation, the list of candidates with higher scores is then carefully reviewed to ensure it reflects a broad spectrum of backgrounds and regions. This may involve adding promising candidates to the pool to achieve a truly representative group of potential Champions. The program manager create a top candidate list that double the number of spots.
+
+## Step 9: Final Selection by Mentors (1 week).
+
+The culmination of the process consists of mentors reviewing the top candidates to select their mentees. Mentors tag every candidate with these options:
+
+-   3 projects with “I want to mentor this project.”
+-   7 projects “Should be part of the Champions.”
+-   10 projects “No selected this time.”
+
+::: callout-tip
+Involving mentors in the selection process significantly enhances the mentor-mentee relationship, as mentors' insights into the selection process ensure a more effective and synergistic pairing. This involvement is crucial for identifying which projects resonate most with mentors, thereby facilitating a more informed and meaningful final match.
+:::
+
+## Step 10: Final match mentor-mentee (1 week).
+
+The program manager create the final match, taking into account the preference for the project, that the Champions and mentors are in compatible time zones and speak a common language.
+
+::: callout-tip
+The blog post [Fostering Equity and Leadership: the rOpenSci Champions Program Selection Process](https://ropensci.org/blog/2024/04/18/champions-program-2024/) explains the process in detail and shows the 2023-2024 cohort results.
+:::
+
+## Step 11: Inform applicants (2 weeks)
+
+Once you have selected the top applicants, prepare individual messages to each person to inform them and request them to confirm their participation by a certain date. If for some reason a successful applicant can no longer participate, you can invite the next best applicant to take their place (already matched in the previews step).
+
+After all selected Champions have confirmed their participation, prepare messages to inform applicants who were no selected. Whenever possible, we try to include specific feedback to each applicant, so they can make improvements for next time. We also strive to direct them to other rOpenSci activities or opportunities that may be of interest to them. If applicants needs to improve some specific skills we also direct them to other communities that can help with, like The Carpentries or the Institute of Research Software. 
+
+::: callout-note
+When the review takes longer than planned, we inform the applicants the status of the process by email. 
+:::
+
+Templates for acceptance, rejection and status-update emails are in @sec-tpl-selection-emails.
+
+::: callout-warning
+## To do
+- Link the 2026 blog post on what the rubric does not yet know how to ask, once it is published.
+:::

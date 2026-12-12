@@ -1,0 +1,61 @@
+# Infrastructure and tools {#sec-infrastructure}
+
+The tools and spaces used to run the program and to communicate with participants.
+
+## Spaces and tools for participants
+
+* **Slack**: we have four private channels for your communication with participants in the program:
+
+  * **#mentors-year**: only mentors of the _year_ cohort in this channel. For example, #mentors-2024 is the channel for the mentors of the 2023-2024 cohort. Mentors can ask questions, share resources, ask for advice from their peers. 
+
+  * **#champions-year**: only Champions of the _year_ cohort in this channel. Champions can ask questions about the training or their projects, share resources, ask for advice, etc. 
+  
+  * **#champions-and-mentors-year**: a channel with all the participants of the _year_ cohort. Training materials and outreach activities are shared in this channels. 
+
+  * **#champions-program**: a channel with all the participants of the program in all the cohort.
+
+  rOpenSci staff members are in all the channels to provide support and share information.
+
+* **Google Drive**: the Google drive contain:
+
+  * a folder for each champion with their application and other material the champion will generate as part of their work on the program.
+  
+  * **training-resource** folder: contain one folder for each training session with all the material (slides, video, documents, etc).
+  
+* **Templates and monthly charter:** templates for mentoring meetings and monthly charter with task and activity by month.
+
+* **Branding:** rOpenSci branding material for use on outreach activities.
+
+* **Airtable forms and databases**: reporting of mentoring meeting, feedback for meeting and training, Champions pledge, information for Champions and mentors for blog post.
+
+* **Review process**: a series of spreadsheets with the review task and rubric.
+
+* **Web page**: the Champions Program web page have a section to list all Champions and mentor of each cohort.
+
+* **Code of Conduct**: all the Champions Program activities and spaces are under the rOpenSci Code of Conduct.
+
+## Tools for communications and documentation
+
+A useful R package called rocartero sends out personalized emails, 
+and the Community Manager only has to give an email template and list of names.
+
+Another program called Quartificate creates quarto books automatically:
+[*rOpenSci Community Contributing
+Guide*](https://contributing.ropensci.org/) (Yani has one for mentors
+and Champions)
+
+- [*Transform Google Doc to Quarto
+  book*](https://docs.ropensci.org/quartificate/reference/quartificate.html)
+
+## Scripts
+
+Scripts that create the cohort project in GitHub and assign reviewers to applications are described in @sec-app-scripts.
+
+::: callout-warning
+## To do
+- Add detail for events (comm call, application clinic)
+- Shared calendar.
+- Zoom templates.
+- Communications.
+- Certificate
+:::

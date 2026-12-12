@@ -1,12 +1,12 @@
-# Program overview
+# Program overview {#sec-overview}
 
 ## Background and overview
 
-In 2022, rOpenSci develop a new Champions Program to enable more members of historically excluded groups to participate in, benefit from, and become leaders in the R, research software engineering, and open source and open science communities.
+In 2022, rOpenSci developed a new Champions Program to enable more members of historically excluded groups to participate in, benefit from, and become leaders in the R programming language, research software engineering, and open source and open science communities.
 
 Developers in the R and open source communities are overwhelmingly white, male, from a handful of countries, able, and primarily English-speaking. The rOpenSci Champions Program is for people from historically and systematically excluded groups who are interested in contributing to rOpenSci and the broader open-source and open-science communities.
 
-The 12-month-long program includes cohort-based training, project development support, and personal mentorship. Each cohort has ten Champions and ten mentors. Champions participate in the following activities:
+The 12-month-long program includes cohort-based training, project development support, and personal mentorship. Each cohort has about ten Champions and ten mentors. Champions participate in the following activities:
 
 -   **Training:** Champions learn about open-source scientific software development good practices, R package development, open peer-review of code, contributing to open-source software initiatives and communities, and organizing outreach activities.
 
@@ -16,11 +16,11 @@ One of the goals of this program was to ensure that all participants gained new 
 
 -   **Individual Project development:** Champions develop the project they proposed in their application. They have three options: develop a new R package, submit an R package for peer review, or become a peer reviewer of an R package.
 
--   **Outreach activity:** Champions develop and deliver an outreach activity for their home institution or local community. Examples of activities are: writing a blog post, teaching a workshop, talking at an event, and organizing a meetup.
+-   **Outreach activity:** Champions develop and deliver an outreach activity for their home institution or local community. Examples of activities are: writing a blog post, teaching a workshop, talking at an event, and organizing a meetup.
 
--   **Relationships:** Throughout the program Champions develop relationships with their mentors through one-on-one meetings, and with the other Champions through quarterly cohort meetings.
+-   **Relationships:** Throughout the program Champions develop relationships with their mentors through one-on-one meetings, and with the other Champions through quarterly cohort meetings. Mentors also build contact with other mentors on the cohort meetings.
 
--   **Stipend:** Champions receive a stipend for participating. This is important for reducing financial barriers, allowing Champions to be able to dedicate time to the activity.
+-   **Stipend:** Champions receive a stipend for participating. This is important for reducing financial barriers, allowing Champions to be able to dedicate time to the activity. Mentors and instructors are also paid for their participation.
 
     ![Champions Program elements](images/cp-elements.jpg){fig-alt="Scheme with the elements of the Champions Program. A vertical box on the left has a calendar image up, below the text 12 months, 10 Champions, 10 mentors, and below a $ image. In the middle are three horizontal boxes. The first says training with an image of a teacher signing in to a board, the second has a computer image and Project, and the last one has a presentation screen image and says Outreach. Each one lists the activities for the three stages. Training: Dev. good practices, package development, code review, and contribution to OSS and outreach. Project: New package, Peer-review their package, Become a reviewer. Outreach: Write a blog post, Teach a workshop, Talk at an event, and Organize a meetup. On the right, another vertical box with two chat bubbles, one with a question mark and the other with a check mark with the word Mentoring. Below is an image of three people with a boar in the background and the word Cohort below."}
 
@@ -54,10 +54,7 @@ Success will look like:
 
     -   Mentors give timely feedback on projects
 
-
--   All selected Champions conduct at least one outreach and/or recruitment activity 
-   to promote participation in peer review and contribution to rOpenSci open source software, 
-   infrastructure, and documentation. Examples include:
+-   All selected Champions conduct at least one outreach and/or recruitment activity to promote participation in peer review and contribution to rOpenSci open source software, infrastructure, and documentation. Examples include:
 
     -   Give a presentation about rOpenSci at their home institution
 
@@ -65,9 +62,7 @@ Success will look like:
 
     -   Organize a peer group in their communities
 
--   All Champions and mentors gather to share feedback on where rOpenSci’s current 
-    programming might be improved to meet the needs of all who wish to participate. 
-    Feedback may be shared in the following ways:
+-   All Champions and mentors gather to share feedback on where rOpenSci’s current programming might be improved to meet the needs of all who wish to participate. Feedback may be shared in the following ways:
 
     -   Via email to the rOpenSci community manager
 
@@ -77,9 +72,8 @@ Success will look like:
 
 ## Team
 
-Below is a table describing roles need it to run the Champions Program.
-
+The roles needed to run the program are described in @sec-roles.
 
 ## Program timeline
 
-
+The phases of a cohort and their dates are described in @sec-calendar.

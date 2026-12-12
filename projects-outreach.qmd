@@ -1,0 +1,32 @@
+# Projects and outreach {#sec-projects-outreach}
+
+Champions develop the project they proposed in their application and an outreach activity for their community. This chapter covers how the program supports both. How we communicate about projects and outreach activities is in @sec-communications.
+
+::: callout-warning
+## To do
+- Describe the project tracks (new package, submitting a package for peer review, becoming a reviewer) and how they connect to rOpenSci software peer review, including reviews in other languages, group reviews and the generative AI disclosure.
+- Add short examples of results from cohorts 1 to 3, linking the wrap-up blog posts.
+- Describe the public closing event where Champions present their projects.
+:::
+
+## Resources and support for Champions’ outreach activities
+
+- List of potential events to participate
+
+- Apply for scholarships to present at conferences.
+    
+::: callout-note
+We share scholarship opportunities, for example for posit::conf and useR!, and ask mentors to support their Champions with the applications.
+
+Several Champions applied and were awarded with the scholarship.  One of them express they get to know about the opportunity because of the Champions Program.
+:::
+
+- The Community Manager has been redirecting invitations to talk or teach to the Champions
+
+  - Share in Slack
+
+  - Targeted invites to Champions and mentors - tends to work better that a general message on the private channel of the Champions Program.
+
+  - Champions have been paid to participate in some of these opportunities.
+
+  - Part of the scaffolding is a folder with rOpenSci branding, slides templates, etc. so the Champions can use it in their events.

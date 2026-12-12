@@ -1,0 +1,68 @@
+# Evaluation and assessment {#sec-evaluation}
+
+As the program comes to an end, there are a few ways to assess whether it has met its goals.
+At the end of each cohort, the Program Manager sends assessment surveys to Champions and mentors, and runs 30-minute one-to-one interviews with each Champion and each mentor.
+
+The goals and indicators of success are in @sec-overview.
+
+## Instruments and timing
+
+| Instrument | Who answers | When | Template |
+|---|---|---|---|
+| Anonymous feedback survey | Participants in each training session | End of each session | @sec-tpl-session-feedback |
+| Meeting report | Mentors | After each monthly meeting | @sec-tpl-meeting-report |
+| Exit survey | Champions and mentors | End of the cohort | @sec-tpl-exit-survey |
+| One-to-one interviews, 30 minutes | Champions | End of the cohort | @sec-tpl-interview |
+| One-to-one interviews, 30 minutes | Mentors | End of the cohort | @sec-tpl-interview-mentors |
+| Follow-up | Champions | 12 and 24 months after the end | @sec-tpl-follow-up |
+
+The offboarding meeting explains these steps to the cohort (@sec-offboarding). The first cohorts ran a focus group with mentors instead of individual interviews (@sec-evolution); its guide is in @sec-tpl-focus-group.
+
+## What we look at
+
+**Levels of impact.** We look for impact at four levels: the individual, their host institution or local community, the rOpenSci community, and the wider open science and open source community. For example, one Champion of the first cohort received training, mentoring and paid project time (individual), ran a Spanish workshop on multilingual R packages with a local R user group and university (local), went through rOpenSci's first bilingual software peer review (rOpenSci), and designed a package that lets educators translate function names and messages (wider community).
+
+**Modes of participation.** We use the CSCCE Community Participation Model, with four modes: convey or consume, contribute, collaborate and co-create.
+
+**Invisible work.** Code contributions are easy to count; organizing a Community Call or translating documentation is not. To capture that work:
+
+- Define the program goals first, then design the instruments to match.
+- Ask Champions about their expectations at the start of the program.
+- Hold regular check-ins to surface work that is less visible.
+- Combine stories with numbers, such as commits, attendance to sessions and participation in community spaces.
+- Keep surveys short and focused, and tell participants how their answers will be used.
+- Let participants say which contributions matter to them, beyond the traditional ones.
+
+Sources: [Measuring the impact of community management](https://ropensci.org/blog/2024/07/16/impact-community-management/) and [How do you measure the impact of a Champions Program?](https://ropensci.org/blog/2023/06/15/ropensci-champions-impact-en/).
+
+## Results of the first two cohorts
+
+CSCCE evaluated the first two cohorts (2022-2024) independently, with exit surveys and individual interviews with all participants:
+
+- 100% of respondents in both cohorts felt welcome and included, and felt their contributions were valued.
+- 100% felt more confident to contribute to open source initiatives; between 86% and 100% felt better prepared to develop, improve and submit R packages to peer review.
+- 100% would recommend the program.
+- Two packages reached CRAN, all interviewed Champions of the second cohort presented at conferences, including LatinR, and at least two job opportunities came directly from work done in the program.
+- Champions taught workshops, joined R-Ladies groups and translated open science resources in their communities.
+- Completion was above 80% in both cohorts.
+
+Participants of the first cohort rated the training sessions 4.6 out of 5 on average ([training wrap-up](https://ropensci.org/blog/2023/08/04/champions-program-training/)).
+
+## Using the results
+
+Evaluation is useful when it changes decisions. Some examples:
+
+- Feedback on the training led to sessions offered at fixed times, more time for exercises and separate sessions for beginners (@sec-evolution).
+- Mapping the countries of applicants led to more outreach in Africa, Asia and Oceania.
+- Measuring agreement between reviewers led to changes in the rubric (@sec-rubric-design).
+
+## Reporting
+
+- Interim and final reports to the funder (@sec-administration).
+- A blog post about the evaluation of each cohort (@sec-communications).
+
+::: callout-warning
+## To do
+- Add the evaluation results of the 2025-2026 cohort.
+- Add who runs the interviews now.
+:::

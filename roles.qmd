@@ -1,0 +1,27 @@
+# Roles and team {#sec-roles}
+
+Running a cohort takes a program manager, instructors, mentors, application reviewers, an interviewer for the evaluation, and partner organizations. Below is a table describing the roles needed to run the Champions Program.
+
+| Role | Responsibilities | When | Time commitment |
+|---|---|---|---|
+| Program Manager/Community Manager | Manage the program and run the cohort: plan the cohort, run the call and the selection, onboard participants, organize training and cohort meetings, support mentors and Champions, communicate, and handle payments and reports | All year, starting before the call opens | [to be added] |
+| Instructor | Teach one or more workshops of the curriculum and keep its materials up to date. Instructors are paid. | Training phase | One 2-hour session per workshop, plus preparation |
+| Mentor | Review Champions applications and choose mentees, attend the mentor training, meet their Champion every month, give feedback on the project, and join the mentors' cohort meetings. Mentors are paid. | 12 months | A 90-minute training, 10 to 20 applications to review (13 to 15 in 2026), about 10 monthly meetings of 30 minutes, and quarterly mentor meetings |
+| Champion | Attend the training and the cohort meetings, develop their project, deliver an outreach activity and give feedback on the program. Champions receive a stipend. | 12 months | The training sessions, monthly meetings with their mentor, quarterly cohort meetings, and work on the project and the outreach activity |
+| Application reviewer | Review Champions applications with the rubric. Reviewers are the current mentors and mentors from previous cohorts. | Selection | About 2 weeks |
+| Interviewer | Run the exit interviews with Champions and the focus group with mentors. CSCCE did it for the first two cohorts. | End of the cohort | [to be added] |
+
+The tasks of each role are tracked as issues in the cohort GitHub project (@sec-app-scripts).
+
+## Partner organizations
+
+- **Funder.** The Chan Zuckerberg Initiative funded the four cohorts. The program sends interim and final reports (@sec-administration).
+- **Fiscal sponsor.** NumFOCUS, rOpenSci's fiscal sponsor, pays the stipends (@sec-administration).
+- **CSCCE.** The Center for Scientific Collaboration and Community Engagement helped design the program and evaluated the first two cohorts independently (@sec-evaluation).
+- **Translators.** When the call or the materials are offered in other languages, identify translators during planning (@sec-planning).
+
+::: callout-warning
+## To do
+- Add the time the Program Manager spends on each phase.
+- Say who runs the interviews and the focus group now, and how much time it takes.
+:::

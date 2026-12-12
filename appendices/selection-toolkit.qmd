@@ -15,9 +15,24 @@ Rubrics, review materials and emails for the selection process described in @sec
 
 *Used in:* @sec-selection. Step 7.
 
+Dimensions used in the 2026-2027 call:
+
+| Dimension | Counted in the adjusted total |
+|---|---|
+| Experience | Yes |
+| Repositories | Yes |
+| Outreach | Yes |
+| Project | Yes |
+| Teamwork | Yes |
+| Motivation | Yes |
+| Health | No: low agreement and unclear definition |
+| Availability | No: low agreement; treat it as a conversation about feasibility and support |
+
+How to design and review the rubric is in @sec-rubric-design.
+
 ::: callout-warning
 ## To do
-- Add the Champions rubric: dimensions, purpose and limits of each criterion, scale, and examples.
+- For each dimension, add its purpose and limits, the scale, what each score means and examples.
 :::
 
 ## Review spreadsheet {#sec-tpl-review-sheet}
@@ -38,8 +53,16 @@ Reviewers are assigned with `assign_reviewers.R` (@sec-app-scripts).
 ::: callout-warning
 ## To do
 - Add the agreement analysis script (ordinal Krippendorff's alpha and mixed-effects model), without participant data.
-- Add a short guide for the reviewer calibration session.
 :::
+
+## Reviewer calibration guide {#sec-tpl-calibration}
+
+*Used in:* @sec-selection. Step 7. A proposal, not yet tested.
+
+1. **Before the session.** Choose 3 to 5 applications that cover different profiles, including at least one short answer and one project outside the expected categories. Every reviewer scores them alone and writes the reasons for each score.
+2. **During the session (about 60 minutes).** For each application, compare the scores dimension by dimension. Where scores differ, each reviewer explains what information in the application supports their score. Note the questions or criteria that people read differently.
+3. **Agree on clarifications, not on scores.** Write down how to read the ambiguous criteria, with examples. Do not change the rubric to force agreement.
+4. **After the session.** Share the notes with all reviewers before they start, and keep them to improve the rubric and the application questions for the next call.
 
 ## Acceptance, rejection and status emails {#sec-tpl-selection-emails}
 

@@ -1,14 +1,70 @@
 # rOpenSci Champions Program Playbook {.unnumbered}
 
-![](images/media/image1.png)
+![](images/media/image1.png){fig-alt="rOpenSci logo"}
 
+This playbook describes how rOpenSci runs the Champions Program: a 12-month program of training, mentoring and project development for people from historically and systematically excluded groups who want to contribute to rOpenSci and the broader open source and open science communities.
 
+## Who this playbook is for
+
+- The rOpenSci team, to run the next cohort and keep improving the program.
+- Organizations and communities that want to run or adapt a similar program.
+
+## How to use this playbook
+
+The book has three parts and a set of appendices:
+
+- **Part I. The program**: what the program is, the roles needed to run it, the annual calendar and how the program evolved since 2022.
+- **Part II. Running a cohort**: one chapter per phase, in the order they happen, from planning the cohort to evaluating it. Each chapter explains what to do, when, who does it and why.
+- **Part III. Cross-cutting topics**: communications, infrastructure, administration, and inclusion, languages and accessibility.
+- **Appendices**: templates, examples and scripts. Chapters point to them as, for example, "Section D.1", and each template says in which chapter it is used.
+
+The content of the workshops is in the [Champions curriculum](https://champions-curriculum.ropensci.org), and the guidance for mentors is in the [Mentor Guidelines](https://ropensci-org.github.io/champions-mentor-guidelines/). This playbook links to them instead of repeating them.
+
+Boxes marked **To do** show content that is still missing. Tips share advice from previous cohorts.
+
+If you adapt the templates, replace the names, dates, amounts and links with your own, and never include data about participants.
 
 ## License
 
 This work is licensed under a [Creative Commons Attribution-NonCommercial-ShareAlike 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en) License.
 
+The materials of the [Champions curriculum](https://champions-curriculum.ropensci.org) have their own license, CC BY 4.0.
+
 ## How to cite this work
 
+Bellini Saibene, Y. (2026). *rOpenSci Champions Program Playbook*. rOpenSci. <https://github.com/ropenscilabs/champions-program-playbook>
 
+```bibtex
+@book{ropensci_champions_playbook_2026,
+  author    = {Bellini Saibene, Yanina},
+  title     = {rOpenSci Champions Program Playbook},
+  publisher = {rOpenSci},
+  year      = {2026},
+  url       = {https://github.com/ropenscilabs/champions-program-playbook}
+}
+```
 
+::: callout-warning
+## To do
+- Add the DOI (for example, from Zenodo) and the URL of the published site.
+- Confirm the list of authors.
+:::
+
+## How to contribute
+
+To report a problem or suggest a change, open an issue in the [GitHub repository](https://github.com/ropenscilabs/champions-program-playbook). Pull requests are welcome. All contributions follow the [rOpenSci Code of Conduct](https://ropensci.org/code-of-conduct/).
+
+If you use or adapt this playbook, or learn something from it, we would love to hear about it.
+
+## Acknowledgements
+
+The Chan Zuckerberg Initiative funded the four cohorts of the Champions Program. The first private version of this guide was developed with the Center for Scientific Collaboration and Community Engagement (CSCCE).
+
+The update of the Champions curriculum, this playbook and the new program website was done as part of Yanina Bellini Saibene's 2026 Sovereign Tech Fellowship, from the Sovereign Tech Agency.
+
+Thank you to every Champion, mentor, instructor and reviewer. The program changed with each cohort thanks to your work and your feedback.
+
+::: callout-warning
+## To do
+- Check wich names we should add in the acknowledgment  and link to the list of participants in the new website
+:::

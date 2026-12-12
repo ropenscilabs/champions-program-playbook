@@ -1,4 +1,4 @@
-# Offboarding
+# Offboarding {#sec-offboarding}
 
 ## Overview
 
@@ -6,54 +6,11 @@ The offboarding is an opportunity to officially close the participation in the C
 
 ### Champions Stipend
 
-NUMFocus is the rOpenSci fiscal sponsor and is responsible for paying the stipend. They have set up a process for payment requests.
-
-The program manager emails the Instructions for receiving payment for your fellowship as a rOpenSci Champion to every champion. The summary is:
-
-1.  Champions must submit an **Invoice** with the following information:
-
-    -   Champions name, address, and email address
-
-    -   Address the invoice to *NumFOCUS, Inc., PO Box 90596, Austin, TX 78709*
-
-    -   The current date
-
-    -   Invoice number
-
-    -   Description: *"rOpenSci Champions Program stipend"* 
-
-    -   Amount: *\$1,000.00 USD*
-
-2.  Send the payment request using NUMFocus form.
-
-    -   The form will request your bank account information or *PayPal* account.
-
-    -   In *Project Name* choose *rOpenSci*.
-
-    -   In specific grant write *CZI Champions*
-
-    -   In *Item/Work Description* write *rOpenSci Champions Program Fellowship*
-
-    -   Upload your invoice in PDF format.
-
-        ::: callout-note
-        Each Champion will need to fill out a W form for US taxes. There are different forms to fill out according to Champion's status as a US Citizen.
-        :::
-
-3.  Payment is issued within 30 days after approval by project leaders.
-
-    ::: callout-important
-    ## Know issues
-
-    -   The information on the name holder in the bank account must be the same as in the payment request form.
-    -   PayPal can apply fees to the payment.
-    -   Countries have different regulations and processes about payments in a foreign currency. Each champion must know their country's details in order to get pay.
-    :::
+The stipend payment process is described in @sec-administration.
 
 ### Final meeting 
 
 The very last full cohort and mentor meeting provides an opportunity for Champions to reflect on their projects and progress, offer thanks to each other and their mentors, and talk about next steps.
-
 
 The meeting is mandatory for Champions but optional for mentors. The agenda for the meeting is:
 
@@ -65,15 +22,7 @@ The meeting is mandatory for Champions but optional for mentors. The agenda for 
 
 #### Final Reflections Activity
 
-In the shared documents. Find your name under each title and add your reflections. 
-
-After you've added your own reflections, review each other's posts and add comments or likes (+1)
-
--   Title 1: Participating in the rOpenSci Champions Program enables me to …
-
--   Title 2: I felt like a “change agent” for rOpenSci when …
-
--   Title 3: General notes of gratitude
+The instructions for the activity are in @sec-tpl-final-reflections.
 
 The program manager also have 1 to 1 meeting with the Champions that required to discuss with more detail future engagement with the community.
 
@@ -83,4 +32,32 @@ We also explain the process for the assessment of the Champions Program by the c
 
 -   Anonymous survey: what it is and when we will send the link to the form.
 -   1:1 interview with Champions: when it will happen and how.
--   Focus Group with Mentors: when it will happen and how.
+-   1:1 interview with mentors: when it will happen and how.
+
+The instruments and their timing are described in @sec-evaluation.
+
+### Certificate of participation
+
+Champions who complete the program receive a certificate of participation, together with the stipend.
+
+### Public closing event
+
+Champions present their projects to the community in a public event, such as a Community Call. It celebrates their work and gives visibility to the projects. How we support and communicate projects is described in @sec-projects-outreach and @sec-communications.
+
+### After the program
+
+Many participants keep contributing to the community after the program, and the program depends on them:
+
+-   **Mentors.** Champions can become mentors in later cohorts. For example, three Champions of the 2025-2026 cohort are mentors in the 2026-2027 cohort.
+-   **Application reviewers.** Mentors from previous cohorts help review the Champions applications (@sec-selection).
+-   **Instructors.** Former Champions teach workshops of the curriculum (@sec-training).
+-   **Authors.** Champions and mentors write blog posts about their projects and their experience.
+
+In the one-to-one meetings at the end of the program, ask each Champion how they would like to keep participating.
+
+The offboarding tasks are tracked in the cohort GitHub project under the *Offboarding* milestone (@sec-app-scripts).
+
+::: callout-warning
+## To do
+- Add who issues the certificate and a template for it (Appendix G).
+:::
