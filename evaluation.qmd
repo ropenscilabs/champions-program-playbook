@@ -11,12 +11,12 @@ The goals and indicators of success are in @sec-overview.
 |---|---|---|---|
 | Anonymous feedback survey | Participants in each training session | End of each session | @sec-tpl-session-feedback |
 | Meeting report | Mentors | After each monthly meeting | @sec-tpl-meeting-report |
-| Exit survey | Champions and mentors | End of the cohort | @sec-tpl-exit-survey |
+| Anonymous exit survey | Champions and mentors | End of the cohort, before the interviews | @sec-tpl-exit-survey, @sec-tpl-exit-survey-mentors |
 | One-to-one interviews, 30 minutes | Champions | End of the cohort | @sec-tpl-interview |
 | One-to-one interviews, 30 minutes | Mentors | End of the cohort | @sec-tpl-interview-mentors |
 | Follow-up | Champions | 12 and 24 months after the end | @sec-tpl-follow-up |
 
-The offboarding meeting explains these steps to the cohort (@sec-offboarding). The first cohorts ran a focus group with mentors instead of individual interviews (@sec-evolution); its guide is in @sec-tpl-focus-group.
+The assessment plan, with goals, timeline and logistics, is in @sec-tpl-assessment-plan, and the invitation emails in @sec-tpl-survey-emails and @sec-tpl-interview-emails. The offboarding meeting explains these steps to the cohort (@sec-offboarding). The first cohorts ran a focus group with mentors instead of individual interviews (@sec-evolution); its guide is in @sec-tpl-focus-group.
 
 ## What we look at
 

@@ -1,28 +1,303 @@
 # Evaluation instruments {#sec-app-evaluation}
 
-Instruments for the evaluation described in @sec-evaluation.
+Instruments for the evaluation described in @sec-evaluation. They come from the assessment templates developed with CSCCE for the first cohorts. Names, dates and links are placeholders: replace them for each cohort.
 
-## Exit survey {#sec-tpl-exit-survey}
+## Assessment plan {#sec-tpl-assessment-plan}
 
-::: callout-warning
-## To do
-- Add the questions of the anonymous exit survey for Champions and mentors.
-:::
+*Used in:* @sec-evaluation.
+
+The assessment determines the benefits of the program for Champions and mentors, explores opportunities for improvement, and asks about their interest in staying involved. It includes an anonymous survey for Champions, an anonymous survey for mentors, and interviews.
+
+### Goals
+
+- Determine the impact that the program has had on participants and their communities.
+    - Determine whether the program has supported participation from people from historically underrepresented groups.
+- Decide what to improve next time: learn about the participants' experience during the program year and whether it met their expectations.
+- Determine their interest in staying involved with the program or with rOpenSci more generally, for example as mentors, sharing reflections publicly or helping with future recruitment.
+
+### Outputs
+
+- Notes from each interview, taken by a second person.
+- A report that summarizes the key findings from the surveys and the interviews, protecting the privacy of participants.
+- A blog post with the successes of the cohort and the lessons for next time, to help others plan their own programs.
+
+### Timeline
+
+| When | Task |
+|---|---|
+| About 2 months before the end of the cohort | Review the survey and interview questions; create the forms; prepare the list of people to interview |
+| End of the cohort | Send the surveys, with a one-week deadline; send the interview invitations |
+| After the surveys close | Review the survey results; adjust the interview questions if needed |
+| 1 to 2 months after the end | Hold the interviews |
+| Following month | Analyze the interviews; meet to discuss the findings |
+| Following month | Write and share the report |
+
+### Logistics
+
+- Send the surveys before the interviews: the answers can inform which questions to ask, and in which order.
+- The surveys mix Likert-scale questions with open, optional questions.
+- The program manager leads the interviews, with a second person taking notes.
+- Do not record the interviews. Answers are confidential, and any quote in the report is anonymized.
+
+### Scheduling table
+
+| Interviewee | Date | Time | Notes |
+|---|---|---|---|
+| | | | |
+
+## Exit survey for Champions {#sec-tpl-exit-survey}
+
+*Used in:* @sec-evaluation. Anonymous. It takes about 10 minutes.
+
+Unless another scale is given, questions use a six-point agree-disagree Likert scale: Agree strongly, Agree moderately, Agree slightly, Disagree slightly, Disagree moderately, Disagree strongly.
+
+1. I felt welcomed and included, and like my contributions mattered in this program.
+2. The training sessions prepared me for the required program activities. *(Matrix: one row per workshop.)*
+3. The programming and materials provided by rOpenSci were useful resources. *(Matrix: one row per activity or material.)*
+4. After participating in the program, I am more confident and prepared to… *(Matrix.)*
+    - Develop my own R package
+    - Improve the quality (code, testing, documentation) of my packages
+    - Submit an R package for peer review
+    - Review R packages
+    - Contribute to open source initiatives
+    - Lead a workshop, event, or other activity on the topic of package development or software peer review in my local community
+    - Provide feedback to help rOpenSci to continue to host relevant, welcoming activities for R developers
+5. The amount of time I spent on … was: *(Matrix. Columns: Less than what I expected, About the same as I expected, More than what I expected.)*
+    - Preparing my application to the Champions program
+    - Attending training
+    - Cohort learning and networking (for example, report-outs)
+    - Individual work for outreach (for example, planning, preparing for and hosting events)
+    - Individual work to develop my project (for example, reviewing code, improving package code)
+    - Overall program activities
+6. During the program, I felt adequately supported by:
+    - The Champions program manager
+    - Other members of the rOpenSci team
+    - Other Champions
+    - My mentor
+7. How likely are you to stay in touch with others you met during the program? *(Likert, from very likely to very unlikely.)*
+    - The Champions program manager
+    - Other members of the rOpenSci team
+    - Other Champions
+    - My mentor
+    - Trainers or instructors
+    - Other people I met during the program
+8. Receiving a stipend was important in supporting my participation in the program.
+9. Please describe how the stipend was important to support your participation. *(Optional.)*
+10. If you had to give the next cohort of Champions one piece of advice, what would you tell them? *(Text.)*
+11. Is there anything about the program that you would change or improve for the next cohort? *(Text, optional.)*
+12. Do you have any advice for the program manager? *(Text.)*
+13. How likely are you to recommend this program to others? *(1 to 5.)*
+14. Please share any additional comments you may have about your overall experience. *(Text.)*
+
+## Exit survey for mentors {#sec-tpl-exit-survey-mentors}
+
+*Used in:* @sec-evaluation. Anonymous. It takes about 10 minutes. Same scale as the Champions survey.
+
+1. I felt welcomed and included, and like my contributions mattered in this program.
+2. The **required meetings and training sessions** prepared me as a mentor. *(Matrix: one row per meeting or session.)*
+3. The **optional meetings and training sessions** prepared me as a mentor. *(Matrix: one row per meeting or session.)*
+4. The materials provided by rOpenSci were useful resources. *(Matrix.)*
+    - Champions Program Mentor Guidelines
+    - Template notes document for mentor-mentee meetings
+    - Form for tracking meetings
+    - rOpenSci Slack
+    - Slack channel only for mentors
+    - Slack channel for Champions and mentors
+    - Communication emails
+    - Google Drive with general materials, video recordings and mentee information
+    - Blog post about the program
+5. After participating in the program, I am more confident and prepared to… *(Matrix.)*
+    - Mentor members of historically and systematically excluded groups
+    - Connect with other professionals within the rOpenSci community
+    - Advise on package development and code review
+6. After participating in the program, I believe **my mentee** is more confident and prepared to… *(Matrix, with a "Not applicable" option.)*
+    - Develop their own R package
+    - Improve the quality (code, testing, documentation) of their packages
+    - Submit an R package for peer review
+    - Review R packages
+    - Contribute to open source initiatives
+    - Lead a workshop, event, or other activity on the topic of package development or software peer review in their local community
+    - Provide feedback to help rOpenSci to continue to host relevant, welcoming activities for R developers
+7. The amount of time I spent on … was: *(Matrix. Columns: Less than what I expected, About the same as I expected, More than what I expected.)*
+    - Attending trainings
+    - Attending meetings with my mentee
+    - Reviewing my mentee's work
+    - Overall program activities
+8. During the program, I felt adequately supported by:
+    - The Champions program manager
+    - Other members of the rOpenSci team
+    - Other mentors
+9. How likely are you to stay in touch with others you met during the program? *(Likert, from very likely to very unlikely.)*
+    - The Champions program manager
+    - Other members of the rOpenSci team
+    - Other mentors
+    - The trainers and instructors
+    - My mentee
+10. If you had to give the next cohort of mentors one piece of advice, what would you tell them? *(Text, optional.)*
+11. Is there anything about the program that you would change or improve for the next cohort, either for the mentors or the mentees? *(Text, optional.)*
+12. Do you have any advice or feedback specifically for the program manager? *(Text, optional.)*
+13. How likely are you to recommend this program to others? *(1 to 5.)*
+14. Please share any additional comments you may have about your overall experience. *(Text, optional.)*
+
+## Survey invitation emails {#sec-tpl-survey-emails}
+
+*Used in:* @sec-evaluation.
+
+```markdown
+Subject: rOpenSci Champions Program Survey
+
+Hello rOpenSci Champions,
+
+Thank you for participating in the rOpenSci Champions Program. We are assessing the impact that the program has had on Champions and their mentors. Your valuable input will help improve the program for the next cohort.
+
+**Please take 10 minutes to complete this anonymous survey about the program: [LINK]**
+
+We will also be in touch in the coming weeks to arrange a [DURATION] interview to learn more about your experiences during the program.
+
+Best,
+[NAME]
+```
+
+For mentors, address the email to "rOpenSci Champions Program Mentors" and thank them for participating as mentors.
 
 ## Interview guide for Champions {#sec-tpl-interview}
 
-::: callout-warning
-## To do
-- Add the guide for the one-to-one interviews with Champions.
-:::
+*Used in:* @sec-evaluation.
+
+The questions have three parts: about you, reflections on the program, and future participation. In 2026-2027 the interviews were scheduled for 30 minutes. The original guide recommends 45 minutes, and reserving a full hour so nobody feels rushed and there is time to debrief.
+
+### Welcome script
+
+> Hi [Champion]! Thanks so much for joining us today. This is [NAME], who will be joining us to take notes.
+>
+> We are conducting interviews to better understand your experiences during the program. Your responses today are confidential and will only be shared with the people working on this assessment. In our final report we will describe key themes from across the interviews, and any direct quote will be anonymized. We will be taking notes during this session.
+>
+> Thanks again for taking the time to speak with us today. Do you have any questions before we get started?
+
+### Questions
+
+**About you**
+
+- Tell us a little about yourself: what is your role, where are you based?
+- Can you tell us about your motivation for participating in the Champions program?
+- What was your Champions project about?
+
+**Reflections on the Champions program**
+
+- Were there any particular successes or high points during the program year that you would like to share and discuss?
+- What were your biggest challenges? Can you share any recommendations that would be helpful to address such situations in the future?
+    - Consider all aspects of the program experience: application, selection, training, relationship with your mentor, and so on.
+    - Speaking on behalf of rOpenSci and communicating about the project.
+- Tell us about what you expected at the start of the program compared to what the program experience was like. Did you feel like you did what you expected to do when you agreed to participate?
+    - Did your experience inform how you might change your original goals?
+- Tell us about your thoughts on the program time commitment.
+    - Did you feel like the amount of time you spent on activities was appropriate for what you accomplished?
+    - Would you have been willing to commit more time than you did?
+- If you could tell colleagues about what the program was about, what would you tell them? *(Intentionally open, to learn what participants highlight.)*
+- Has your participation in the program benefited others (other communities, organizations or institutions you are part of)? How?
+
+Add probes about changes made for this cohort. For example, in the second cohort: "This year we offered more workshops in different tracks, shared on a common calendar. Was this a helpful way to plan your schedule?" and "We offered more opportunities to socialize and network, such as office hours and coworking. Did they help you connect with others in the program? Do you have suggestions to promote relationships among Champions?"
+
+**Future participation**
+
+- Are you interested in staying involved with rOpenSci, in any capacity?
+
+**Final thoughts**
+
+- This completes all of our questions. We want to make sure there is time for you to ask us questions. Do you have any questions, or is there anything else you would like to discuss?
+
+### Notes template
+
+Create one notes document for all the interviews:
+
+- **Useful links**: program folder, assessment plan, survey responses.
+- **High-level takeaways**: positives and challenge points, filled in after all the interviews.
+- **One section per interview**, copied from a template: name, date, the questions above with space for notes, and the interviewers' takeaways.
+
+## Interview invitation emails {#sec-tpl-interview-emails}
+
+*Used in:* @sec-evaluation. The same emails work for mentors.
+
+```markdown
+Subject: Interview about the Champions program
+
+Hi [NAME],
+
+I'm writing to ask whether you'd be willing to take part in a [DURATION] virtual interview about the Champions program after the program ends. We are assessing the impact that the program has had on Champions and their mentors. Your valuable input will help improve the program for the next cohort.
+
+If so, please reply and we'll be in touch to schedule a time.
+
+Best,
+[NAME]
+```
+
+```markdown
+Subject: Confirmation: interview about the Champions program
+
+Hi [NAME],
+
+This message is to confirm that your [DURATION] interview will take place on [DATE] at [TIME]. You can expect a calendar invite from us shortly that includes a video call link.
+
+There's no need to do any advance preparation for the interview: you can expect us to ask about your reflections on the program experience and your interest in staying involved. Your responses will be shared only with the people working on this assessment. We will aggregate your confidential responses with those from other participants to improve the program. A summary may be shared with the Champions community.
+
+Please let us know if you have any questions. We look forward to speaking with you soon!
+
+Best,
+[NAME]
+```
+
+## Interview guide for mentors {#sec-tpl-interview-mentors}
+
+*Used in:* @sec-evaluation.
+
+Adapted from the mentors focus group guide (@sec-tpl-focus-group) for one-to-one interviews. Use the welcome script, the notes template and the invitation emails of the Champions interviews, changing "Champion" for "mentor".
+
+**About you**
+
+- Tell us a little about yourself: what is your role, where are you based?
+- Can you tell us about your motivation for participating as a mentor in the Champions program?
+- What was your mentee's Champions project about?
+
+**Reflections on the Champions program**
+
+- The major goal of the rOpenSci Champions Program is to support members of historically and systematically excluded groups. Do you think the program was successful in doing that? If so, did you observe any specific examples of how the program has positively impacted your mentee?
+- Were there any other notable successes or high points during the program year that you would like to share and discuss, including for yourself, not only for your mentee?
+    - Consider all aspects of the program experience: application, selection, training, relationship with your mentee, and so on.
+- Did you or your mentee encounter any challenges during the program? Could you please describe them?
+- Tell us about what you expected at the start of the program compared to what the program experience was like. Did you feel like you did what you expected to do when you agreed to participate? Did your experience inform how you might change your original goals?
+- Tell us about your thoughts on the program time commitment. Did you feel like the amount of time you spent on activities was appropriate for what you accomplished? Would you have been willing to commit more time than you did?
+- If you could tell colleagues about what the program was about, what would you tell them? *(Intentionally open, to learn what participants highlight.)*
+
+Add probes about changes made for this cohort. For example, in the second cohort: "We offered a specific kick-off and onboarding meeting for mentors, and included mentors in reviewing Champions applications. Were these activities helpful in setting expectations and supporting your participation?"
+
+**Future participation**
+
+- Are you interested in staying involved with rOpenSci, in any capacity? For example, as a guest speaker with future cohorts of the Champions program.
+
+**Final thoughts**
+
+- This completes all of our questions. Do you have any questions, or is there anything else you would like to discuss?
 
 ## Focus group guide for mentors {#sec-tpl-focus-group}
 
-::: callout-warning
-## To do
-- Add the guide for the mentors focus group.
-- Add the guide for the one-to-one interviews with mentors.
-:::
+*Used in the first cohorts*, before the individual interviews with mentors. A single one-hour focus group, optional for mentors, with the same questions as the mentor interview guide (@sec-tpl-interview-mentors) asked to the group.
+
+### Welcome script
+
+> Hi mentors! Thanks so much for joining us today for the next hour. This is [NAME], who will be joining us to take notes.
+>
+> We are conducting this focus group to better understand your experiences during the program. Your responses today are confidential and will only be shared with the people working on this assessment. In our final report we will describe key themes from the conversation, and any direct quote will be anonymized. We will be taking notes during this session.
+>
+> Thanks again for taking the time to speak with us today. Do you have any questions before we get started?
+
+### Notes template
+
+- **Participants**: name, organization and mentee of each mentor.
+- **Welcome script.**
+- **Notes for each block of questions**: introductions, reflections on the program, future participation, final thoughts.
+- **Post-focus group notes and questions.**
+
+The invitation and confirmation emails are the same as for the interviews (@sec-tpl-interview-emails), describing a one-hour focus group.
 
 ## Follow-up at 12 and 24 months {#sec-tpl-follow-up}
 
