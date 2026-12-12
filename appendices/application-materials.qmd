@@ -10,7 +10,7 @@ Forms, questions and FAQs that applicants use. The process is described in @sec-
 
 -   Champions application questions in [English](https://ropensci.org/champions/files/champions_template/) and [Spanish](https://ropensci.org/champions/files/champions_template_es/).
 
--   [Frequently Asked Question (FAQs) for Champions](https://ropensci.org/champions/programdetails_2023/#frequently-asked-questions)[^1]
+-   [Frequently Asked Questions (FAQs)](https://champions-program.ropensci.org/resources/faq.html), with a section for Champions. See @sec-tpl-faq.[^1]
 
 [^1]: After the first year of applications, we created FAQs which helped people get responses to typical queries more quickly.
 
@@ -22,11 +22,44 @@ Forms, questions and FAQs that applicants use. The process is described in @sec-
 
 -   Mentor application questions in English *(clean template to be added)* and Spanish *(clean template to be added)*.
 
--  Frequently Asked Questions for Mentors *(clean template to be added)*[^1]
+-   [Frequently Asked Questions (FAQs)](https://champions-program.ropensci.org/resources/faq.html), with a section for mentors. See @sec-tpl-faq.
 
 ::: callout-warning
 ## To do
 - Add a clean copy of the mentor application form (list of questions and fields), in English and Spanish.
-- Add the mentor FAQs.
 - Add the first mentor application form template (2022-23) only if it is still useful.
 :::
+
+## Frequently asked questions {#sec-tpl-faq}
+
+*Used in:* @sec-recruitment and @sec-planning.
+
+The [FAQs](https://champions-program.ropensci.org/resources/faq.html) are on the program website, in Spanish, the working language of the current cohorts. They have three sections: general, Champions and mentors. Review them before each call (@sec-planning). The table summarizes the questions and answers in English.
+
+| Section | Question | Answer |
+|---|---|---|
+| General | Does the program cost anything for participants? | No. Champions, mentors and instructors receive a stipend after finishing their tasks. |
+| General | What is the official language of the program? | This call is in Spanish. The first two cohorts were in English, and both languages may be used in the future. |
+| General | What does RSE mean? | Research Software Engineer: someone who builds software used in research. |
+| Champions | I don't have my own package. Can I apply with someone else's? | Yes, for an existing package, with written permission and a commitment to maintain it for at least two years. |
+| Champions | Can we apply as a team? | No. One team member applies; people who do not contribute need a note confirming team membership and permission. |
+| Champions | What does belonging to a historically and systematically excluded group mean? | Belonging to a community that has long faced marginalization or discrimination, for reasons such as race, gender or disability. |
+| Champions | Can I propose more than one package? | No. The program only has time for one package. |
+| Champions | Can I change the type of project I want to do? | Not recommended. A change is considered only if outside circumstances make the project impossible. |
+| Champions | What is a solid idea for a package, and what is the right scope? | A well-defined idea, ready to start right away, within the scope of rOpenSci's software peer review. This call prioritizes biomedicine. |
+| Champions | I don't have much experience programming in R. Can I apply? | The program is designed for people with R experience. Experience developing packages is not required. |
+| Champions | My package is under review at CRAN. Which option should I choose? | The peer review option. We generally suggest going through rOpenSci review before CRAN. |
+| Champions | Can I apply if I took part in a previous cohort? | Not as a Champion, but former Champions are encouraged to apply as mentors. |
+| Champions | Can I apply again with a project that was not selected? | Yes, ideally after using the feedback received and the rubrics. Good projects are sometimes declined because of capacity. |
+| Champions | Why does the program have courses that are not about programming? | Sustainable software also depends on communication, collaboration, documentation and community. |
+| Mentors | Are mentors paid? | Yes, mentors receive a stipend. |
+| Mentors | How many people will I mentor? | One. Mentoring is one-to-one. |
+| Mentors | Are mentors trained? | Yes: a training on the role and the program logistics, plus guidance and resources. |
+| Mentors | Can I give my opinion on the projects I will mentor? | Yes. Mentors take part in the final selection of Champions and can choose up to three projects; we try to match them with one. |
+| Mentors | Can I apply as a mentor if I was not a Champion? | Yes, being a Champion before is not required. |
+| Mentors | Can I apply as a mentor if I was a mentor in a previous cohort? | Yes, returning mentors are welcome. |
+
+::: callout-tip
+Questions that come up in Community Calls, application clinics and emails are a good source of new FAQs. Add them before the next call.
+:::
+
