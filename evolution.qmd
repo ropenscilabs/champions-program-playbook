@@ -7,16 +7,12 @@ The program has run four cohorts since 2022, all funded by the Chan Zuckerberg I
 | Cohort | Language and region | Applications | Champions | Mentors |
 |---|---|---|---|---|
 | 2022-2023 (pilot) | English, worldwide | 74 Champions, 28 mentors | 10 | 10 |
-| 2023-2024 | English, worldwide | 98 Champions, 28 mentors | 9 | 9 |
-| 2025-2026 | Spanish, Latin America | [to be added] | 9 | 9 |
-| 2026-2027 | Spanish, Latin America | 81 Champions, 14 mentors | 11 | 11 |
+| 2023-2024 | English, worldwide | 97 Champions, 28 mentors | 10 | 10 |
+| 2025-2026 | Spanish, Latin America | 95 Champions, 26 mentors | 10 | 10 |
+| 2026-2027 | Spanish, Latin America | 80 Champions, 18 mentors | 11 | 11 |
 
-Sources: [cohort 1 kick-off](https://ropensci.org/blog/2023/02/21/champions-program-kick-off/), [cohort 2 wrap-up](https://ropensci.org/blog/2025/09/02/champions-program-projects-cohort2/), [cohort 3 wrap-up](https://ropensci.org/blog/2026/12/10/champions-program-projects-cohort3/), [news digest February 2026](https://www.r-bloggers.com/lang/tag/eoda-news), [mentors 2026](https://ropensci.org/blog/2026/05/06/mentors-2026/) and [Champions 2026](https://ropensci.org/blog/2026/06/09/champions-2026/).
+Source: _Champions Program Airtable database_ 
 
-::: callout-warning
-## To do
-- Confirm the numbers for 2023-2024 (the wrap-up post lists 9 Champions) and add the applications for 2025-2026.
-:::
 
 ## Recruitment
 
@@ -79,9 +75,10 @@ Source: summary of the Champions curriculum, 2026.
 -   [**Developing Software Together**](https://paocorrales.github.io/git-developing-software-together/). 3-hour course on using Git and GitHub to collaboratively develop open-source software with the R language. Hosted by the champion Paola Corrales and rOpenSci staff Yanina Bellini Saibene.
 
 ::: callout-tip
-    Developing Software together and Beautiful Code was offered to all the non-selected applicants
+  
+  Developing Software together and Beautiful Code were offered to all the non-selected applicants
 
-    One of the goals of this program was to ensure that all participants gained new skills and understanding. We also wanted to support those who applied to the program but were not selected. Therefore we ensured that all groups had access to different training opportunities.
+One of the goals of this program was to ensure that all participants gained new skills and understanding. We also wanted to support those who applied to the program but were not selected. Therefore we ensured that all groups had access to different training opportunities.
 :::
 
 ::: callout-note
