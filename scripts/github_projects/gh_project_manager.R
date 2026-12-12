@@ -1,3 +1,11 @@
+# GitHub Project Manager para el Champions Program --------------------------
+#
+# Crea un GitHub Project v2 por cohorte con todas las tareas del programa como
+# issues (con labels y milestones), y descarga los issues de una cohorte para
+# reutilizarlos en la siguiente. Ver README.md y el Appendix K del playbook.
+#
+# Requiere purrr >= 1.0.0 (list_rbind) y un PAT con permisos `repo` y `project`.
+
 # Paquetes
 
 library(gh)
@@ -26,6 +34,12 @@ validate_issues_csv <- function(df) {
       "Filas con título vacío: {paste(empty_titles, collapse = ', ')}"
     )
   }
+  placeholders <- grepl("YYYY", paste(df$title, df$labels, df$milestone))
+  if (any(placeholders)) {
+    cli::cli_abort(
+      "Hay {sum(placeholders)} fila(s) con 'YYYY'. Reemplazá el año de la cohorte antes de crear las issues."
+    )
+  }
   cli_alert_success("CSV validado correctamente ({nrow(df)} filas).")
   invisible(df)
 }
@@ -34,12 +48,6 @@ validate_issues_csv <- function(df) {
 #'
 #' @param x Cadena de texto, p.ej. `"a,b,c"`, o `NA`
 #' @return Vector de caracteres sin espacios extra; `character(0)` si vacío o NA
-parse_comma_separated <- function(x) {
-  if (is.na(x) || stringr::str_trim(x) == "") return(character(0))
-  stringr::str_trim(stringr::str_split_1(x, ","))
-}
-
-# Misma funcion, pero sugerida por GitHub Copilot para usar funciones de R base.
 parse_comma_separated <- function(x) {
   if (is.na(x) || trimws(x) == "") return(character(0))
   trimws(strsplit(x, ",")[[1]])
@@ -51,14 +59,9 @@ parse_comma_separated <- function(x) {
 #'
 #' @param text Texto proveniente del CSV
 #' @return Texto con saltos de línea reales
-process_description <- \(text) {
-  if (is.na(text) || stringr::str_trim(text) == "") return("")
-  stringr::str_replace_all(text, "\\\\n", "\n")
-}
-
-# Misma funcion, pero sugerida por GitHub Copilot para usar funciones de R base.
-process_description <- \(text) {
+process_description <- function(text) {
   if (is.na(text) || trimws(text) == "") return("")
+  text <- gsub('^"+|"+$', "", trimws(text))  # comillas sobrantes del CSV
   gsub("\\\\n", "\n", text)
 }
 
@@ -195,13 +198,15 @@ create_issues_from_df <- function(df, owner, repo, milestones_map = NULL) {
     result
   })
 
-  map_dfr(results, \(r) data.frame(
-    title  = r$title,
-    number = r$number,
-    url    = r$url,
-    status = r$status,
+  map(results, \(r) data.frame(
+    title   = r$title,
+    number  = r$number,
+    url     = r$url,
+    status  = r$status,
+    node_id = r$node_id,
     stringsAsFactors = FALSE
-  ))
+  )) |>
+    list_rbind()
 }
 
 # ── Funciones de milestones
@@ -408,7 +413,7 @@ create_project_with_issues <- function(csv_path, owner, repo, project_title, is_
 
   # 5. Agregar issues al proyecto
   cli_h2("Agregando issues al proyecto")
-  created_issues <- filter_created_issues(df, results)
+  created_issues <- results$node_id[!is.na(results$node_id)]
   walk(created_issues, \(node_id) {
     add_issue_to_project(project_id, node_id)
     Sys.sleep(0.5)
@@ -417,28 +422,6 @@ create_project_with_issues <- function(csv_path, owner, repo, project_title, is_
   cli_rule()
   cli_alert_success("¡Proceso finalizado! {sum(results$status == 'created')} issue(s) creadas.")
   invisible(results)
-}
-
-#' Filtra los node IDs de issues creadas exitosamente (uso interno)
-#'
-#' @param df      data.frame original del CSV
-#' @param results data.frame de resultados devuelto por create_issues_from_df
-#' @return Vector de node IDs de issues creadas
-filter_created_issues <- function(df, results) {
-  # Re-fetch node IDs para las issues creadas
-  purrr::keep(results$url, \(u) !is.na(u)) |>
-    map_chr(\(url) {
-      tryCatch({
-        parts <- strsplit(url, "/")[[1]]
-        owner_r <- parts[length(parts) - 3]
-        repo_r  <- parts[length(parts) - 2]
-        number  <- as.integer(parts[length(parts)])
-        resp    <- gh("/repos/{owner}/{repo}/issues/{number}",
-                      owner = owner_r, repo = repo_r, number = number)
-        resp$node_id
-      }, error = \(e) NA_character_)
-    }) |>
-    purrr::discard(is.na)
 }
 
 #' Crea issues desde un CSV sin crear un proyecto
@@ -542,7 +525,7 @@ download_issues <- function(owner, repo,
     return(invisible(data.frame()))
   }
 
-  df <- map_dfr(issues_raw, \(issue) {
+  df <- map(issues_raw, \(issue) {
     labels    <- paste(map_chr(issue$labels, "name"), collapse = ",")
     assignees <- .format_assignees(map_chr(issue$assignees, "login"), reset_assignees)
     milestone <- if (!is.null(issue$milestone)) issue$milestone$title else NA_character_
@@ -555,7 +538,8 @@ download_issues <- function(owner, repo,
       milestone   = milestone,
       stringsAsFactors = FALSE
     )
-  })
+  }) |>
+    list_rbind()
 
   write_csv(df, output_path)
   cli_alert_success("CSV exportado a: {output_path} ({nrow(df)} filas)")
@@ -606,17 +590,37 @@ download_project_issues <- function(owner, project_number,
   all_items <- list()
   cursor    <- NULL
   repeat {
+    # `cursor` se envía solo desde la segunda página: un NULL dentro de la
+    # lista se convierte en {} en el JSON y GitHub rechaza la consulta.
+    variables <- list(login = owner, number = as.integer(project_number))
+    if (!is.null(cursor)) variables$cursor <- cursor
     resp <- tryCatch(
       gh("POST /graphql",
          query     = query,
-         variables = list(login = owner, number = project_number,
-                          cursor = cursor)),
+         variables = variables),
       error = \(e) {
         cli_alert_danger("Error en GraphQL: {e$message}")
         stop(e)
       }
     )
-    proj_data <- resp$data[[owner_field]]$projectV2$items
+    # GraphQL devuelve los errores en la respuesta, sin fallar la llamada HTTP
+    if (!is.null(resp$errors)) {
+      msgs <- paste(map_chr(resp$errors, "message"), collapse = "; ")
+      cli::cli_abort(c(
+        "GitHub devolvió un error: {msgs}",
+        "i" = "Verificá `is_org`: TRUE solo si {owner} es una organización; FALSE si es una cuenta de usuario.",
+        "i" = "Verificá el número del proyecto y que el PAT tenga el permiso `read:project` o `project`."
+      ))
+    }
+    project <- resp$data[[owner_field]]$projectV2
+    if (is.null(project)) {
+      cli::cli_abort(c(
+        "No se encontró el proyecto #{project_number} de {owner}.",
+        "i" = "Verificá `is_org`: TRUE solo si {owner} es una organización; FALSE si es una cuenta de usuario.",
+        "i" = "Verificá el número del proyecto y que el PAT tenga el permiso `read:project` o `project`."
+      ))
+    }
+    proj_data <- project$items
     all_items <- c(all_items, proj_data$nodes)
     if (!proj_data$pageInfo$hasNextPage) break
     cursor <- proj_data$pageInfo$endCursor
@@ -631,7 +635,7 @@ download_project_issues <- function(owner, project_number,
     return(invisible(data.frame()))
   }
 
-  df <- map_dfr(issue_nodes, \(node) {
+  df <- map(issue_nodes, \(node) {
     issue     <- node$content
     labels    <- paste(map_chr(issue$labels$nodes, "name"), collapse = ",")
     assignees <- .format_assignees(map_chr(issue$assignees$nodes, "login"), reset_assignees)
@@ -645,7 +649,8 @@ download_project_issues <- function(owner, project_number,
       milestone   = milestone,
       stringsAsFactors = FALSE
     )
-  })
+  }) |>
+    list_rbind()
 
   write_csv(df, output_path)
   cli_alert_success("CSV exportado a: {output_path} ({nrow(df)} filas)")
