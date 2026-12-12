@@ -1,0 +1,125 @@
+milestone,title,description,assignees,labels
+Recruitment,Prepare and publish Champions Airtable application form.,[Link to the Airtable form],,champions-program-YYYY-YYYY
+Recruitment,Prepare and publish Mentors Airtable application form.,[Link to the Airtable form],,champions-program-YYYY-YYYY
+Recruitment,Review and update FAQs for champions,,,champions-program-YYYY-YYYY
+Recruitment,Review and update FAQs for mentors,,,champions-program-YYYY-YYYY
+Recruitment,Update program web page at ropensci.org,,,champions-program-YYYY-YYYY
+Recruitment,Update program web page at https://champions-program.ropensci.org,,,champions-program-YYYY-YYYY
+Recruitment,Organize and host application support activities - Community Call,,,champions-program-YYYY-YYYY
+Recruitment,Organize and host application support activities - Application Clinic,,,champions-program-YYYY-YYYY
+Recruitment,Blog posts Announcing the open call for champions and mentors,,,champions-program-YYYY-YYYY
+Recruitment,rOpenSci Newsletter announcements,,,champions-program-YYYY-YYYY
+Recruitment,First round Social media announcements open call,,,champions-program-YYYY-YYYY
+Recruitment,Social media announcements community call,,,champions-program-YYYY-YYYY
+Recruitment,Social media announcements application clinic,,,champions-program-YYYY-YYYY
+Recruitment,Slack message announcements open call rOpenSci,,,champions-program-YYYY-YYYY
+Recruitment,Slack message announcements open call CSCCE,,,champions-program-YYYY-YYYY
+Recruitment,"Slack message announcements open call CSV,Conf",,,champions-program-YYYY-YYYY
+Recruitment,Slack message announcements open call CZI,,,champions-program-YYYY-YYYY
+Recruitment,Slack message announcements open call GitHub Partners,,,champions-program-YYYY-YYYY
+Recruitment,"Slack message announcements open call LatinR (English, Spanish, Portuguese)",,,champions-program-YYYY-YYYY
+Recruitment,Slack message announcements open call R User Groups Organizers,,,champions-program-YYYY-YYYY
+Recruitment,Slack message announcements open call R-Contributors,,,champions-program-YYYY-YYYY
+Recruitment,Slack message announcements open call R-Forwards,,,champions-program-YYYY-YYYY
+Recruitment,"Slack message announcements open call R-Ladies Community (English, Spanish)",,,champions-program-YYYY-YYYY
+Recruitment,"Slack message announcements open call R-Ladies Organizers (English, Spanish)",,,champions-program-YYYY-YYYY
+Recruitment,Slack message announcements open call RConsortium,,,champions-program-YYYY-YYYY
+Recruitment,Slack message announcements open call RSE,,,champions-program-YYYY-YYYY
+Recruitment,"Slack message announcements open call The Carpentries (English, Spanish)",,,champions-program-YYYY-YYYY
+Recruitment,Slack message announcements open call The Turing Way,,,champions-program-YYYY-YYYY
+Recruitment,Telegram message announcements open call RSpatial-ES,,,champions-program-YYYY-YYYY
+Recruitment,Slack message announcements open call R-Ladies Buenos Aires,,,champions-program-YYYY-YYYY
+Recruitment,Slack message announcements open call RenBaires,,,champions-program-YYYY-YYYY
+Recruitment,Announcements open call RStudio Community forum Events,https://community.rstudio.com/c/irl/18,,champions-program-YYYY-YYYY
+Recruitment,Announcements open call Carpentries discuss list,https://carpentries.topicbox.com/groups/discuss,,champions-program-YYYY-YYYY
+Recruitment,Announcements open call Sustain Community,https://discourse.sustainoss.org/,,champions-program-YYYY-YYYY
+Recruitment,Announcements open call Reddit rstats tag,https://www.reddit.com/r/rstats/,,champions-program-YYYY-YYYY
+Recruitment,Announcements open call Reddit r/programming tag,https://www.reddit.com/r/rprogramming/,,champions-program-YYYY-YYYY
+Recruitment,Announcements open call NumFOCUS Google Group,https://groups.google.com/forum/#!forum/numfocus,,champions-program-YYYY-YYYY
+Recruitment,Add to NumFOCUS monthly newsletter by responding to NumFOCUS request from comms team,,,champions-program-YYYY-YYYY
+Recruitment,Zulip Message announcements open call Bioconductor,,,champions-program-YYYY-YYYY
+Recruitment,Zulip message announcements open call NumFOCUS,,,champions-program-YYYY-YYYY
+Recruitment,Slack message announcements open call ResA,,,champions-program-YYYY-YYYY
+Recruitment,Email contact list previous applicants,,,champions-program-YYYY-YYYY
+Recruitment,Email contact list Yani's personal contacts,,,champions-program-YYYY-YYYY
+Recruitment,Email contact list R-Ladies Chapters,,,champions-program-YYYY-YYYY
+Recruitment,Request previous Champions and Mentors to share the open call,,,champions-program-YYYY-YYYY
+Recruitment,Second round Social media announcements open call,,,champions-program-YYYY-YYYY
+Recruitment,Confirm by email to all the applicants that we got their application,"Asunto: Confirmación de aplicación al Programa de rOpenSci\n\nTexto: \n\nHola {name},\n\nGracias por postularte al Programa de Campeon(e|a)s de rOpenSci. Queremos confirmarte que **recibimos correctamente tu aplicación** y que ya está siendo considerada en el proceso de selección.\n\n### ¿Qué sigue ahora?\n\nDurante las próximas semanas, el equipo del programa estará revisando todas las postulaciones. Este proceso incluye una evaluación cuidadosa de cada aplicación, por lo que puede llevar algo de tiempo.\n\nUna vez finalizada esta etapa:\n\n* Nos pondremos en contacto con las personas seleccionadas para la siguiente fase.\n* Todas las personas que aplicaron recibirán una notificación con el resultado del proceso.\n\nTe pedimos un poco de paciencia mientras avanzamos con las revisiones. Mientras tanto, no hace falta que hagas nada más 🙂\n\nGracias nuevamente por tu interés y por el tiempo que dedicaste a preparar tu postulación.\n\nUn saludo, Yanina Bellini Saibene _rOpenSci Community Manager_",,champions-program-YYYY-YYYY
+Selection,"Step 8: Consistency Analysis, and Diversity and Representation Review",,,champions-program-YYYY-YYYY
+Selection,Step 1: Two rOpenSci Team members review application to confirm completion,,,champions-program-YYYY-YYYY
+Selection,Step 2: Community manager assigns mentors applications to reviewers,,,champions-program-YYYY-YYYY
+Selection,Step 3: Selection team reviews their assigned mentors applicants,,,champions-program-YYYY-YYYY
+Selection,Step 4: Meeting to discuss mentors applicants and final selection,,,champions-program-YYYY-YYYY
+Selection,Step 5: Inform mentors applicants,- [ ] Update and enable Airtable form for personal data and for the blog\n- [ ] Create poll to choose kickoff meeting dates\n- [ ] Send welcome email with next steps and due dates to selected mentors\n- [ ] Send thank you email to non selected mentors,,champions-program-YYYY-YYYY
+Selection,Step 6: Community manager assigns champions applications to reviewers,,,champions-program-YYYY-YYYY
+Selection,Step 7: Selection team reviews their assigned champions applicants,,,champions-program-YYYY-YYYY
+Selection,Step 9: Final Selection by Mentors,,,champions-program-YYYY-YYYY
+Selection,Step 10: Final match mentor-mentee,,,champions-program-YYYY-YYYY
+Selection,Step 11: Inform applicants,- [ ] Communicate with selected champions\n- [ ] Communicate with not selected champions\n   - [ ] Add each reviewer's feedback\n   - [ ] Update email template\n   - [ ] Send emails to direct reject\n   - [ ] Update email template for pre-selected and rejected\n   - [ ] Send emails to pre-selected and rejected.,,champions-program-YYYY-YYYY
+Selection,Improve spreadsheet template for champions evaluation,A reviewer suggested including all the columns on the Evaluation in the rubric with the explanation of what they should do with each one.\nNow the rubric only explains the columns that mentors need to add a grade.,,"enhancement,champions-program-YYYY-YYYY"
+Onboarding,Organize Mentor's kick off meeting,,,champions-program-YYYY-YYYY
+Onboarding,Organize Champions Kick off meeting,Before the meeting:\n- [ ] Agree on date and time\n- [ ] Create zoom meeting\n- [ ] Send invitations to all (mentors and champions)\n- [ ] Update slides.\n- [ ] Create share doc note taking\n- [ ] Update meeting feedback airtable form (add cohort value)\n\nDuring the meeting:\n\n- [ ] Welcome\n- [ ] Record the meeting\n- [ ] Share materials\n\nAfter the meeting:\n\n- [ ] Share materials and recording,,champions-program-YYYY-YYYY
+Onboarding,Update and activate Champions Pledge,,,champions-program-YYYY-YYYY
+Onboarding,Invite all selected mentors to rOpenSci Slack and added to channels,"Invited to Slack\n- [ ] [Mentor name]\n\nAdded to mentors-YYYY, champions-and-mentors-YYYY and champions-program:\n\n- [ ] [Mentor name]",,champions-program-YYYY-YYYY
+Onboarding,Invite all selected champions to Slack and added them to the private channels,,,champions-program-YYYY-YYYY
+Onboarding,Invite all instructors to rOpenSci Slack and added to channels,- [ ] [Instructor name],,champions-program-YYYY-YYYY
+Onboarding,Introduce champions and mentors by email,"Template email: \n\nHola {name} and {name},\n\nMe alegra muchísimo escribirles este correo para presentarles formalmente, ya que van a estar trabajando como equipo durante este año en el marco del programa de Campeones y Campeonas de rOpenSci.\n\n{name}, {name} será tu mentor durante el programa. {name}, {name} trae muchas ganas de aprender y compartir, {frase sobre la persona}. Estoy segura de que van a formar un gran equipo.  \n\nComo siguientes pasos:\n\nLas reuniones de inicio para las personas campeonas serán este miércoles y el jueves de la semana que viene (pueden elegir a cuál asistir, las comparti por mail y en el Slack).\n\nLuego de eso, estaremos trabajando en el blog post de presentación de la nueva cohorte.\n\nY {fecha} comenzará el entrenamiento formal del programa.\n\nLes recomiendo agendar una primera reunión durante el mes de {mes}, para conocerse, compartir expectativas y empezar a organizarse. Si en el camino necesitan algo, no duden en escribirme.\n\n¡Gracias a ambos por ser parte de esta comunidad y por apostar al crecimiento compartido!\n\nUn abrazo,\nYanina",,champions-program-YYYY-YYYY
+Onboarding,Add program staff to the new cohort calendar,,,champions-program-YYYY-YYYY
+Training,Organize and run Mentors Training Session (1 session),,,champions-program-YYYY-YYYY
+Training,Organize and run Developing Software Together (2 sessions),"- [ ] Agree on date and time with instructor (Pao Corrales)\n- [ ] Create Zoom meeting and send it to \n   - [ ] instructors, \n   - [ ] mentors and \n   - [ ] champions\n\nEvents' details:\n\n* Name: Desarrollar Software en Comunidad - Encuentro 1\n* Zoom link: [Zoom link]\n* Description: \nEste es el **primer encuentro** sobre git y GitHub inicial de dos horas. Paola Corrales y Yanina Bellini Saibene serán las instructoras. \n    - Material: https://paocorrales.github.io/git-desarrollo-software/\n    - Opcional para mentores y mentoras.\n\nEsperamos que puedan asistir al encuentro sincrónico porque hay ejercicios prácticos y posibilidad de interactuar con el resto de las personas de las cohortes.  \nGrabaremos el workshop de todas maneras.\n_Si **NO puedes asistir** por favor contesta no a esta invitación y **enviale un mail a Yanina** haciéndoselo saber._\n\n* Name: Desarrollar Software en Comunidad - Encuentro 2\n* Zoom link: [Zoom link]\n* Description: \nEste es el **segundo encuentro** sobre git y GitHub inicial de dos horas. Paola Corrales y Yanina Bellini Saibene serán las instructoras. \n    - Material: https://paocorrales.github.io/git-desarrollo-software/\n    - Opcional para mentores y mentoras.\nEsperamos que puedan asistir al encuentro sincrónico porque hay ejercicios prácticos y posibilidad de interactuar con el resto de las personas de las cohortes.  \nGrabaremos el workshop de todas maneras.\n_Si **NO puedes asistir** por favor contesta no a esta invitación y **enviale un mail a Yanina** haciéndoselo saber._",,champions-program-YYYY-YYYY
+Training,Organize and run Oh Shit Git! (1 session),,,champions-program-YYYY-YYYY
+Training,Organize and run Use and Improve your Git history (1 session),,,champions-program-YYYY-YYYY
+Training,"Organize and run Beautiful Code, because we are worth it! (1 session)","- [ ] Mentors\n- [ ] Instructors\n- [ ] Champions \n\n- Zoom link: [Zoom link]\n\n- Event's Description\n\n Track Técnica - Programación - Encuentro 1 - Calidad de Código\n Estas sesiones de capacitación del Programa de Campeon(a|e)s de rOpenSci pertenecen al **track técnico de formación en programación.**\n Esta primera sección dura una hora. El resto de los talleres son de dos horas.\n Por favor, confirme en esta invitación si asistirás a esta sesión o no; esta información será útil para organizar cada taller.\n Todas las sesiones son opcionales para mentores y mentoras\n Todas las sesiones serán grabadas.\n Material para el taller:\n\n- Código Hermoso, porque lo valemos!",,champions-program-YYYY-YYYY
+Training,Organize and run Package Development The Mechanics (3 sessions),"- [ ] Event 1\n    - [ ] instructors\n    - [ ] mentors\n    - [ ] champions \n- [ ] Event 2\n    - [ ] instructors\n    - [ ] mentors\n    - [ ] champions  \n- [ ] Event 3\n    - [ ] instructors\n    - [ ] mentors\n    - [ ] champions \nEvent's description:\n\nEste es el primer encuentro sobre desarrollo de paquetes. Maëlle Salmon es la instructora con Yanina Bellini Saibene como ayudante.\n\n- Material: \n- Opcional para mentores y mentoras.\n\nEsperamos que puedan asistir al encuentro sincrónico, ya que hay ejercicios prácticos y la posibilidad de interactuar con el resto de las personas de las cohortes.\nGrabaremos el workshop y será compartido posteriormente.\n\nSi NO puedes asistir, envíale un mail a Yanina para avisarle. ([email])",,champions-program-YYYY-YYYY
+Training,Organize and run Package Development Not Rocket Science (1 session),,,champions-program-YYYY-YYYY
+Training,Organize and run How to Software Peer Review (2 sessions),"rOpenSci - Software Peer Review 101\n\nTaller de Software Peer Review con Mauro Lepore. Encuentro 1 del programa de campeon(e|a)s.\n\n- Material: https://ropensci-training.github.io/software-review/\n- Opcional para mentores y mentoras.\n\nEsperamos que puedan asistir al encuentro sincrónico, ya que hay ejercicios prácticos y la posibilidad de interactuar con el resto de las personas de las cohortes.\nGrabaremos el workshop y será compartido posteriormente.\nSi NO puedes asistir, envíale un mail a Yanina para avisarle. ([email])",,champions-program-YYYY-YYYY
+Training,Organize and run How to contribute to open projects and communities (1 session),,,champions-program-YYYY-YYYY
+Training,Organize and run How to create an unforgettable talk (1 session),"Track Community Management - Taller “Una charla inolvidable""\n\nEn este tutorial, cada participante aprenderá a diseñar una presentación o charla con una estructura clara y un mensaje que genere impacto, utilizando recursos audiovisuales de manera estratégica. El objetivo es proporcionar herramientas prácticas para superar el bloqueo de la “hoja en blanco” y desarrollar una narrativa poderosa a través de la técnica del storytelling que permita alcanzar metas específicas: inspirar, conseguir apoyo para un proyecto, o simplemente comunicar una idea con confianza. A través de ejercicios prácticos, los asistentes podrán llevarse una idea de la estructura de una charla o presentación y la importancia de la práctica como paso fundamental para estar preparados. \n\nPor Alejandra Bellini \n\n- Material:\n- Opcional para mentores y mentoras.\n\nEsperamos que puedan asistir al encuentro sincrónico, ya que hay ejercicios prácticos y la posibilidad de interactuar con el resto de las personas de las cohortes.\nGrabaremos el workshop y será compartido posteriormente.\n\nSi NO puedes asistir, envíale un mail a Yanina para avisarle. ([email])",,champions-program-YYYY-YYYY
+Training,Organize and run How to organize a fantastic event (1 session),,,champions-program-YYYY-YYYY
+Community Building,Organize and Run First Cohort Meeting,,,champions-program-YYYY-YYYY
+Community Building,Organize and Run Mentors Cohort Meeting,,,champions-program-YYYY-YYYY
+Community Building,Organize and Run Second Cohort Meeting,,,champions-program-YYYY-YYYY
+Community Building,Organize and Run Third Cohort Meeting,,,champions-program-YYYY-YYYY
+Community Building,Organize and Offer Office Hours,,,champions-program-YYYY-YYYY
+Community Building,Answer mentors and champions request for information,- [ ] Read meeting reports\n- [ ] Answer with the requested information ,,champions-program-YYYY-YYYY
+Communication,Training Wrap-up Blog Post,,,champions-program-YYYY-YYYY
+Communication,Introducing mentors blog post,,,champions-program-YYYY-YYYY
+Communication,Introducing champions blog post,,,champions-program-YYYY-YYYY
+Communication,Newsletter HQ with call results and highlight,,,champions-program-YYYY-YYYY
+Communication,Update rOpenSci website with new champions,,,champions-program-YYYY-YYYY
+Communication,Update rOpenSci website with new mentors,- [ ] Add the pictures to the team folder on the website\n- [ ] Update the mentors.json file in the data/team folder\n	- [ ] [Mentor name]\n\n,,champions-program-YYYY-YYYY
+Communication,Update the Champions Program website to announce we close the call for applications.,,,champions-program-YYYY-YYYY
+Communication,Update Gallery Champions Program Website - projects,,,champions-program-YYYY-YYYY
+Communication,Update Gallery Champions Program Website - outreach,,,champions-program-YYYY-YYYY
+Communication,Update Gallery Champions Program Website - mentors list,,,champions-program-YYYY-YYYY
+Communication,Update Gallery Champions Program Website - champion list,,,champions-program-YYYY-YYYY
+Communication,Project Wrap-up Blog Post,,,champions-program-YYYY-YYYY
+Communication,Evaluation of the program blog post,,,champions-program-YYYY-YYYY
+Communication,Announcement close call and results in social media,,,champions-program-YYYY-YYYY
+Communication,Announcement close call and results in newsletter,,,champions-program-YYYY-YYYY
+Communication,Newsletter HQ with selection process update,,,champions-program-YYYY-YYYY
+Communication,Send an update on selection process to all the applicants,"Subject: Actualización sobre el proceso de selección del programa de rOpenSci\n\nText\n\nHola {nombre},\nEsperamos que te encuentres muy bien. Queremos agradecerte sinceramente por tu interés en el programa y por el tiempo y dedicación que invertiste en tu postulación.\n\nNos gustaría compartir una breve actualización sobre el estado del proceso de selección. Actualmente, nos encontramos avanzando en la revisión de las aplicaciones. En esta etapa, ya hemos conformado el nuevo grupo de mentores, quienes evaluaron cuidadosamente cada una de las postulaciones recibidas.  Cada envío tuvo dos revisores. También completamos la etapa de análisis de los resultados de las revisiones y rankeamos cada postulación.  Ahora entramos en la etapa final de selección.  En este artículo (en inglés) está detallado el proceso que llevamos adelante, en caso de que quieras más detalles: https://ropensci.org/blog/2024/04/18/champions-program-2024/\n\nDado el volumen y la calidad de las aplicaciones, este proceso requiere tiempo para garantizar una evaluación justa y considerada. Agradecemos mucho tu paciencia mientras avanzamos en esta etapa.\n\nEsperamos comunicar los resultados en las próximas semanas. Mientras tanto, no dudes en contactarnos si tienes alguna consulta.\n\nMuchas gracias nuevamente por tu interés y compromiso.\nSaludos cordiales,\n",,champions-program-YYYY-YYYY
+Communication,Blog post about the selection process and the characteristic of the cohort,[Person] drafts a blog post about the main highlights of this cohort application. \nAlso mention a little about the selection process.,,champions-program-YYYY-YYYY
+Communication,Remove call from rOpenSci website,"data/es\ndata/en\n\nRemove this from JSON:\n\n{\n   ""icon"": ""clipboard fa"",\n   ""title"": ""Apply as champion or mentor"",\n   ""text"": """",\n   ""url"": ""/blog/2026/01/12/programchamps2026/""\n},\n\n{\n   ""icon"": ""clipboard fa"",\n   ""title"": ""Aplicar como Campeón/a o Mentor/a"",\n   ""text"": """",\n   ""url"": ""/es/blog/2026/01/12/programachamps2026/""\n},",,champions-program-YYYY-YYYY
+Infrastructure,Update Mentors Monthly Charter,,,champions-program-YYYY-YYYY
+Infrastructure,Update Champions Monthly Charter,,,champions-program-YYYY-YYYY
+Infrastructure,Update Airtable Meeting Report Form,[Link to the Airtable form]\n\nAdd cohort data to select when reporting the meeting. \nAdd new mentors name to select when reporting the meeting.,,champions-program-YYYY-YYYY
+Administrative,Write and send the interim report for the funder,,,champions-program-YYYY-YYYY
+Administrative,"Send the instructions to request their contract to instructor, mentors and champions",,,champions-program-YYYY-YYYY
+Administrative,Follow up contracts and invoice,,,champions-program-YYYY-YYYY
+Administrative,Write and send the final report for the funder,,,champions-program-YYYY-YYYY
+Administrative,Request no-cost extension to the funder if needed,,,champions-program-YYYY-YYYY
+Administrative,"Send the instructions to request payment to instructor, mentors and champions",,,champions-program-YYYY-YYYY
+Administrative,Approve invoices,,,champions-program-YYYY-YYYY
+Administrative,Request contracts for mentors and instructors,"- [ ] [Name]: [amount] as [role], [cohort]\n- [ ] Ask for an addendum when someone takes a second role",,
+Offboarding,Organize and run the final cohort meeting,- [ ] Agree on date and time\n- [ ] Create the Zoom meeting and send invitations to Champions and mentors\n- [ ] Update the wrap-up slides\n- [ ] Create the shared document for the Final Reflections activity\n- [ ] Record the meeting\n- [ ] Share the materials and the recording,,champions-program-YYYY-YYYY
+Offboarding,Explain the evaluation steps to the cohort,- [ ] Exit survey: what it is and when we send it\n- [ ] Interviews with Champions and mentors: when and how,,champions-program-YYYY-YYYY
+Offboarding,One-to-one meetings with Champions about future engagement,,,champions-program-YYYY-YYYY
+Offboarding,Organize the public closing event where Champions present their projects,- [ ] Agree on date and time with the Champions\n- [ ] Publish the event on the rOpenSci events page\n- [ ] Announce it on social media and Slack\n- [ ] Publish the recording and the materials,,champions-program-YYYY-YYYY
+Offboarding,Send certificates of participation to Champions who completed the program,,,champions-program-YYYY-YYYY
+Offboarding,Invite Champions and mentors to keep participating in the community,- [ ] Mentors for the next cohort\n- [ ] Reviewers of applications\n- [ ] Instructors\n- [ ] Authors of blog posts,,champions-program-YYYY-YYYY
+Evaluation,Evaluation of the training phase - overall,- [ ] Translate form\n- [ ] Send request to fill out the form\n,,champions-program-YYYY-YYYY
+Evaluation,Analysis of the training evaluation data,,,champions-program-YYYY-YYYY
+Evaluation,Schedule 30 minutes interview with each champion,,,champions-program-YYYY-YYYY
+Evaluation,Schedule 30 minutes interview with each mentor,,,champions-program-YYYY-YYYY
