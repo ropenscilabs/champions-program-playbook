@@ -4,24 +4,24 @@ Running a cohort takes a program manager, instructors, mentors, application revi
 
 | Role | Responsibilities | When | Time commitment |
 |---|---|---|---|
-| Program Manager/Community Manager | Manage the program and run the cohort: plan the cohort, run the call and the selection, onboard participants, organize training and cohort meetings, support mentors and Champions, communicate, and handle payments and reports | All year, starting before the call opens | [to be added] |
+| Program Manager/Community Manager | Manage the program and run the cohort: plan the cohort, run the call and the selection, onboard participants, organize training and cohort meetings, support mentors and Champions, communicate, and handle payments and reports | All year, starting before the call opens | Average of 15 hours/week |
 | Instructor | Teach one or more workshops of the curriculum and keep its materials up to date. Instructors are paid. | Training phase | One 2-hour session per workshop, plus preparation |
-| Mentor | Review Champions applications and choose mentees, attend the mentor training, meet their Champion every month, give feedback on the project, and join the mentors' cohort meetings. Mentors are paid. | 12 months | A 90-minute training, 10 to 20 applications to review (13 to 15 in 2026), about 10 monthly meetings of 30 minutes, and quarterly mentor meetings |
-| Champion | Attend the training and the cohort meetings, develop their project, deliver an outreach activity and give feedback on the program. Champions receive a stipend. | 12 months | The training sessions, monthly meetings with their mentor, quarterly cohort meetings, and work on the project and the outreach activity |
+| Mentor | Review Champions applications and choose mentees, attend the mentor training, meet their Champion every month, give feedback on the project, connect them with people, programs and resources, and join the mentors' cohort meetings. Mentors receive a stipend, paid at the end of the program. | 12 months | 3 to 4 hours per month: 10 to 20 applications to review, a kick-off meeting, a 2-hour training, a 30-minute meeting with their Champion every month, project presentations, mentors cohort meetings, and a closing meeting with the evaluation interview |
+| Champion | Attend the training and the cohort meetings, develop their project, deliver an outreach activity and give feedback on the program. Champions who complete the program receive a stipend. | 12 months | 24 hours per month: the training sessions, monthly meetings with their mentor, quarterly cohort meetings, office hours, and work on the project and the outreach activity |
 | Application reviewer | Review Champions applications with the rubric. Reviewers are the current mentors and mentors from previous cohorts. | Selection | About 2 weeks |
 | Interviewer | Run the exit interviews with Champions and the focus group with mentors. CSCCE did it for the first two cohorts. | End of the cohort | [to be added] |
 
-The tasks of each role are tracked as issues in the cohort GitHub project (@sec-app-scripts).
+The details for each cohort are published on the program website, for [Champions](https://champions-program.ropensci.org/champions/) and for [mentors](https://champions-program.ropensci.org/mentors/). The tasks of each role are tracked as issues in the cohort GitHub project (@sec-app-scripts).
 
 ## Partner organizations
 
-- **Funder.** The Chan Zuckerberg Initiative funded the four cohorts. The program sends interim and final reports (@sec-administration).
-- **Fiscal sponsor.** NumFOCUS, rOpenSci's fiscal sponsor, pays the stipends (@sec-administration).
-- **CSCCE.** The Center for Scientific Collaboration and Community Engagement helped design the program and evaluated the first two cohorts independently (@sec-evaluation).
+- **Funder.** The Chan Zuckerberg Initiative funded the four cohorts. The program sends interim and final reports (@sec-administration). Sovereign Tech Fellowship and the Institute of Research Software Fellowship funded curriculum and evaluation phases. 
+- **Fiscal sponsor.** NumFOCUS, rOpenSci's fiscal sponsor, manage the cohort finances and contracting (@sec-administration).
+- **CSCCE.** The Center for Scientific Collaboration and Community Engagement helped design the pilot for the program and evaluated the first two cohorts independently (@sec-evaluation).
 - **Translators.** When the call or the materials are offered in other languages, identify translators during planning (@sec-planning).
+- **Outreach.** RLadies+, LatinR, R user Groups, The Turing Way, PyOpenSci, The Carpentries, PREReview, OLS and other organization, spread the word about the call for applications for Champions and mentors. 
 
 ::: callout-warning
 ## To do
-- Add the time the Program Manager spends on each phase.
-- Say who runs the interviews and the focus group now, and how much time it takes.
+- Say how much time it takes runs the evaluation interviews.
 :::
