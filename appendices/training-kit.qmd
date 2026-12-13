@@ -60,6 +60,78 @@ Video summary with timestamp, automatic subtitles, transcript and chat are tools
 The summary with timestamps was also a request from Champions of the first cohort to check the material without the need to watch all the video.  
 :::
 
+## Invitation emails {#sec-tpl-training-invitations}
+
+*Used in:* @sec-training. Send the invitation by email and post it in the Slack channel (@sec-tpl-session-checklist).
+
+### Training session for Champions and mentors
+
+```markdown
+Dear Champions and Mentors,
+
+This is the invitation to our next training session on [TOPIC].
+
+[INSTRUCTOR NAME] will be our speaker. [INSTRUCTOR NAME] is [SHORT BIO].
+
+This training is open to all. It is especially important for [WHO SHOULD ATTEND, for example: Champions who are going to send a package for review or are going to become a reviewer]. It is optional for mentors.
+```
+
+### Open training for all applicants
+
+Some workshops are offered to everyone who applied to the program, selected or not. For example, Developing Software Together was offered to all applicants in the first cohorts (@sec-evolution).
+
+```markdown
+Hello,
+
+We are sending you this email because you applied to the rOpenSci Champions Program.
+
+We would like to invite you to a free training offered to all the people who applied for our program.
+
+On [DATE], we will be conducting the course [COURSE NAME].
+
+It is a [DURATION] course on [SHORT DESCRIPTION]. The course will be taught in [LANGUAGE].
+
+Our trainers:
+
+- [INSTRUCTOR NAME]: [SHORT BIO].
+- [INSTRUCTOR NAME]: [SHORT BIO].
+
+If you want to take this course, please register using this link: [REGISTRATION LINK]
+
+We look forward to seeing you at the training!
+
+[NAME]
+rOpenSci Community Manager
+```
+
+### Follow-up for applicants
+
+Send it a few days before the training, with the course materials.
+
+```markdown
+Hello,
+
+This is a follow-up email about the training for people who applied to the rOpenSci Champions Program.
+
+For those who have registered, here is the course material with instructions on what to do before the workshop: [LINK TO THE MATERIALS]
+
+For those who still need to register, we hope that seeing the course content will convince you to sign up! If so, please register using this link: [REGISTRATION LINK]
+
+The date is [DATE] from [START TIME] to [END TIME] UTC. Those already registered should have a confirmation email with the time shown in their time zone.
+
+It is a [DURATION] course on [SHORT DESCRIPTION]. The course will be taught in [LANGUAGE].
+
+Our trainers:
+
+- [INSTRUCTOR NAME]: [SHORT BIO].
+- [INSTRUCTOR NAME]: [SHORT BIO].
+
+We look forward to seeing you!
+
+[NAME]
+rOpenSci Community Manager
+```
+
 ## Collaborative notes template {#sec-tpl-session-notes}
 
 *Used in:* @sec-training.
@@ -76,5 +148,5 @@ The summary with timestamps was also a request from Champions of the first cohor
 ::: callout-warning
 ## To do
 - Add the questions of the anonymous survey shared at the end of each session (what you liked most, what you liked least, rating from 1 to 5).
-- Add the reminder emails and Slack messages sent the day before and one hour before each session.
+- Add the reminder emails and Slack messages sent the day before and one hour before each session (the invitations are in @sec-tpl-training-invitations).
 :::
