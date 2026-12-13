@@ -69,11 +69,3 @@ Success will look like:
     -   Verbally, during training
 
     -   Via questionnaires / surveys
-
-## Team
-
-The roles needed to run the program are described in @sec-roles.
-
-## Program timeline
-
-The phases of a cohort and their dates are described in @sec-calendar.
