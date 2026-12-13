@@ -64,12 +64,132 @@ Reviewers are assigned with `assign_reviewers.R` (@sec-app-scripts).
 3. **Agree on clarifications, not on scores.** Write down how to read the ambiguous criteria, with examples. Do not change the rubric to force agreement.
 4. **After the session.** Share the notes with all reviewers before they start, and keep them to improve the rubric and the application questions for the next call.
 
-## Acceptance, rejection and status emails {#sec-tpl-selection-emails}
+## Emails to applicants {#sec-tpl-selection-emails}
 
-*Used in:* @sec-selection. Steps 5 and 11.
+*Used in:* @sec-recruitment and @sec-selection. 
 
-::: callout-warning
-## To do
-- Add clean templates for: acceptance and rejection for mentors, acceptance and rejection with feedback for Champions, and the status update when the review takes longer than planned.
-- The acceptance letters with next steps are in @sec-app-onboarding.
-:::
+### Application received {#sec-tpl-application-received}
+
+Send it to every applicant after the call closes, so they know their application arrived and what comes next.
+
+```markdown
+Subject: Your application to the rOpenSci Champions Program
+
+Hi {name},
+
+Thank you for applying to the rOpenSci Champions Program. We want to confirm that **we received your application** and that it is now part of the selection process.
+
+## What happens next?
+
+Over the next few weeks, the program team will review all applications. Each application is reviewed carefully, so this can take some time.
+
+When this stage is over:
+
+* We will contact the people selected for the next stage.
+* Everyone who applied will receive a notification with the result of the process.
+
+We ask for a little patience while we work on the reviews. In the meantime, you don't need to do anything else 🙂
+
+Thank you again for your interest and for the time you spent preparing your application.
+
+Best,
+[NAME]
+rOpenSci Community Manager
+```
+
+### Status update {#sec-tpl-selection-update}
+
+Send it when the selection takes longer than planned. Update the stages to say where the process is. If you already know it, add when you expect to share the results and to launch the program, as in the 2025 update.
+
+```markdown
+Subject: Update on the selection process of the rOpenSci Champions Program
+
+Hi {name},
+
+We hope you are doing well. We sincerely thank you for your interest in the program and for the time and effort you put into your application.
+
+We would like to share a short update on the selection process. We are currently reviewing the applications. At this stage, we have formed the new group of mentors, who carefully reviewed each application. Each application had two reviewers. We have also finished analyzing the results of the reviews and ranked each application. We are now in the final stage of the selection. This blog post describes the process in detail, if you would like to know more: https://ropensci.org/blog/2024/04/18/champions-program-2024/
+
+Given the number and the quality of the applications, this process takes time to ensure a fair and careful evaluation. We really appreciate your patience while we complete this stage.
+
+We expect to share the results in the coming weeks. In the meantime, please contact us if you have any questions.
+
+Thank you again for your interest and commitment.
+
+Best regards,
+[NAME]
+rOpenSci Community Manager
+```
+
+### Mentor not selected {#sec-tpl-mentor-not-selected}
+
+Step 5 of @sec-selection. The acceptance letter for mentors is in @sec-tpl-acceptance-mentor.
+
+```markdown
+Subject: rOpenSci Champions Program Notification
+
+Hi {name},
+
+Thank you for your application to the rOpenSci Champions Program. We have carefully reviewed all the applications and, unfortunately, at this time we will not be able to invite you to be part of the team of mentors.
+
+We really appreciate your interest and thank you for investing time and effort in applying to this program.
+
+We select mentors not only for their skills and experience, but also so that they match the interests and skills of our Champions.
+
+We hope you keep participating in the rOpenSci community, and we invite you to join our activities, such as [Community Calls](https://ropensci.org/commcalls/), [coworking sessions](https://ropensci.org/coworking/) and [software peer review](https://ropensci.org/software-review/). Your participation is very valuable.
+
+If you have any questions or need more information, don't hesitate to contact me by email.
+
+Best,
+[NAME]
+rOpenSci Community Manager
+```
+
+### Champion not selected {#sec-tpl-champion-not-selected}
+
+Step 11 of @sec-selection. The acceptance letter for Champions is in @sec-tpl-acceptance-champion. The email includes the reviewers' feedback (the `Feedback` column) and suggests a next step according to the type of project the person proposed (the `project` column). It also invites them to an open workshop (@sec-tpl-training-invitations).
+
+```markdown
+Subject: rOpenSci Champions Program Notification
+
+Hi {name},
+
+Thank you for applying to the rOpenSci Champions Program. We really value your interest and the time you spent on your application, as well as your patience during the process.
+
+We have reviewed a large number of applications and, this time, we will not be able to invite you to be part of this cohort.
+
+The people who reviewed your application share the following feedback:
+
+{Feedback}
+
+We would still like to invite you to keep participating in rOpenSci in other ways:
+
+{switch(project,
+'I want to be part of the review process as a reviewer' = 'As you are interested in being a reviewer, you can volunteer for this role. Learn more at https://ropensci.org/software-review/',
+'I want to submit a package to rOpenSci peer review' = 'You can still submit your package for review. Here is [the guide for authors](https://devguide.ropensci.org/softwarereview_author.html); we recommend reading the [section on aims and scope](https://devguide.ropensci.org/softwarereview_policies.html). If you have doubts, you can open a pre-submission inquiry at https://github.com/ropensci/software-review',
+'I want to develop a new package' = 'We organize events where you can learn and take part. To stay informed, subscribe to our newsletter (https://ropensci.org/news/) and check our events calendar (https://ropensci.org/events/).')}
+
+To learn about more ways to contribute, you can read this blog post: https://ropensci.org/blog/2022/09/13/contributing-ropensci/
+
+As in every edition, and to thank you for the effort of your application, we would like to invite you to the workshop [WORKSHOP NAME], taught by [INSTRUCTOR], on [DATE AND TIME, WITH UTC]. You can join here: [LINK]
+
+If you have questions or need more information, you can reply to this email.
+
+Thank you again for your interest in rOpenSci.
+
+Best regards,
+[NAME]
+rOpenSci Community Manager
+```
+
+### Champion not selected: finalists {#sec-tpl-champion-finalist}
+
+For applications that were among the best but were not selected. Use the email above and replace the paragraph that starts with "We have reviewed a large number of applications" with:
+
+```markdown
+We have reviewed a large number of applications, and we are happy to tell you that your application was among the best. However, this time we will not be able to invite you to be part of this cohort.
+
+Not being selected does not reflect the quality of your work: it comes from strategic decisions we make to build a balanced cohort. We consider several factors when selecting the final Champions: the interests of our mentors and the projects they are most excited to mentor, as well as balance in gender, countries and regions, and the diversity of project types.
+```
+
+Close with: "Thank you again for your interest in rOpenSci, and we hope to count on your participation in future opportunities."
