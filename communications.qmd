@@ -116,4 +116,18 @@ Communication with Champions and mentors takes place in the following spaces:
 
 The Program Manager share important information using always two channels: Slack and emails. Most of the time is the same message for both media.
 
+### Emails to applicants by stage
+
+Everyone who applies hears from us at each stage, so nobody is left waiting without news. We send these emails in bulk, personalized for each person, with carteropensci (@sec-infrastructure).
+
+| Stage | Email | Who receives it | Template |
+|---|---|---|---|
+| Recruitment | Invitation to apply and to share the call | Contacts of the program manager and previous applicants | @sec-tpl-rec-personal-email |
+| Call closes | Application received | All applicants | @sec-tpl-application-received |
+| Selection | Status update, if the selection takes longer than planned | All applicants | @sec-tpl-selection-update |
+| Mentors selected | Acceptance or not selected | Mentor applicants | @sec-tpl-acceptance-mentor, @sec-tpl-mentor-not-selected |
+| Champions selected | Acceptance or not selected (two versions) | Champion applicants | @sec-tpl-acceptance-champion, @sec-tpl-champion-not-selected, @sec-tpl-champion-finalist |
+| Open training | Invitation and follow-up | All applicants | @sec-tpl-training-invitations |
+| Onboarding | Introduction of each mentor and Champion | Each pair | @sec-tpl-intro-pair |
+
 What to do when Champions are disengaged and coffee chats are described in @sec-mentoring. Time zones are in @sec-inclusion, and communication tools in @sec-infrastructure.
