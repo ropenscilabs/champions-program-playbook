@@ -103,6 +103,14 @@ In the message, it is important to include when and where the program manager kn
 Remember to provide a way for individuals to be removed from future communications about the Champions Program.
 :::
 
+We send these emails with carteropensci (@sec-infrastructure), from a contact list with the name, email, language and how the program manager knows each person (`from_where`). The workflow is:
+
+1.  Update the contact list, and remove the people who already applied to the current call.
+2.  Filter the list by language, and by region when the cohort focuses on one. Send one batch per language, each with its own message.
+3.  Create the emails as drafts first, check a few of them, and then send them.
+
+People who applied to previous calls are also invited, unless they are not eligible for the current cohort. The template is in @sec-tpl-rec-personal-email.
+
 #### Other communities
 
 We create checklists with all the social media, Slack workspaces, and mailing lists where we will share the open call of the Champions Program. 
