@@ -2,17 +2,22 @@
 
 Payments, contracts and reports to the funder.
 
-## Champions Stipend
+## Payments for Champions, mentors and instructors
 
-NUMFocus is the rOpenSci fiscal sponsor and is responsible for paying the stipend. They have set up a process for payment requests.
+NumFOCUS is the rOpenSci fiscal sponsor and is responsible for paying Champions, mentors and instructors. They have set up a process for payment requests, and it is the same for the three roles: each person sends an invoice and fills out a payment request form.
 
-The program manager emails the Instructions for receiving payment for your fellowship as a rOpenSci Champion to every champion.
+The program manager emails the payment instructions to each person when their work is done: instructors after their workshops, and mentors and Champions at the end of the program.
 
 The full instructions are in @sec-tpl-stipend-instructions.
 
+## Contracts
+
+Payments above a certain amount (in the case of NUMFocus was 600USD) require a contract. A person who has more than one role may reach that amount and need a contract, or an addendum to an existing one. For example, a Champion of one cohort who becomes a mentor in the next, a mentor of two cohorts that overlap, or a mentor who also teaches a workshop.
+
+When planning the cohort (@sec-planning), add up what each person will receive across all their roles, and request the contracts early: payments cannot be made until they are signed. The email and the data for the contract request form are in @sec-tpl-contract-request. When the contract covers several payments, each person sends one invoice per payment. The cohort GitHub project has a task for it (@sec-app-scripts).
+
 ::: callout-warning
 ## To do
-- Contracts and payments for instructors and mentors, not only Champions.
 - Approving invoices.
 - Interim and final reports to the funder, and requesting a no-cost extension when needed.
 - US tax forms and known payment issues by country.

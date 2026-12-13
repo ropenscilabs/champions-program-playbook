@@ -1,45 +1,97 @@
-# Stipend payment instructions {#sec-app-stipend}
+# Payment instructions {#sec-app-stipend}
 
-*Used in:* @sec-administration. The program manager sends these instructions to every Champion. Fill in the amount and the grant name for each cohort.
+*Used in:* @sec-administration. The same process works for instructors, mentors and Champions. The program manager sends these instructions to each person when their work is done. Fill in the values in brackets for each cohort and role: they are in the grant and in each person's contract.
 
-## Instructions for receiving the stipend {#sec-tpl-stipend-instructions}
+## Instructions for receiving payment {#sec-tpl-stipend-instructions}
 
-1.  Champions must submit an **Invoice** with the following information:
+**Payment request**
 
-    -   Champions name, address, and email address
+-   Submit the payment request using this form: [link to the payment request form].
+-   Payment is issued within 30 days after approval by project leaders.
 
-    -   Address the invoice to *NumFOCUS, Inc., PO Box 90596, Austin, TX 78709*
+**Invoice**
 
-    -   The current date
+You must submit an invoice with the following information:
 
-    -   Invoice number
+-   Your name, address, and email address.
+-   Address the invoice to *NumFOCUS, Inc., PO Box 90596, Austin, TX 78709*.
+-   Next to or below the NumFOCUS name or address, include the grant code: *[grant code]*.
+-   The current date.
+-   A unique invoice number. If you sent an invoice before, the number should be different.
+-   Description, depending on your role:
+    -   Instructors: *Organization and delivery of workshops on [subject]. From [date of the first workshop] to [date of the last workshop].*
+    -   Mentors: *rOpenSci Champions Program stipend [Month of the start of the mentoring] to [Month of the Invoice]*.
+    -   Champions: *rOpenSci Champions Program stipend [Month of the start of the mentoring] to [Month of the Invoice]*.
+-   Amount: the amount in the statement of work of your contract, for example *[amount] USD* per workshop. If requested an hourly rate use 25USD.
 
-    -   Description: *"rOpenSci Champions Program stipend"*
+Here is an example of an invoice template: [link to the invoice template]. In some countries you may be required to use a template specified by your government.
 
-    -   Amount: *[stipend amount] USD*
+**Form fields**
 
-2.  Send the payment request using NUMFocus form.
+When you fill out the form, complete it with your data. A few fields relate to rOpenSci:
 
-    -   The form will request your bank account information or *PayPal* account.
+-   Program or Project Name: *rOpenSci*
+-   Grant Name, if applicable: *[grant name]*
+-   Budget Items: *[budget item]* (for example, *Contractors:Documentation* for instructors)
+-   Hourly rate: *[hourly rate] USD*
+-   Upload your invoice in PDF format.
 
-    -   In *Project Name* choose *rOpenSci*.
+If you have any questions, please contact [program manager name and email].
 
-    -   In specific grant write *[grant name]*
+::: callout-note
+Each person may need to fill out a W form for US taxes. There are different forms according to each person's status.
+:::
 
-    -   In *Item/Work Description* write *rOpenSci Champions Program Fellowship*
+::: callout-important
+## Known issues
 
-    -   Upload your invoice in PDF format.
+-   The name of the bank account holder must be the same as in the payment request form.
+-   PayPal can apply fees to the payment.
+-   Countries have different regulations and processes for payments in a foreign currency. Each person must know their country's details in order to get paid.
+:::
 
-        ::: callout-note
-        Each Champion will need to fill out a W form for US taxes. There are different forms to fill out according to Champion's status as a US Citizen.
-        :::
+## Contract request {#sec-tpl-contract-request}
 
-3.  Payment is issued within 30 days after approval by project leaders.
+*Used in:* @sec-administration. Send it when a person needs a contract, for example because they have more than one role. Once the contract is signed, the person can send the first invoice (@sec-tpl-stipend-instructions).
 
-    ::: callout-important
-    ## Know issues
+```markdown
+Hi [NAME],
 
-    -   The information on the name holder in the bank account must be the same as in the payment request form.
-    -   PayPal can apply fees to the payment.
-    -   Countries have different regulations and processes about payments in a foreign currency. Each champion must know their country's details in order to get pay.
-    :::
+To pay you for your participation as [ROLES] in the rOpenSci Champions Program, we need to sign a contract. Below are the instructions, with the data related to rOpenSci that you need to use in the form. The rest of the data are yours. Once the contract is signed, you can send the first invoice for [AMOUNT OF THE FIRST PAYMENT] USD.
+
+Let me know if you have any questions.
+
+[NAME]
+rOpenSci Community Manager
+```
+
+**Form:** [link to the contract request form]
+
+| Field | Value |
+|---|---|
+| Dates | [start date] - [end date] |
+| Total value | [total amount] USD |
+| Contract type | ICA |
+| Project | rOpenSci |
+| Project PI | [program manager name] |
+| Email | [program manager email] |
+| Grant type | [funder] |
+| Grant reference | [grant code] |
+| Contract value | [total amount] |
+| Hourly rate | [hourly rate] |
+| Category | "Award, gift, scholarships, sponsorships" |
+
+**Description of work and statement of work.** Adapt them to the person's roles. In contracts, the Champion role is called *Fellow*.
+
+A mentor in two cohorts that overlap:
+
+> **Description of work:** The contractor will participate in two cohorts of the rOpenSci Champions Program with the role of Mentor.
+>
+> **Statement of work:** The contractor will participate as a rOpenSci Champions Program Mentor for the cohort [YYYY-YYYY]. The contractor will participate as a rOpenSci Champions Program Mentor for the cohort [YYYY-YYYY].
+
+A Champion of one cohort who is a mentor in the next:
+
+> **Description of work:** The contractor will participate in two cohorts of the rOpenSci Champions Program with the roles of Fellow ([YYYY-YYYY]) and Mentor ([YYYY-YYYY]).
+>
+> **Statement of work:** The contractor will participate as a rOpenSci Champions Program Fellow for the cohort [YYYY-YYYY]. The contractor will participate as a rOpenSci Champions Program Mentor for the cohort [YYYY-YYYY].
+

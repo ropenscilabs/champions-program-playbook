@@ -2,7 +2,7 @@
 
 ![](images/media/image1.png){fig-alt="rOpenSci logo"}
 
-This playbook describes how rOpenSci runs the Champions Program: a 12-month program of training, mentoring and project development for people from historically and systematically excluded groups who want to contribute to rOpenSci and the broader open source and open science communities.
+This playbook describes how rOpenSci runs the Champions Program: a 12-month program of training, mentoring and project development for people from historically and systematically excluded groups who want to contribute to rOpenSci and the broader open source, research software and open science communities.
 
 ## Who this playbook is for
 
@@ -14,11 +14,11 @@ This playbook describes how rOpenSci runs the Champions Program: a 12-month prog
 The book has three parts and a set of appendices:
 
 - **Part I. The program**: what the program is, the roles needed to run it, the annual calendar and how the program evolved since 2022.
-- **Part II. Running a cohort**: one chapter per phase, in the order they happen, from planning the cohort to evaluating it. Each chapter explains what to do, when, who does it and why.
+- **Part II. Running a cohort**: one chapter per phase, in the order they happen, from planning to evaluation. Each chapter explains what to do, when, who does it and why. It also links to templates, tools and examples.
 - **Part III. Cross-cutting topics**: communications, infrastructure, administration, and inclusion, languages and accessibility.
 - **Appendices**: templates, examples and scripts. Chapters point to them as, for example, "Section D.1", and each template says in which chapter it is used.
 
-The content of the workshops is in the [Champions curriculum](https://champions-curriculum.ropensci.org), and the guidance for mentors is in the [Mentor Guidelines](https://ropensci-org.github.io/champions-mentor-guidelines/). This playbook links to them instead of repeating them.
+The content of the workshops is in the [Champions Program curriculum](https://champions-curriculum.ropensci.org), and the guidance for mentors is in the [Mentor Guidelines](https://ropensci-org.github.io/champions-mentor-guidelines/). This playbook links to them.
 
 Boxes marked **To do** show content that is still missing. Tips share advice from previous cohorts.
 
@@ -58,11 +58,14 @@ If you use or adapt this playbook, or learn something from it, we would love to 
 
 ## Acknowledgements
 
-The Chan Zuckerberg Initiative funded the four cohorts of the Champions Program. The first private version of this guide was developed with the Center for Scientific Collaboration and Community Engagement (CSCCE).
+The Chan Zuckerberg Initiative funded the four cohorts of the Champions Program. The first internal version of this playbook was developed with the Center for Scientific Collaboration and Community Engagement (CSCCE).
 
 The update of the Champions curriculum, this playbook and the new program website was done as part of Yanina Bellini Saibene's 2026 Sovereign Tech Fellowship, from the Sovereign Tech Agency.
 
+The long-term evaluation is developed as part of Yanina Bellini Saibene's 2027 Institute of Research Software Fellowship.
+
 Thank you to every Champion, mentor, instructor and reviewer. The program changed with each cohort thanks to your work and your feedback.
+
 
 ::: callout-warning
 ## To do
