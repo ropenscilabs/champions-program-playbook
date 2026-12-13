@@ -51,7 +51,7 @@ The reviewers initially consider the definite and possible yeses which may be up
 
 Once you have selected the top applicants, prepare individual messages to each person to inform them and request them to confirm their participation by a certain date. If for some reason a successful applicant can no longer participate, you can invite the next best applicant to take their place.
 
-After all selected mentors have confirmed their participation, prepare and sent messages to inform applicants who were no selected.
+After all selected mentors have confirmed their participation, prepare and sent messages to inform applicants who were no selected. The templates are in @sec-tpl-acceptance-mentor and @sec-tpl-mentor-not-selected.
 
 ## Step 6: Community manager assigns **Champions** applications to reviewers (1 week)
 
@@ -118,6 +118,8 @@ After all selected Champions have confirmed their participation, prepare message
 ::: callout-note
 When the review takes longer than planned, we inform the applicants the status of the process by email. 
 :::
+
+We send two versions of the email to applicants who were not selected: one for most applicants (@sec-tpl-champion-not-selected) and one for short-listed, which explains that the decision responds to the balance of the cohort and not to the quality of their application (@sec-tpl-champion-finalist). Both include the reviewers' feedback, a next step according to the type of project the person proposed, and an invitation to an open workshop. We send them with `carteropensci` (@sec-infrastructure).
 
 Templates for acceptance, rejection and status-update emails are in @sec-tpl-selection-emails.
 
