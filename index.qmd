@@ -18,11 +18,9 @@ The book has three parts and a set of appendices:
 - **Part III. Cross-cutting topics**: communications, infrastructure, administration, and inclusion, languages and accessibility.
 - **Appendices**: templates, examples and scripts. Chapters point to them as, for example, "Section D.1", and each template says in which chapter it is used.
 
-The content of the workshops is in the [Champions Program curriculum](https://champions-curriculum.ropensci.org), and the guidance for mentors is in the [Mentor Guidelines](https://ropensci-org.github.io/champions-mentor-guidelines/). This playbook links to them.
+The content of the workshops is in the [Champions Program curriculum](https://champions-curriculum.ropensci.org), and the guidance for mentors is in the [Mentor Guidelines](https://ropensci-org.github.io/champions-mentor-guidelines/). [The Champions Program website](https://champions-program.ropensci.org) also list paticipants and their projects as programs numbers.
 
 Boxes marked **To do** show content that is still missing. Tips share advice from previous cohorts.
-
-If you adapt the templates, replace the names, dates, amounts and links with your own, and never include data about participants.
 
 ## License
 
@@ -32,7 +30,7 @@ The materials of the [Champions curriculum](https://champions-curriculum.ropensc
 
 ## How to cite this work
 
-Bellini Saibene, Y. (2026). *rOpenSci Champions Program Playbook*. rOpenSci. <https://github.com/ropenscilabs/champions-program-playbook>
+Bellini Saibene, Y., ..., .... (2026). *rOpenSci Champions Program Playbook*. rOpenSci. <https://github.com/ropenscilabs/champions-program-playbook>
 
 ```bibtex
 @book{ropensci_champions_playbook_2026,
