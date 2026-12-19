@@ -2,7 +2,7 @@
 subject: 'Open call: rOpenSci Champions Program [YEAR]'
 ---
 
-Hi {name}, I have your contact because {switch(from_where, rladies = 'I know you from R-Ladies', latinr = 'we both take part in LatinR', carpentries = 'we are both instructors of The Carpentries', rOpenSci = 'you applied to the rOpenSci Champions Program before', 'we have met in the R community')}.
+Hi {name}, I have your contact because {switch(from_where, previous_applicant = 'you applied to a previous cohort of the rOpenSci Champions Program', info_event = 'you took part in one of the information events of the rOpenSci Champions Program', 'you are part of the R community')}.
 
 I'm writing to you as rOpenSci Community Manager to let you know that the call for the [YEAR] cohort of the Champions Program is open, [LANGUAGE AND REGION OF THE COHORT].
 
