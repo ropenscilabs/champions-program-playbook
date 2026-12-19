@@ -9,9 +9,14 @@ Running a cohort takes a program manager, instructors, mentors, application revi
 | Mentor | Review Champions applications and choose mentees, attend the mentor training, meet their Champion every month, give feedback on the project, connect them with people, programs and resources, and join the mentors' cohort meetings. Mentors receive a stipend, paid at the end of the program. | 12 months | 3 to 4 hours per month: 10 to 20 applications to review, a kick-off meeting, a 2-hour training, a 30-minute meeting with their Champion every month, project presentations, mentors cohort meetings, and a closing meeting with the evaluation interview |
 | Champion | Attend the training and the cohort meetings, develop their project, deliver an outreach activity and give feedback on the program. Champions who complete the program receive a stipend. | 12 months | 24 hours per month: the training sessions, monthly meetings with their mentor, quarterly cohort meetings, office hours, and work on the project and the outreach activity |
 | Application reviewer | Review Champions applications with the rubric. Reviewers are the current mentors and mentors from previous cohorts. | Selection | About 2 weeks |
-| Interviewer | Run the exit interviews with Champions and the focus group with mentors. CSCCE did it for the first two cohorts. | End of the cohort | Between 2 to 3 weeks |
+| Interviewer and notetaker | Run the exit interviews with Champions and mentors, and take notes. The Program Manager runs the interviews; for the first two cohorts CSCCE took notes, analysed the results and wrote the report (@sec-evaluation). | End of the cohort | Between 2 to 3 weeks |
 
 The details for each cohort are published on the program website, for [Champions](https://champions-program.ropensci.org/champions/) and for [mentors](https://champions-program.ropensci.org/mentors/). The tasks of each role are tracked as issues in the cohort GitHub project (@sec-app-scripts).
+
+::: callout-tip
+## What participants value in the Program Manager role
+In both evaluations, participants said they felt supported by the Program Manager. They mentioned clear communication about requirements, reminders by email and Slack, being available for one-to-one meetings, checking in early with pairs that were not meeting, flexibility when life got in the way (relocations, job changes, health issues), and help planning the outreach activities. Plan time for this work: it is a large part of the 15 hours a week.
+:::
 
 ## Partner organizations
 
