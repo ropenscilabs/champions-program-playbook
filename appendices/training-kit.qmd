@@ -132,21 +132,75 @@ We look forward to seeing you!
 rOpenSci Community Manager
 ```
 
+## Reminder and follow-up messages {#sec-tpl-training-reminders}
+
+*Used in:* @sec-training, steps 2, 3 and 14 of the checklist (@sec-tpl-session-checklist). Post them in the cohort's private Slack channel with `@channel`, and send the same text by email. The examples come from the 2026-2027 cohort, where they were written in Spanish.
+
+### One day before
+
+List what participants need to have ready, so the session can start on time.
+
+```markdown
+@channel For tomorrow's workshop on [TOPIC] you need to:
+
+- [WHAT TO HAVE READY, for example: have Git installed]
+- [WHAT TO INSTALL, for example: install the R package [PACKAGE] with this code:]
+
+    install.packages(
+      "[PACKAGE]",
+      repos = c("https://packages.ropensci.org", "https://cloud.r-project.org")
+    )
+
+- Zoom link: [ZOOM LINK]
+- Materials: [LINK TO THE MATERIALS]
+
+See you tomorrow!
+```
+
+Instructors can post this message themselves, with their own tone. For example, before a workshop on fixing Git problems, the instructor invited participants to share their worst Git situations.
+
+### One hour before
+
+```markdown
+Hello! @channel
+
+Today we have [SESSION, for example: the second session on Git and GitHub].
+See you in 60 minutes!
+[ZOOM LINK]
+Materials: [LINK TO THE MATERIALS]
+```
+
+### After the session
+
+```markdown
+Hello! Here are the video and the materials of the workshop on [TOPIC]:
+
+- Recording: [LINK TO THE RECORDING]
+- Passcode: [PASSCODE]
+- Slides and explanation: [LINK TO THE MATERIALS]
+- Shared notes: [LINK]
+- Feedback survey: [LINK]
+```
+
+Share the recording only in the private channel and by email: all the material is only shared with the cohort. The full list of materials to share is in step 14 of the checklist.
+
 ## Collaborative notes template {#sec-tpl-session-notes}
 
 *Used in:* @sec-training.
 
-::: callout-warning
-## To do
-- Add the collaborative note-taking template (also usable in pad.riseup.net).
-:::
+Each workshop in the [Champions curriculum](https://champions-curriculum.ropensci.org) has its own shared notes. Copy them from the workshop's chapter to create the collaborative note-taking document for the session (step 1 of @sec-tpl-session-checklist). Check with Champions that the tool is accessible for them; [pad.riseup.net](https://pad.riseup.net) is an alternative to Google Docs.
 
 ## Session feedback survey {#sec-tpl-session-feedback}
 
-*Used in:* @sec-training.
+*Used in:* @sec-training and @sec-evaluation. Share the link in the chat during the last 5 minutes of every training session, and after kick-off and cohort meetings. The same form works for all of them: the first question says which meeting the answer is about. Before each cohort, update the form, for example to add the cohort.
 
-::: callout-warning
-## To do
-- Add the questions of the anonymous survey shared at the end of each session (what you liked most, what you liked least, rating from 1 to 5).
-- Add the reminder emails and Slack messages sent the day before and one hour before each session (the invitations are in @sec-tpl-training-invitations).
-:::
+**Champions Program Meeting Feedback**
+
+We ask you for a quick anonymous feedback on the meeting in order to improve them.
+
+1. Which meeting are you providing feedback on? *You can use the name of the meeting.*
+2. What did you like the most? *For example, something we have to maintain, a positive thing we did.*
+3. What did you like the least? *For example, something you would like to see changed or improved.*
+4. Can you rate this meeting? *On a scale from 1 (worst) to 5 (best).*
+
+After each session, read the answers and decide what to improve for the next one (step 12 of @sec-tpl-session-checklist).

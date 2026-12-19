@@ -5,8 +5,9 @@ These scripts automate repetitive parts of running a cohort. The code and full d
 | Script | What it does | Used in |
 |---|---|---|
 | `github_projects/gh_project_manager.R` | Creates a GitHub Project v2 for a cohort, with every program task as an issue (labels and milestones included). Downloads a cohort's issues to reuse them in the next one. | All chapters |
-| `github_projects/issues-cp.csv` | The task list for a cohort: 98 issues in 8 milestones. Base for the next cohort. | All chapters |
+| `github_projects/issues-cp.csv` | The task list for a cohort: 124 issues in 10 milestones, based on the 2026-2027 cohort. Base for the next cohort. | All chapters |
 | `assign_reviewers/assign_reviewers.R` | Randomly assigns two independent reviewers to each application, with balanced workload, conflicts of interest and a connected reviewer network. | @sec-selection |
+| `send_emails/send_emails.R` | Sends personalized emails in bulk from Markdown templates, through Gmail. Includes example templates and a made-up contact list. | @sec-recruitment, @sec-selection, @sec-communications |
 
 **Never commit data about participants.** Use application IDs instead of names and keep links to internal forms as placeholders.
 
@@ -16,3 +17,12 @@ These scripts automate repetitive parts of running a cohort. The code and full d
 2. Edit the CSV: replace `YYYY-YYYY` in the label with the new cohort, fill in assignees, and add, remove or update tasks.
 3. Create the new cohort's project and issues from the edited CSV.
 4. At the end of the cohort, download the issues again: that CSV is the base for the next cohort.
+
+## Sending personalized emails
+
+1. Prepare the contact list or the list of applicants, outside the repository, with one row per person and the columns the template uses.
+2. Write or adapt the template: a Markdown file with the subject in a YAML header and columns between curly braces, such as `{name}`. The templates for each stage are listed in @sec-communications.
+3. Send one batch per language. Preview the emails, create them as drafts, check a few, and then send them.
+
+The sender and the Google credentials are read from environment variables, so they are never stored in the code. See `scripts/README.md` for the setup.
+

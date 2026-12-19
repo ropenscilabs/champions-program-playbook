@@ -5,10 +5,11 @@ described in **Appendix K. Scripts and automation** of the playbook.
 
 | Folder | Script | What it does | Playbook chapter |
 |---|---|---|---|
-| `github_projects/` | `gh_project_manager.R` | Creates a GitHub Project v2 for a cohort, with every program task as an issue (labels and milestones included). Downloads a cohort's issues to reuse them in the next one. | Planning a cohort; Infrastructure and tools |
-| `github_projects/` | `issues-cp.csv` | The task list for a cohort: 124 issues in 10 milestones, based on the 2026-2027 cohort. Base for the next cohort. | All chapters in Part II |
-| `github_projects/` | `issues_template.csv` | A short example of the CSV format. | Appendix K |
-| `assign_reviewers/` | `assign_reviewers.R` | Randomly assigns two independent reviewers to each application, with balanced workload, conflicts of interest and a connected reviewer network. | Selection and matching |
+| [`github_projects/`](#cohort-task-list-with-github-projects) | `gh_project_manager.R` | Creates a GitHub Project v2 for a cohort, with every program task as an issue (labels and milestones included). Downloads a cohort's issues to reuse them in the next one. | Planning a cohort; Infrastructure and tools |
+| [`github_projects/`](#cohort-task-list-with-github-projects) | `issues-cp.csv` | The task list for a cohort: 124 issues in 10 milestones, based on the 2026-2027 cohort. Base for the next cohort. | All chapters in Part II |
+| [`github_projects/`](#cohort-task-list-with-github-projects) | `issues_template.csv` | A short example of the CSV format. | Appendix K |
+| [`assign_reviewers/`](#assigning-reviewers-to-applications) | `assign_reviewers.R` | Randomly assigns two independent reviewers to each application, with balanced workload, conflicts of interest and a connected reviewer network. | Selection and matching |
+| [`send_emails/`](#sending-personalized-emails) | `send_emails.R` | Sends personalized emails in bulk from Markdown templates, through Gmail. | Recruitment; Selection and matching; Communications |
 
 > TODO: turn these scripts into an R package.
 
@@ -16,6 +17,20 @@ described in **Appendix K. Scripts and automation** of the playbook.
 keep links to internal forms as placeholders such as
 `[Link to the Airtable form]`, 
 and keep real reviewer lists and assignments in the private cohort folder.
+
+## Contents
+
+- [Cohort task list with GitHub Projects](#cohort-task-list-with-github-projects): create a GitHub project for each cohort with all the program tasks.
+  - [Yearly workflow](#yearly-workflow)
+  - [Requirements](#requirements)
+  - [CSV format](#csv-format)
+  - [Main functions](#main-functions)
+  - [Examples](#examples)
+- [Assigning reviewers to applications](#assigning-reviewers-to-applications): assign two independent reviewers to each application.
+- [Sending personalized emails](#sending-personalized-emails): send emails in bulk to applicants and contacts.
+  - [Requirements](#requirements-1)
+  - [Templates](#templates)
+  - [Workflow](#workflow)
 
 ## Cohort task list with GitHub Projects
 
@@ -118,6 +133,8 @@ Use `is_org = TRUE` when `owner` is an organization.
 `repo` arguments; `download_issues()` also filters by `state` (`"open"`,
 `"closed"`, `"all"`) and `labels_filter`.
 
+[Back to contents](#contents)
+
 ## Assigning reviewers to applications
 
 ```r
@@ -149,3 +166,96 @@ What it guarantees:
 Record the `seed` you used, so the draw can be reproduced.
 
 Run `Rscript assign_reviewers/assign_reviewers.R` to see an example with 79 applications and 12 reviewers.
+
+[Back to contents](#contents)
+
+## Sending personalized emails
+
+`send_emails/send_emails.R` sends one email per row of a data frame, from a
+Markdown template. It is a thin wrapper around the
+[mailmerge](https://github.com/andrie/mailmerge) and
+[gmailr](https://gmailr.r-lib.org/) packages. We use it to invite people to
+apply, to confirm that applications arrived, to update applicants on the
+selection, and to send the results. The emails for each stage are listed in
+the Communications chapter of the playbook.
+
+| File | What it is |
+|---|---|
+| `send_emails/send_emails.R` | The `send_emails()` function |
+| `send_emails/example.R` | An example: filter the contacts, preview, create drafts |
+| `send_emails/example-contacts.csv` | A made-up contact list with the columns the templates use |
+| `send_emails/templates/personal-invitation.md` | Invitation to apply, personalized by how you know each person |
+| `send_emails/templates/application-received.md` | Confirmation that the application arrived |
+
+More templates are in Appendices B, C and D of the playbook.
+
+### Requirements
+
+```r
+install.packages(c("gmailr", "pak"))
+pak::pak("andrie/mailmerge")
+```
+
+1. **Google credentials.** Create an OAuth client of type "Desktop app" in a
+   Google Cloud project of your organization, with the Gmail API enabled, and
+   download its JSON file. Keep it outside any repository. The
+   [gmailr documentation](https://gmailr.r-lib.org/) explains the steps.
+2. **Environment variables.** Add the sender and the path to the JSON file to
+   your `.Renviron` (`usethis::edit_r_environ()`), and restart R:
+
+   ```
+   CHAMPIONS_SENDER_EMAIL=you@example.org
+   GMAILR_OAUTH_CLIENT=/path/to/your-google-oauth-client.json
+   ```
+
+   The code never stores an email address or a credential.
+
+### Templates
+
+A template is a Markdown file with a YAML header for the subject. Use the
+columns of the data frame between curly braces, or R code that uses them:
+
+```markdown
+---
+subject: 'Your application to the rOpenSci Champions Program'
+---
+
+Hi {name},
+
+I have your contact because {switch(from_where,
+  previous_applicant = 'you applied to a previous cohort of the program',
+  info_event = 'you took part in one of the information events of the program',
+  'you are part of the R community')}.
+```
+
+Always give `switch()` a last value without a name. If a row has a value of
+`from_where` that is not in the list and there is no default, glue returns an
+empty text and the whole email is empty.
+
+### Workflow
+
+```r
+source("scripts/send_emails/send_emails.R")
+
+contacts <- read.csv("contacts.csv", fileEncoding = "UTF-8")  # outside the repository
+
+# One batch per language, each with its own template
+contacts_en <- contacts[contacts$language == "English", ]
+
+send_emails(contacts_en, "scripts/send_emails/templates/personal-invitation.md")  # preview
+send_emails(contacts_en, "scripts/send_emails/templates/personal-invitation.md",
+            send = "draft")                                                       # drafts
+```
+
+1. Update the contact list and remove the people who already applied.
+2. Split the list by language, and by region when the cohort focuses on one.
+3. Preview the emails, then create them as drafts. mailmerge asks for
+   confirmation before creating drafts or sending.
+4. Check a few drafts in Gmail, and send them from there, or run again with
+   `send = "immediately"`.
+
+Keep contact lists and applicant data out of any repository: they contain
+personal data. Include in every invitation a way to ask not to receive more
+emails.
+
+[Back to contents](#contents)

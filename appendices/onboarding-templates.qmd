@@ -127,6 +127,52 @@ The training materials are published in the [Champions curriculum](https://champ
 
 - Template Shared Notes - KickOff 2022-2023 *(clean template to be added)*
 
+### Kick-off checklist {#sec-tpl-kickoff-checklist}
+
+Before the meeting:
+
+- [ ] Agree on the date and time.
+- [ ] Create the Zoom meeting.
+- [ ] Send the invitations to everyone (mentors and Champions).
+- [ ] Update the slides.
+- [ ] Create the shared document for note-taking.
+- [ ] Update the meeting feedback form, for example to add the cohort (@sec-tpl-session-feedback).
+
+During the meeting:
+
+- [ ] Welcome everyone.
+- [ ] Record the meeting.
+- [ ] Share the materials.
+
+After the meeting:
+
+- [ ] Share the materials and the recording.
+
+## Introducing each mentor and Champion {#sec-tpl-intro-pair}
+
+*Used in:* @sec-onboarding and @sec-mentoring. Send one email to each pair after the final match, before their first one-to-one meeting. In the 2026-2027 cohort it was sent in Spanish; the version below is in English.
+
+```markdown
+Hi {name} and {name},
+
+I am very happy to write to you to introduce you formally, since you will be working as a team this year in the rOpenSci Champions Program.
+
+{name}, {name} will be your mentor during the program. {name}, {name} is very eager to learn and to share; {sentence about the person}. I am sure you will make a great team.
+
+Next steps:
+
+- The kick-off meetings for Champions will be on {dates} (you can choose which one to attend; I shared them by email and on Slack).
+- After that, we will work on the blog post introducing the new cohort.
+- The formal training of the program starts on {date}.
+
+I recommend that you schedule a first meeting during {month}, to get to know each other, share expectations and start getting organized. If you need anything along the way, don't hesitate to write to me.
+
+Thank you both for being part of this community and for investing in growing together!
+
+Warm regards,
+[NAME]
+```
+
 ::: callout-warning
 ## To do
 - Add the form used to collect information for the website and the blog post (fields and instructions, such as writing the bio in first person).

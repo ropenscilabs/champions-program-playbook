@@ -36,8 +36,13 @@ The tools and spaces used to run the program and to communicate with participant
 
 ## Tools for communications and documentation
 
-A useful R package called rocartero sends out personalized emails, 
-and the Community Manager only has to give an email template and list of names.
+**carteropensci** is an R package that sends personalized emails in bulk from the rOpenSci Gmail account. It is a thin wrapper around the [mailmerge](https://github.com/andrie/mailmerge) and gmailr packages: the Community Manager gives it an email template in Markdown and a data frame with one row per person.
+
+- The template can use the columns of the data frame between curly braces, for example `{name}`, or R code such as `switch(from_where, ...)` to change a sentence for each person.
+- `send_emails()` can preview the emails, create them as drafts or send them. Always create drafts first and check a few.
+- When the emails go out in different languages, split the data by language and send each batch with its own template.
+
+The package lives in the private `rosadmin/carteropensci` repository. A public version of the same function, with example templates, is in `scripts/send_emails/` (@sec-app-scripts). Keep contact lists and applicant data out of any repository: they contain personal data. The templates used at each stage are listed in @sec-communications.
 
 Another program called Quartificate creates quarto books automatically:
 [*rOpenSci Community Contributing
