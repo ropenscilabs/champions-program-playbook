@@ -199,7 +199,7 @@ This is an example of Slack work spaces were we share about the Champions Progra
 
 ## Personal invitation email {#sec-tpl-rec-personal-email}
 
-*Used in:* @sec-recruitment. Sent with carteropensci (@sec-infrastructure) to people the program manager knows, and to people who applied to previous calls. The first sentence changes for each person according to the `from_where` column of the contact list, so the email says where you know each other. In the 2026-2027 call the email was in Spanish; the version below is in English.
+*Used in:* @sec-recruitment. Sent with carteropensci (@sec-infrastructure) to people who applied to previous cohorts and to people who took part in the program's information events, such as Community Calls and application clinics. The first sentence changes for each person according to the `from_where` column of the contact list, so the email says how the person is connected to the program. The last value of `switch()`, without a name, is used when `from_where` has any other value: without it, the whole email would be empty. In the 2026-2027 call the email was in Spanish; the version below is in English.
 
 ```markdown
 ---
@@ -207,10 +207,9 @@ subject: 'Open call: rOpenSci Champions Program [YEAR]'
 ---
 
 Hi {name}, I have your contact because {switch(from_where,
-rladies = 'I know you from R-Ladies',
-latinr = 'we both take part in LatinR',
-carpentries = 'we are both instructors of The Carpentries',
-rOpenSci = 'you applied to the rOpenSci Champions Program before')}.
+previous_applicant = 'you applied to a previous cohort of the rOpenSci Champions Program',
+info_event = 'you took part in one of the information events of the rOpenSci Champions Program',
+'you are part of the R community')}.
 
 I'm writing to you as rOpenSci Community Manager to let you know that the call for the [YEAR] cohort of the Champions Program is open, [LANGUAGE AND REGION OF THE COHORT].
 

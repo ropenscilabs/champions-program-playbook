@@ -103,7 +103,7 @@ In the message, it is important to include when and where the program manager kn
 Remember to provide a way for individuals to be removed from future communications about the Champions Program.
 :::
 
-We send these emails with carteropensci (@sec-infrastructure), from a contact list with the name, email, language and how the program manager knows each person (`from_where`). The workflow is:
+We send these emails with carteropensci (@sec-infrastructure), from a contact list with the name, email, language and how each person is connected to the program (`from_where`): for example, they applied to a previous cohort or took part in an information event of the program. The workflow is:
 
 1.  Update the contact list, and remove the people who already applied to the current call.
 2.  Filter the list by language, and by region when the cohort focuses on one. Send one batch per language, each with its own message.
