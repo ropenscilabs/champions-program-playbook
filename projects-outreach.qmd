@@ -2,11 +2,52 @@
 
 Champions develop the project they proposed in their application and an outreach activity for their community. This chapter covers how the program supports both. How we communicate about projects and outreach activities is in @sec-communications.
 
+## Project tracks
+
+Champions choose one of three tracks in their application:
+
+- **New package.** Develop a new R package, following the rOpenSci development guide, with the goal of submitting it to peer review.
+- **Submit a package to peer review.** Improve an existing package (tests, documentation, dependencies, error messages) and go through rOpenSci software peer review as an author.
+- **Reviewer.** Learn to review packages and complete at least one review for rOpenSci.
+
+Most Champions choose the first two tracks. In the 2025-2026 call, 73 of the 95 applications proposed a new package, 15 a package for peer review and 7 the reviewer track.
+
+Peer review can happen in other languages. A Champion of the pilot had the first rOpenSci peer review in Spanish, another had the first bilingual review, and a Champion of the 2025-2026 cohort is piloting peer review in Portuguese. Involve the peer review team early, so they can plan editors and reviewers (@sec-inclusion).
+
+## Scoping the project
+
+The project in the application is a starting point. In the evaluations, the most common project problem was scope: projects that were too ambitious for the time available, and work that started only after the training ended, so it piled up at the end of the program.
+
+- Tell Champions at onboarding that work on the project starts in the first month.
+- Use the project scoping checklist in the first mentor meetings (@sec-tpl-scoping-checklist).
+- Give examples of well-scoped projects from previous cohorts, from the [program gallery](https://champions-program.ropensci.org/galeria/index.html).
+
+::: callout-tip
+A Champion of the second cohort advised new Champions to define a small, achievable project, set a fixed time each week to work on it, and split it into weekly targets.
+:::
+
+### The reviewer track
+
+Champions in the reviewer track said they could have done more during the program. The package development tracks have a clear product; the reviewer track depends on packages becoming available for review. To make it clearer:
+
+- Offer the chance to shadow an experienced reviewer.
+- Plan more than one review, with more autonomy in each one.
+- Plan activities for the waiting time, such as helping other Champions test their packages.
+- Pair reviewers with mentors who have experience reviewing for rOpenSci or other systems based on rOpenSci process (like JOSS or JOSE).
+
+## Results
+
+The projects and outreach activities of each cohort are in the [program gallery](https://champions-program.ropensci.org/galeria/index.html) and in the wrap-up blog posts (@sec-tpl-comm-wrapup). Projects of the pilot cohort, for example, included packages for official survey data, spatial data of a country, remote sensing, agroclimatic indices and teaching programming; several were accepted in rOpenSci and published on CRAN.
+
+## Outreach activity
+
+Each Champion delivers at least one outreach activity for their home institution or local community, ideally in their own language. Champions of the first cohorts taught workshops, gave talks at RLadies+ chapters, R user groups, universities and conferences, joined Community Calls, and wrote blog posts in English, Spanish and Portuguese. A list of types of activities, to help Champions choose, is in @sec-tpl-outreach-types.
+
+Mentors and the Program Manager help Champions plan the activity, and the community team helps promote it (@sec-communications). At the end of the program, Champions present their projects in a public closing event (@sec-offboarding). Some activities had lasting effects: a workshop restarted a local R user group after the pandemic, and a Champion of the pilot later taught the Git and GitHub workshop to the next cohort.
+
 ::: callout-warning
 ## To do
-- Describe the project tracks (new package, submitting a package for peer review, becoming a reviewer) and how they connect to rOpenSci software peer review, including reviews in other languages, group reviews and the generative AI disclosure.
-- Add short examples of results from cohorts 1 to 3, linking the wrap-up blog posts.
-- Describe the public closing event where Champions present their projects.
+- Add the generative AI disclosure for peer review.
 :::
 
 ## Resources and support for Champions’ outreach activities
