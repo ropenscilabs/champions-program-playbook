@@ -55,6 +55,7 @@ We have blind people being participants in our program. Here are practices to co
 
 ::: callout-warning
 ## To do
+- Review and add more advice as the one in our training session for events.
 - Add details on captions, transcripts, summaries with timestamps and accessible note-taking tools used in the sessions.
 - Cultural differences when applicants present themselves and when reviewers evaluate them (from the 2026 rubric blog post).
 :::
