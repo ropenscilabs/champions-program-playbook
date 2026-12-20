@@ -38,3 +38,38 @@ Original list in the playbook:
 - Add the fields of the form mentors use to report each monthly meeting.
 - Decide if this appendix is necessary, we have everything in the mentors handbook.
 :::
+
+## Project scoping checklist {#sec-tpl-scoping-checklist}
+
+*Used in:* @sec-projects-outreach.
+
+Champions and mentors review this checklist in their first meetings, to turn the project proposed in the application into a plan for the program year. It follows the recommendations of the 2023-2024 evaluation.
+
+**Goal and track**
+
+- [ ] The project has one main goal that fits in one sentence.
+- [ ] The track is clear: new package, submitting a package to peer review, or reviewer.
+- [ ] We know what "done" looks like at the end of the program (for example, the package submitted to peer review, or one review finished).
+
+**Time**
+
+- [ ] The plan fits the monthly hours of the program, after the training sessions and the outreach activity (@sec-roles).
+- [ ] Try to work on the project starts in the first month, not after the training phase is over.
+- [ ] There is a fixed time each week to work on the project.
+
+**Milestones**
+
+- [ ] The project is split into monthly milestones, written in the shared meeting document.
+- [ ] We know which training sessions each milestone depends on.
+- [ ] There is a smaller version of the goal if something gets delayed.
+
+**Reviewer track**
+
+- [ ] The Champion has read the rOpenSci review guide and attended the peer review workshops.
+- [ ] We have talked with the Program Manager and/or the peer review team about available packages, and the plan includes more than one review, with more autonomy in each one.
+- [ ] There is something to do while waiting for a package, such as shadowing an experienced reviewer or helping other Champions test their packages.
+
+**Support**
+
+- [ ] We know whom to ask about what: the mentor, the Program Manager, the peer review team or the cohort.
+
