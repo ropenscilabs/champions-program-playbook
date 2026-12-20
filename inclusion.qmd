@@ -2,27 +2,60 @@
 
 The program brings together people from many regions, languages and circumstances. This chapter collects the practices that make participation possible across those differences.
 
-## Time Zone Concerns
+## Time zones
 
-Given the explicit goal of including a diverse range of people in the
-champion program, the issue of time zones has emerged, we have
-a expand of 14 hour time differences. 
-It is important to organize training sessions accommodating these time zones, and to take into account that some part of the world have Daylight Savings time in March and November which disrupt typical time differences.
+The pilot cohorts brought together people with up to 14 hours of time difference. Time zones were the main reason why some mentors and Champions met rarely, and why some Champions could not attend live sessions.
 
-An important solution is to ask for the applicant’s time zone in the
-application form for the champion program to ensure match mentor-menttee with some working-hour overlap in which they are able to meet.
+- Ask for the applicant's time zone in the application form, and match mentors and Champions with some overlap in working hours (@sec-selection).
+- Schedule training sessions for the time zones of the cohort, and offer some sessions twice if needed.
+- Remember that Daylight Saving Time starts and ends on different dates in different countries, around March and November, and changes the usual time differences.
+- Running cohorts by region, as the Latin America cohorts since 2025, reduces the problem.
 
-A helpful resource for planning across time zones is this [*Time Zone
-Converter – Time Difference
-Calculator*](https://www.timeanddate.com/worldclock/converter.html)
-which allows you to compare times in several time zones at once and
-determine whether it is during waking hours or not.
+::: callout-tips
+The [Time Zone Converter](https://www.timeanddate.com/worldclock/converter.html) compares several time zones at once and shows whether a time falls in waking hours.
+:::
+
+## Asynchronous participation
+
+Champions and mentors have other responsabilities while they are participating in the program. To make participation possible without attending everything live:
+
+- Record the training sessions and cohort meetings, and share the recordings only with the cohort.
+- Keep all resources in one place (recordings, templates, FAQs), pin it in the cohort Slack channel and link it in reminder emails.
+- Agree on asynchronous communication between mentors and Champions (@sec-mentoring).
+
+Recordings help, but participants said that watching a recording is not the same as being there. Keep the live sessions as the main format, and use recordings as a backup.
+
+## Financial support
+
+Stipends make participation possible for people who could not otherwise dedicate time to the program. In the evaluations, 72% of the pilot respondents and 83% of the second cohort respondents agreed that the stipend was important for their participation. Champions, mentors and instructors are paid (@sec-administration).
+
+## Languages
+
+The program started in English and moved to Spanish for the Latin America cohorts in 2025.
+
+- **Running a cohort in another language.** For the Spanish cohorts, we translated the program website, the application forms, the FAQs, the rubric, the pledge, the Mentor Guidelines, and the slides for onboarding, kick-off meetings and training. The call, the information events and the application clinic were in Spanish, and applications are written in Spanish.
+- **Communication in two languages.** Blog posts and social media about the program are published in English and Spanish.
+- **Translation tools.** The R packages [babeldown](https://docs.ropensci.org/babeldown/) and [babelquarto](https://docs.ropensci.org/babelquarto/) support the translation and publication of multilingual documents and books, such as the curriculum and the development guide.
+- **Curriculum.** The [Champions curriculum](https://champions-curriculum.ropensci.org) is published in English, Spanish and Portuguese.
+- **Peer review in other languages.** rOpenSci software peer review has been done in Spanish, in English and Spanish at the same time, and a pilot in Portuguese started in the 2025-2026 cohort. We also did the Portuguese translation of the rOpenSci development guide (@sec-projects-outreach).
+- **Outreach.** Champions and community members shared the program and taught in English, Spanish and Portuguese. We also have outreach activities in French, Arabic and Turkish.
+
+## Accessibility
+
+We have blind people being participants in our program. Here are practices to consider:
+
+- No expectation that people with the same disability will have the same accessibility practices. 
+- Share slides and materials before the sessions.
+- Use tools that work with screen readers for all the material, including your templates and shared notes documents.
+- Record sessions, and add captions or transcripts when possible.
+- Add alternative text to images in all the program artifacts, like training materials, the website, the blog posts and this playbook.
+- Share all artifact in a call: video, subtitles, transcript, chat and summary of the call.
+- Edit the subtitles or close captions to fix errors, for example people, packages and platforms names.
+
 
 ::: callout-warning
 ## To do
-- Accessibility of materials: captions, transcripts, summaries with timestamps, accessible note-taking tools, screen readers.
-- Running the program in several languages: cohorts in English and Spanish.
-- Outreach by the program (and the champions) in English, Spanish, Portuguese, Turkish, French. 
-- The curriculum in three languages, and peer reviews in other languages.
+- Review and add more advice as the one in our training session for events.
+- Add details on captions, transcripts, summaries with timestamps and accessible note-taking tools used in the sessions.
 - Cultural differences when applicants present themselves and when reviewers evaluate them (from the 2026 rubric blog post).
 :::

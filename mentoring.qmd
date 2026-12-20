@@ -14,7 +14,10 @@ but can be shorter or longer depending on both people’s needs and availability
 ::: callout-note
 The program expectation is that mentors will contact their mentee and organize the first meeting.  
 One of the topic to discuss during that meeting is how they will work together during the program.
+After that first meeting, the Champion takes the initiative to schedule the following meetings. Making this explicit helps: in the pilot, some Champions did not know who should reach out to whom, or what to ask their mentor.
 :::
+
+Pairs are matched by language and time zone during the selection (@sec-selection). In the pilot, the pairs that reported problems were mostly the ones with large time differences.
 
 Mentor and champion pairs are expected to decide on meeting times and platforms with each other and are provided with a
 [*list*](https://ropensci-org.github.io/champions-mentor-guidelines/mentors-tools.html#meeting-tools) of potential collaboration platforms including Zoom, Slack, WhatsApp,
@@ -28,6 +31,14 @@ for their first meeting with their mentees and asked to set an agenda with goals
 possible areas they can investigate, and expectations for each other. 
 Mentors are expected to complete a form to confirm with the
 community manager that these monthly meetings are taking place.
+
+### Working asynchronously
+
+Not every pair can meet often. Agree in the first meeting on:
+
+- How to communicate between meetings (Slack, email or another tool) and the expected response time.
+- A shared document for the meeting agenda and notes (@sec-tpl-first-meeting). Champions who used it said it helped them set goals for the next four weeks and adjust when they did not meet them.
+- Where to find the program resources: recordings, templates and FAQs. Pin them in the cohort Slack channel and link them in reminder emails.
 
 Subsequent meetings between the two will be structured as a check-in to ensure that the champion is keeping up with their goals and to answer any questions they may have. 
 The meeting template document also provide agenda suggestion for these meetings. 
@@ -50,7 +61,14 @@ Mentors also have cohort meetings each quarter, to share tips and tricks and upd
 
 After training sessions, the Champions may benefit from office hours and / or co-working sessions to ask questions about what they’ve learned and apply it to their own package development projects.
 
-rOpenSci staff can hots this office and co-working hours.
+rOpenSci staff can host these office hours and co-working sessions.
+
+In the second cohort, attendance to optional office hours and co-working sessions was low, mostly because of lack of time, even though Champions wanted to know each other better. Activities with a concrete goal work better than open drop-in sessions:
+
+- A group project, for example contributing together to an existing rOpenSci package or building a small tool.
+- Peer code review sessions, where Champions test each other's code and troubleshoot errors.
+- Hackathon-style co-working with a shared goal.
+- Short show-and-tell updates, in a cohort meeting or in the Slack channel, to share progress and celebrate milestones.
 
 ## Coffee Chats
 

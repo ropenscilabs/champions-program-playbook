@@ -46,14 +46,21 @@ Champions present their projects to the community in a public event, such as a C
 
 ### After the program
 
-Many participants keep contributing to the community after the program, and the program depends on them:
+Many participants keep contributing to the community after the program, including differents program's roles:
 
 -   **Mentors.** Champions can become mentors in later cohorts. For example, three Champions of the 2025-2026 cohort are mentors in the 2026-2027 cohort.
 -   **Application reviewers.** Mentors from previous cohorts help review the Champions applications (@sec-selection).
 -   **Instructors.** Former Champions teach workshops of the curriculum (@sec-training).
 -   **Authors.** Champions and mentors write blog posts about their projects and their experience.
+-   **Translators.** Champions and mentors translate different materials developed for or during the program. 
 
-In the one-to-one meetings at the end of the program, ask each Champion how they would like to keep participating.
+In both evaluations, every interviewed Champion and mentor wanted to stay involved with rOpenSci, but in the pilot and some did not know how to keep participating. Make the paths explicit:
+
+-   In the one-to-one meetings at the end of the program, ask each Champion how they would like to keep participating, and point them to concrete opportunities: mentoring, reviewing applications, reviewing packages, teaching, translating, contribute to a package or writing.
+-   Present the paths for contributing to rOpenSci in the final meeting.
+-   Organize alumni meetups at R conferences, such as useR! and LatinR.
+-   Celebrate alumni achievements in the rOpenSci channels, and share them with the current cohort.
+-   Follow up 12 and 24 months after the end of the program (@sec-tpl-follow-up).
 
 The offboarding tasks are tracked in the cohort GitHub project under the *Offboarding* milestone (@sec-app-scripts).
 

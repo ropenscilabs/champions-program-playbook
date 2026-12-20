@@ -4,14 +4,16 @@ The program has run four cohorts since 2022, all funded by the Chan Zuckerberg I
 
 ## Cohorts
 
-| Cohort | Language and region | Applications | Champions | Mentors |
-|---|---|---|---|---|
-| 2022-2023 (pilot) | English, worldwide | 74 Champions, 28 mentors | 10 | 10 |
-| 2023-2024 | English, worldwide | 97 Champions, 28 mentors | 10 | 10 |
-| 2025-2026 | Spanish, Latin America | 95 Champions, 26 mentors | 10 | 10 |
-| 2026-2027 | Spanish, Latin America | 80 Champions, 18 mentors | 11 | 11 |
+| Cohort | Language and region | Applications | Champions | Mentors | Completed |
+|---|---|---|---|---|---|
+| 2022-2023 (pilot) | English, worldwide | 74 Champions, 28 mentors | 10 | 10 | 9 Champions |
+| 2023-2024 | English, worldwide | 97 Champions, 28 mentors | 10 | 10 | 8 Champions, one more with an extension |
+| 2025-2026 | Spanish, Latin America | 95 Champions, 26 mentors | 10 | 10 | 9 Champions |
+| 2026-2027 | Spanish, Latin America | 80 Champions, 18 mentors | 11 | 11 | In progress |
 
 Source: _Champions Program Airtable database_ 
+
+The 2025-2026 call reached applicants from 22 countries. Of the 95 Champions applications, 73 proposed a new package, 15 proposed to submit a package to peer review and 7 wanted to become reviewers. The selected Champions came from 7 countries.
 
 
 ## Recruitment
@@ -35,6 +37,8 @@ In the 2026-2027 cohort, 79 of the 81 Champions applications passed the first ch
 In the first cohort we shared a spreadsheet with the rubric and the full application the reviewer need to review, but that format can be hard to read, so in the second cohort we also provide a document in PDF format of each application when reviewers requested. 
 
 For the third and fourth we create Airtable views with the applications, so reviewer could navigate their applications in spreadsheet or full record form. 
+
+In the pilot, some pairs in very different time zones met rarely. From the second cohort on, mentors choose their mentees during the selection, and we match pairs by language and time zone.
 
 ## Onboarding
 
@@ -135,6 +139,8 @@ The two introduction posts are listed in @sec-tpl-comm-intro-posts.
 During all the pilot of the Champions Program, we discuss and documents our processes. We also change those base on our participant and community feedback. We write a series of blog post, organize events and delivered a series of talk to document and share what has been learned so far. Here are examples:
 
 ## Evaluation
+
+Each evaluation led to changes in the next cohort. The table in @sec-evaluation lists the main recommendations and what we changed.
 
 In the inaugural program run-through, the Program Manager sent out assessment surveys to the Champions and mentors, and also ran 1-1 interviews with Champions and a focus group with the mentors.
 There are example documents and templates below to send out to Champions and mentors, and to run the interviews and focus groups.
