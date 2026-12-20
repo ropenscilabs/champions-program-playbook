@@ -1,7 +1,7 @@
 # Evaluation and assessment {#sec-evaluation}
 
 As the program comes to an end, there are a few ways to assess whether it has met its goals.
-At the end of each cohort, the Program Manager sends assessment surveys to Champions and mentors, and runs 30-minute one-to-one interviews with each Champion and each mentor.
+At the end of each cohort, the Program Manager sends assessment surveys to Champions and mentors, and runs one-to-one interviews of about 45 minutes with each Champion and each mentor.
 
 The goals and indicators of success are in @sec-overview.
 
@@ -12,11 +12,30 @@ The goals and indicators of success are in @sec-overview.
 | Anonymous feedback survey | Participants in each training session | End of each session | @sec-tpl-session-feedback |
 | Meeting report | Mentors | After each monthly meeting | @sec-tpl-meeting-report |
 | Anonymous exit survey | Champions and mentors | End of the cohort, before the interviews | @sec-tpl-exit-survey, @sec-tpl-exit-survey-mentors |
-| One-to-one interviews, 30 minutes | Champions | End of the cohort | @sec-tpl-interview |
-| One-to-one interviews, 30 minutes | Mentors | End of the cohort | @sec-tpl-interview-mentors |
+| One-to-one interviews, about 45 minutes | Champions | End of the cohort | @sec-tpl-interview |
+| One-to-one interviews, about 45 minutes | Mentors | End of the cohort | @sec-tpl-interview-mentors |
 | Follow-up | Champions | 12 and 24 months after the end | @sec-tpl-follow-up |
 
 The assessment plan, with goals, timeline and logistics, is in @sec-tpl-assessment-plan, and the invitation emails in @sec-tpl-survey-emails and @sec-tpl-interview-emails. The offboarding meeting explains these steps to the cohort (@sec-offboarding). The first cohorts ran a focus group with mentors instead of individual interviews (@sec-evolution); its guide is in @sec-tpl-focus-group.
+
+::: callout-tip
+Plan 45 minutes for each interview. Some fit in 30 minutes, but many participants want to add reflections at the end, and they should not feel rushed. Ask someone else to take notes so the interviewer can focus on the conversation.
+:::
+
+::: callout-note
+**Interview all participants, including those who did not complete the program.** Participants who leave the program before completing it can provide valuable insights into the reasons behind their decision and help identify opportunities for improvement. However, reaching and interviewing participants who did not complete the program has been challenging so far, and we have not yet been successful in doing so.
+:::
+
+## Who runs the evaluation
+
+The Program Manager sends the surveys and runs the interviews. For the first two cohorts, CSCCE support the instruments design, joined the interviews as notetaker, analysed the results and wrote the assessment reports. From the 2025-2026 cohort on, the rOpenSci team runs the whole process with the same instruments, translated into Spanish.
+
+| Cohort | Exit survey | Champions interviews | Mentors |
+|---|---|---|---|
+| 2022-2023 (pilot) | 7 of 10 Champions answered | 9 of 10 Champions, February 2024 | Focus group |
+| 2023-2024 | December 2024: 6 Champions (60%) and 5 mentors (50%) answered | 8 Champions (one in writing), April and May 2025 | 4 individual interviews, June 2025 |
+
+Response rates to the exit survey were lower than to the interviews. Sending the survey right after the last meeting, and before the interviews, helps.
 
 ## What we look at
 
@@ -37,24 +56,40 @@ Sources: [Measuring the impact of community management](https://ropensci.org/blo
 
 ## Results of the first two cohorts
 
-CSCCE evaluated the first two cohorts (2022-2024) independently, with exit surveys and individual interviews with all participants:
+CSCCE evaluated the first two cohorts (2022-2024) independently. In both cohorts:
 
-- 100% of respondents in both cohorts felt welcome and included, and felt their contributions were valued.
-- 100% felt more confident to contribute to open source initiatives; between 86% and 100% felt better prepared to develop, improve and submit R packages to peer review.
-- 100% would recommend the program.
-- Two packages reached CRAN, all interviewed Champions of the second cohort presented at conferences, including LatinR, and at least two job opportunities came directly from work done in the program.
-- Champions taught workshops, joined R-Ladies groups and translated open science resources in their communities.
-- Completion was above 80% in both cohorts.
+- 100% of survey respondents felt welcome and included, and felt their contributions were valued.
+- 100% felt adequately supported by the Program Manager.
+- 100% felt more confident to contribute to open source initiatives, and would recommend the program.
+- Every interviewed Champion and mentor wanted to stay involved with rOpenSci, and several wanted to become mentors or reviewers.
+- Completion was 9 of 10 Champions in the pilot and 8 of 10 in the second cohort (one Champion left the program and one got an extension).
+- Most respondents said the stipend was important for their participation: 72% in the pilot and 83% in the second cohort.
 
-Participants of the first cohort rated the training sessions 4.6 out of 5 on average ([training wrap-up](https://ropensci.org/blog/2023/08/04/champions-program-training/)).
+**Pilot cohort (2022-2023).** Participants rated the training sessions 4.6 out of 5 on average ([training wrap-up](https://ropensci.org/blog/2023/08/04/champions-program-training/)). Champions valued the new skills, including facilitation and communication, and the community built within the cohort. Between 86% and 100% felt better prepared to improve and submit their packages to peer review, but fewer felt ready to review packages, because most of them worked on their own package. Four Champions said their participation already benefited their local R user groups or universities. The main challenges were scoping projects to the time available, starting the project only after the training, unclear expectations about the mentor's role, and time zones that kept some pairs from meeting.
+
+**Second cohort (2023-2024).** All respondents felt prepared to develop and improve an R package, and to lead a workshop or event in their community; fewer felt ready to submit a package to peer review or to review one. All interviewed Champions mentioned positive career outcomes. Mentors valued taking part in the selection, and pairs matched by language and time zone had stronger relationships than in the pilot. The challenges were connecting with other Champions (office hours and co-working sessions had low attendance), finding time and catching up with recorded sessions, and a reviewer track that felt less defined than the package development track.
+
+Champions in both cohorts taught workshops, gave talks at conferences such as LatinR, joined RLadies+ chapters and translated open science resources in their communities. At least two job opportunities came directly from work done in the program.
 
 ## Using the results
 
-Evaluation is useful when it changes decisions. Some examples:
+Evaluation is useful when it changes decisions. This table shows what the evaluations recommended and what we changed.
 
-- Feedback on the training led to sessions offered at fixed times, more time for exercises and separate sessions for beginners (@sec-evolution).
-- Mapping the countries of applicants led to more outreach in Africa, Asia and Oceania.
-- Measuring agreement between reviewers led to changes in the rubric (@sec-rubric-design).
+| Finding | Change | Where it is described |
+|---|---|---|
+| Time zones kept some mentors and Champions from meeting (pilot) | Pairs are matched by language and time zone when possible| @sec-selection, @sec-mentoring |
+| Unclear expectations about the mentor's role (pilot) | Mentoring kick-off meeting separate from mentors trainning, guidance in a mentor handbook, mentor monthly charter and mentors cohort meetings | @sec-mentoring |
+| Unclear time commitment (pilot) | Monthly time estimates for each role, mentor monthly charter and a pledge for Champions | @sec-roles, @sec-onboarding |
+| Mixed levels of experience (pilot) | Training in tracks, with core and optional sessions | @sec-training |
+| Champions asked to know training dates in advance (pilot) | Fixed day and time for all sessions, shared at onboarding | @sec-evolution |
+| Mentors could help choose their mentees (pilot) | Mentors review applications and make the final selection | @sec-selection |
+| Projects started late, after the training (pilot) | Projects can start at the beginning of the program, with scoping support | @sec-projects-outreach |
+| Low attendance to office hours and co-working (second cohort) | Group activities, peer code review and show-and-tell sessions | @sec-mentoring |
+| Hard to follow live sessions across time zones (second cohort) | Recorded sessions, cohorts by region and language, a central place for resources | @sec-inclusion |
+| Reviewer projects less defined (second cohort) | Scoping checklist and more than one package to review | @sec-projects-outreach |
+| Champions did not know how to stay involved (both cohorts) | Paths after the program discussed at offboarding, more detail on training session | @sec-offboarding |
+
+Other examples: mapping the countries of applicants led to more outreach in Africa, Asia and Oceania, and measuring agreement between reviewers led to changes in the rubric (@sec-rubric-design).
 
 ## Reporting
 
@@ -64,5 +99,4 @@ Evaluation is useful when it changes decisions. Some examples:
 ::: callout-warning
 ## To do
 - Add the evaluation results of the 2025-2026 cohort.
-- Add who runs the interviews now.
 :::
