@@ -69,3 +69,8 @@ Success will look like:
     -   Verbally, during training
 
     -   Via questionnaires / surveys
+
+## Beyond rOpenSci
+
+All the training materials of the program are published with open licenses, and other communities have used them. The Netherlands eScience Center adapted the mentor training for its own fellowship program, and communities such as Euro-BioImaging and Bioconductor asked rOpenSci for advice on their ambassador and champions programs. This playbook aims to make that reuse easier.
+
