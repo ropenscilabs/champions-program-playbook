@@ -44,12 +44,13 @@ The program started in English and moved to Spanish for the Latin America cohort
 
 We have blind people being participants in our program. Here are practices to consider:
 
-- No expectation that people with the same disability will have the same accessibility practices 
+- No expectation that people with the same disability will have the same accessibility practices. 
 - Share slides and materials before the sessions.
 - Use tools that work with screen readers for all the material, including your templates and shared notes documents.
 - Record sessions, and add captions or transcripts when possible.
 - Add alternative text to images in all the program artifacts, like training materials, the website, the blog posts and this playbook.
 - Share all artifact in a call: video, subtitles, transcript, chat and summary of the call.
+- Edit the subtitles or close captions to fix errors, for example people, packages and platforms names.
 
 
 ::: callout-warning
