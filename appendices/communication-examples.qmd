@@ -108,6 +108,8 @@ For example for the package eph organize a Community Call in Spanish. These are 
 
 ## Wrap-up {#sec-tpl-comm-wrapup}
 
+The projects and outreach activities of all cohorts are collected in the [program gallery](https://champions-program.ropensci.org/galeria/index.html), and all blog posts about the program are under the [champions-program tag](https://ropensci.org/tags/champions-program/) of the rOpenSci blog. Some wrap-up posts:
+
 * [rOpenSci Champions Pilot Year: Projects Wrap-Up](https://ropensci.org/blog/2024/03/20/champions-program-projects-cohort1/)
 
 ## Documenting the program {#sec-tpl-comm-documenting}
@@ -120,8 +122,30 @@ For example for the package eph organize a Community Call in Spanish. These are 
 
 * Talk: [A mentoring & training program for Scientific Open Source Champions](https://docs.google.com/presentation/d/1-aneDjY1NsBCN_jfRMVl0aB8fddWbdGlxbGQfdr5fkY/edit#slide=id.ge23cc3131b_0_32)
 
-::: callout-warning
-## To do
-- Add other examples from the last two cohorts.
-- Evaluate if for blog post is better to link to the label from  our website.
-:::
+## Types of outreach activities {#sec-tpl-outreach-types}
+
+*Used in:* @sec-projects-outreach.
+
+Champions choose at least one outreach activity. This list gives ideas, from activities that take a few hours to activities that take several weeks. Most of them were done by Champions and mentors of previous cohorts.
+
+| Type | Examples | Effort |
+|---|---|---|
+| Talk | A talk about their project or about rOpenSci at an R user group, an RLadies+ chapter, a university seminar or a conference; a lightning talk | Low to medium |
+| Workshop | Teach package development, Git and GitHub, or how to make a package multilingual; a workshop for people who were not selected in the program | Medium to high |
+| Community Call or webinar | Present their package in an rOpenSci Community Call, in their own language; join a panel about the program | Medium |
+| Meetup | Organize or restart a local meetup, a co-working session or a hackathon | Medium to high |
+| Writing | A blog post or tech note for the rOpenSci blog, a tutorial or vignette, an article for a local newsletter | Low to medium |
+| Translation | Translate or review a translation of a blog post, a chapter of the development guide, curriculum materials or package documentation | Medium |
+| Guidelines | Write a short guideline or checklist for a topic related to package development or maintenance | Medium  |
+| Peer group | Start a study group or a peer group on package development or peer review in their institution | Medium to high |
+| Mentoring and teaching | Help others with their first package, or teach a session of the program curriculum in a later cohort | Medium |
+| Outreach for the program | Talk about the Champions Program in local groups, share the call, take part in an information event or application clinic | Low |
+| Social media | A thread or short video about their project, before and after an event | Low |
+
+Tips:
+
+- Choose the activity early and add it to the monthly milestones.
+- Activities in the Champion's own language and community have more reach in that community.
+- Use the rOpenSci branding folder and slide templates.
+- Tell the community team about the activity in advance, so they can promote it (@sec-communications).
+- Record the activity, or share slides and materials, so it can be listed in the program gallery.
