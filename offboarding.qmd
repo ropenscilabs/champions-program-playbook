@@ -38,7 +38,7 @@ The instruments and their timing are described in @sec-evaluation.
 
 ### Certificate of participation
 
-Champions who complete the program receive a certificate of participation, together with the stipend.
+Champions and mentors who complete the program receive a certificate of participation, together with the stipend. The Program Manager issues and signs it. It lists the workshops attended, the mentoring meetings and the total hours, so participants can present it to their universities and employers. The template is in @sec-tpl-certificate.
 
 ### Public closing event
 
@@ -63,8 +63,3 @@ In both evaluations, every interviewed Champion and mentor wanted to stay involv
 -   Follow up 12 and 24 months after the end of the program (@sec-tpl-follow-up).
 
 The offboarding tasks are tracked in the cohort GitHub project under the *Offboarding* milestone (@sec-app-scripts).
-
-::: callout-warning
-## To do
-- Add who issues the certificate and a template for it (Appendix G).
-:::
