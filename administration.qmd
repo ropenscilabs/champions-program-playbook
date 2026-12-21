@@ -8,17 +8,24 @@ NumFOCUS is the rOpenSci fiscal sponsor and is responsible for paying Champions,
 
 The program manager emails the payment instructions to each person when their work is done: instructors after their workshops, and mentors and Champions at the end of the program.
 
-The full instructions are in @sec-tpl-stipend-instructions.
+The program manager approves the invoices before the fiscal sponsor pays them. The full instructions are in @sec-tpl-stipend-instructions.
+
+::: callout-note
+The process for paying for the services provided by the various program roles may vary from one organization to another. We recommend to check with the administrative department to determine the best process for your organization and program. 
+:::
 
 ## Contracts
 
 Payments above a certain amount (in the case of NUMFocus was 600USD) require a contract. A person who has more than one role may reach that amount and need a contract, or an addendum to an existing one. For example, a Champion of one cohort who becomes a mentor in the next, a mentor of two cohorts that overlap, or a mentor who also teaches a workshop.
 
-When planning the cohort (@sec-planning), add up what each person will receive across all their roles, and request the contracts early: payments cannot be made until they are signed. The email and the data for the contract request form are in @sec-tpl-contract-request. When the contract covers several payments, each person sends one invoice per payment. The cohort GitHub project has a task for it (@sec-app-scripts).
+When planning the cohort (@sec-planning), add up what each person will receive across all their roles, and request the contracts early: payments cannot be made until they are signed. The email and the data for the contract request form are in @sec-tpl-contract-request. The program manager signs the contracts on behalf of the program. When the contract covers several payments, each person sends one invoice per payment. The cohort GitHub project has a task for it (@sec-app-scripts).
+
+::: callout-note
+## Payments to people in different countries
+Participants live in many countries, and the payment process can ask them for different tax forms, bank information or documents depending on where they live. These requirements change over time, so we do not document them here. Tell participants to expect questions specific to their country, and give them time to answer: problems with forms and bank details are the most common cause of delayed payments.
+:::
 
 ::: callout-warning
 ## To do
-- Approving invoices.
 - Interim and final reports to the funder, and requesting a no-cost extension when needed.
-- US tax forms and known payment issues by country.
 :::
