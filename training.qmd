@@ -20,34 +20,11 @@ The content of every workshop, with slides, exercises and notes for instructors,
 |---|---|---|
 | [Mentoring](https://champions-curriculum.ropensci.org/mentoring/mentors.html) | Mentor training and orientation | 1 (mentors) |
 | [Collaborative software development](https://champions-curriculum.ropensci.org/git/software-community-intro.html) | Developing software together; basic and advanced Git (history, collaboration) | 4 |
-| [R package development](https://champions-curriculum.ropensci.org/packages/code-quality.html) | Code quality and style; package development mechanics for beginners (3 sessions); advanced package development | 5 |
+| [R package development](https://champions-curriculum.ropensci.org/packages/code-quality.html) | Code quality and style; package development mechanics for beginners (3 sessions); advanced package development; generative AI and R package development | 5 |
 | [Software peer review](https://champions-curriculum.ropensci.org/review/review-process.html) | How rOpenSci does peer review, including the use of generative AI; hands-on review workshop | 2 |
 | [Community management and outreach](https://champions-curriculum.ropensci.org/community/oss-contribution.html) | Contributing to open projects; how to give a memorable talk; how to organize a wonderful event | 3 |
 
 How the workshops changed since the first cohort is in @sec-evolution.
-
-### Generative AI in the development cycle
-
-Generative AI is covered in two places:
-
-- **Peer review workshop.** The workshop on how rOpenSci does peer review includes the rOpenSci policy on generative AI: what authors have to disclose and how reviewers can use these tools (@sec-projects-outreach).
-- **Lesson "La IA en el ciclo de desarrollo".** A lesson of the workshop [Tu primer paquete de R: de la idea al paquete](https://yabellini.github.io/desarrollo_paquetes/index.html), in Spanish, with about 8 minutes of explanation and 12 minutes of exercises ([lesson](https://yabellini.github.io/desarrollo_paquetes/episodios/09-ia-en-el-ciclo.html)). It was tested in person at LatinR 2026. It is not yet part of the Champions curriculum.
-
-The lesson starts from the idea that the package development cycle (`load_all()`, `test()`, `document()`, `check()`) is the same with or without AI: knowing how to do each step by hand is what allows you to review what a model produces. It covers:
-
-- Three ways to use a model, from less to more autonomy: chat, client and agent.
-- For each task, deciding whether to delegate it, ask for a draft and review it, or do it by hand, depending on the cost of an error. Design decisions stay with the person.
-- Reviewing code and tests written by AI, with exercises to find errors in a generated function and its test.
-- Risks and how to protect yourself: work with Git and backups, read every change before accepting it, and never paste passwords, keys or private data in a chat.
-- Short and precise requests, and an `AGENTS.md` file to describe the package to an agent.
-- The rOpenSci practices: review all generated content before others read it, write personal communication yourself (for example replies to issues), and always disclose the use of AI.
-
-We plan to offer the lesson online during 2027 to all Champions and mentors who speak Spanish, from all cohorts, and then add it to the curriculum. It answers questions that mentors raised in the 2026-2027 check-in, for example how to deal with code that others wrote with an LLM (@sec-tpl-mentors-cohort-meetings).
-
-::: callout-warning
-## To do
-- Add the lesson to the Champions curriculum and update the tables of workshops when it is included.
-:::
 
 ## Training Session Organization
 
