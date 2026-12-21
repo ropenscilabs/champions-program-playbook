@@ -14,11 +14,7 @@ Original list in the playbook:
 
 *Used in:* @sec-mentoring.
 
-::: callout-warning
-## To do
-- Add a clean copy of the first-meeting template: agenda, goals, areas to explore and expectations.
-- Add the agenda suggestions for follow-up meetings and the final meeting.
-:::
+The agendas for the first meeting, the meetings in between and the last meeting are in the [Mentorship Meetings](https://ropensci-org.github.io/champions-mentor-guidelines/mentorship-meetings.html) chapter of the Mentor Guidelines, which also links to the meeting notes template.
 
 ## Monthly charter {#sec-tpl-monthly-charter}
 
@@ -68,11 +64,18 @@ Based on the charter of the 2026-2027 cohort. In this cohort the training sessio
 
 *Used in:* @sec-mentoring.
 
-::: callout-warning
-## To do
-- Add the fields of the form mentors use to report each monthly meeting.
-- Decide if this appendix is necessary, we have everything in the mentors handbook.
-:::
+Mentors fill in a short Airtable form after each monthly meeting with their Champion:
+
+| Question | Answer |
+|---|---|
+| Cohort | Choose from a list |
+| Mentor | Your name, from a list |
+| Month of the meeting | Text |
+| Status of the meeting | Occurred; Scheduled; Mentee canceled; Mentee didn't show; Other |
+| Notes | What you talked about, decisions and next steps |
+
+The answers are stored in the *Meetings* table of the program's Airtable base (@sec-infrastructure).
+
 
 ## Project scoping checklist {#sec-tpl-scoping-checklist}
 
