@@ -6,10 +6,42 @@ Rubrics, review materials and emails for the selection process described in @sec
 
 *Used in:* @sec-selection. Step 3.
 
-::: callout-warning
-## To do
-- Add the mentors rubric: dimensions, scale and what each score means.
-:::
+We have used the same rubric for mentors in all cohorts. Reviewers score four dimensions; three more are filled in automatically from the answers in the application form, and reviewers can check them and add notes. The maximum total is 17 points.
+
+**Dimensions scored by the reviewer**
+
+| Dimension | Application question | Score | What it means |
+|---|---|---|---|
+| Repository | Link to GitHub or GitLab | 1 | Has a GitHub or GitLab account and clearly knows how to use it |
+| | | 0 | Has no GitHub or GitLab account |
+| Motivation | Why would you like to be a mentor for the rOpenSci Champions Program? | 3 | Shows strong cultural competence, ability to work with others, and a desire to share knowledge or give back; understands what a mentor is |
+| | | 2 | Shows moderate cultural competence, ability to work with others and desire to share knowledge; understands what a mentor is |
+| | | 1 | Shows little or no cultural competence, ability to work with others or desire to share knowledge |
+| Mentoring experience | Share an example of when you successfully helped someone else | 3 | Significant experience mentoring or supervising others, and describes how a relationship was mutually beneficial |
+| | | 2 | Some experience mentoring or supervising others, and describes how a relationship was mutually beneficial |
+| | | 1 | Little or no experience mentoring or supervising others, or says little about how the relationship was mutually beneficial |
+| rOpenSci participation | How do you participate in the rOpenSci community? | 3 | Significant engagement with rOpenSci, with contributions relevant to the mentoring task |
+| | | 2 | Has contributed to rOpenSci, but not in areas related to the Champions projects |
+| | | 1 | Is a member of the rOpenSci community or has used rOpenSci packages or materials |
+| | | 0 | No previous engagement with rOpenSci |
+
+Reviewers can add notes about the R packages or code in the repository.
+
+**Dimensions filled in from the application form**
+
+| Dimension | Answer in the form | Score |
+|---|---|---|
+| Package development | Has developed an R package and submitted it to rOpenSci peer review | 3 |
+| | Has developed an R package published on CRAN | 2 |
+| | Has developed an R package not submitted to CRAN | 2 |
+| | Has not developed an R package, but contributes to one or more | 1 |
+| | Has not developed an R package | 0 |
+| Code review | Has been an rOpenSci editor | 3 |
+| | Has reviewed code for rOpenSci or another organization | 2 |
+| | Has not reviewed code, but went through rOpenSci peer review as an author | 1 |
+| | Has not reviewed code | 0 |
+| Systematically excluded group | Self-identifies as a member of a group systematically excluded from the open source community | 1 |
+| | Does not | 0 |
 
 ## Champions rubric {#sec-tpl-rubric-champions}
 
@@ -39,10 +71,30 @@ How to design and review the rubric is in @sec-rubric-design.
 
 *Used in:* @sec-selection. Steps 3 and 7.
 
-::: callout-warning
-## To do
-- Add the columns of the review spreadsheet (application ID, reviewer, one score per dimension, reasons, feedback for the applicant).
-:::
+Each reviewer receives a workbook with four sheets:
+
+| Sheet | Content |
+|---|---|
+| Instructions | How many applications to review and the deadline |
+| Rubric | The rubric, with the column where each dimension is scored |
+| Scoring template | One row per application and reviewer, where the reviewer fills in the scores |
+| Applicants_Full | All the answers of the applications assigned to the reviewer |
+
+Columns of the scoring template for mentors:
+
+| Column | Filled by | Content |
+|---|---|---|
+| Name | Program Manager | Applicant's name or application ID |
+| Reviewer | Program Manager | Reviewer's name |
+| Package, Review, SEG | Formula | Score taken from the answer in the application form (lookup in Applicants_Full) |
+| Repo, Motivation, Experience mentoring, rOpenSci | Reviewer | Score for each dimension of the rubric |
+| Total | Formula | Sum of all dimensions |
+| Average | Formula | Average of the totals of the two reviewers |
+| Notes | Reviewer | Reasons for the scores |
+| Other positive elements | Reviewer | Strengths that the rubric does not capture |
+| Feedback | Reviewer | Feedback that can be shared with the applicant |
+
+The Champions workbook has the same structure, with one column per dimension of the Champions rubric. Since the third cohort, reviewers can also read the applications in Airtable views (@sec-evolution).
 
 ## Reviewer assignment and agreement analysis {#sec-tpl-agreement-analysis}
 
