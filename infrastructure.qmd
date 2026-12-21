@@ -59,6 +59,128 @@ Recruitment uses two kinds of public events (@sec-recruitment). Both are online,
 
 Examples of past events are in @sec-tpl-rec-events. Reminders and good practices for online sessions are in @sec-tpl-training-reminders and @sec-inclusion.
 
+## Airtable base
+
+Applications, selection decisions and participant information are stored in one Airtable base with seven tables: *Champions* and *Mentors*, with one record per application; *SelectedApplicantsData*, with the information of the people selected; *Pledge*, with the Champions' agreements; *Meetings*, with the mentors' monthly meeting reports; *Feedback*, with the feedback on each meeting and training session; and *Training-Feedback*, with the survey at the end of the training. Each table is fed by an Airtable form, so applicants never see the base itself: forms are anonymous and every answer becomes a record. Reviewers work with Airtable views of the applications assigned to them (@sec-selection).
+
+### Champions table
+
+The *Champions* table has one record per application, for all cohorts. The `cohort` field (single select, one option per cohort) separates the calls, so the same table keeps the history of the program and makes it possible to compare cohorts and to recognize people who applied before.
+
+| Group | Fields | Type | Filled by |
+|---|---|---|---|
+| Record | `id` | Auto number | Airtable |
+| Contact and profile | `name`, `email`, `country`, `pronouns`, `timeZone`, `language` | Text, email | Applicant |
+| | `git`, `social_media`, `website` | URL | Applicant |
+| | `affiliation`, `communities` | Long text | Applicant |
+| | `self-identify-seg` | Checkbox: self-identifies as a member of a group systematically excluded from open source | Applicant |
+| Experience and project | `pkgDevelopment` (English) or `pkgDevelopmentSpanish` (Spanish) | Single select with five levels, from "never developed an R package" to "went through rOpenSci peer review" | Applicant |
+| | `project` (English) or `projectSpanish` (Spanish) | Single select with the three tracks: new package, submit a package to peer review, reviewer | Applicant |
+| | `pkgRepo` | URL of the package repository, when there is one | Applicant |
+| | `projectDescription` | Long text | Applicant |
+| | `PDFs` | Attachment: agreement document. When the applicant wants to work on a package they did not create or do not maintain, they upload a document (for example, an email printed as PDF) where the authors or maintainers agree with the project | Applicant |
+| Motivation | `motivationWhy`, `motivationLocal`, `motivationCommunity`, `motivationTime` | Long text: why they want to join, expected impact in their local community, what matters when participating in a community of practice, and how they will make time for the program | Applicant |
+| Other answers | `slack`, `takerOpenSciTraining`, `appliedBefore` | Checkbox: already in the rOpenSci Slack, took rOpenSci training, applied to a previous call | Applicant |
+| Review | `Reviewer1`, `Reviewer2` | Text: the two reviewers assigned to the application (@sec-app-scripts) | Program Manager |
+| | `Feedback` | Long text: feedback from the reviewers that can be shared with the applicant (@sec-tpl-champion-not-selected) | Program Manager |
+| Decision | `Reject`, `Preselected`, `selected` | Checkbox: rejected in the first check, finalist, selected | Program Manager |
+
+The scores of each reviewer are kept in the review spreadsheets (@sec-tpl-review-sheet), and the decision is recorded back in the base with the checkboxes. The email scripts read the contact fields and `Feedback` from an export of the base (@sec-app-scripts).
+
+### Mentors table
+
+The *Mentors* table has the same logic: one record per mentor application, for all cohorts, with the `cohort` field.
+
+| Group | Fields | Type | Filled by |
+|---|---|---|---|
+| Record | `Id` | Auto number | Airtable |
+| Contact and profile | `name`, `email`, `country`, `pronouns`, `languages`, `timeZone` | Text, email | Applicant |
+| | `git`, `social_media`, `website` | URL. | Applicant |
+| | `affiliation`, `community` | Long text | Applicant |
+| | `self-identify-seg` | Checkbox | Applicant |
+| Experience | `pkgDevelopment` (English) or `pckDevelopmentSpanish` (Spanish) | Single select with five levels of package development experience | Applicant |
+| | `codeReview` (English) or `codeReviewSpanish` (Spanish) | Single select with four levels, from "have not reviewed code" to "have been an rOpenSci editor" | Applicant |
+| | `mentorTo` (English) or `mentorToSpanish` (Spanish) | Multiple select: the tracks they can mentor (new package, peer review as author, reviewer) | Applicant |
+| Motivation | `whyMentor`, `example`, `selfIdentifyROpenSci` | Long text: why they want to be a mentor, an example of when they helped someone, and how they participate in rOpenSci | Applicant |
+| Decision | `Selected`, `Rejected` | Checkbox | Program Manager |
+| | `ReviewChampions` | Checkbox: the person reviews Champions applications | Program Manager |
+
+The fields match the mentors rubric (@sec-tpl-rubric-mentors): `pkgDevelopment`, `codeReview` and `self-identify-seg` give the scores filled in automatically, and `whyMentor`, `example` and `selfIdentifyROpenSci` are the open questions that reviewers score.
+
+### SelectedApplicantsData table
+
+After the selection, Champions and mentors fill in a second form with the information needed for onboarding and communications (@sec-onboarding). The *SelectedApplicantsData* table has one record per selected person:
+
+| Fields | Type | Used for |
+|---|---|---|
+| `Name`, `affiliations`, `cohort` | Text, single select | Website and blog post |
+| `BlogPostText` | Long text: short bio, written in the first person | Blog post introducing the cohort (@sec-tpl-comm-intro-posts) |
+| `Picture` | Attachment | Website and blog post |
+| `primary_email`, `second_email`, `phone` | Email, text | Contact during the program |
+| `onWebPage`, `onSlack`, `authorProfile` | Checkbox | Onboarding checklist: added to the program website, joined the Slack channel, has an author profile on the rOpenSci website |
+
+The checkboxes let the Program Manager see at a glance which onboarding steps are still pending for each person (@sec-tpl-kickoff-checklist).
+
+### Meetings table
+
+Mentors report each monthly meeting with their Champion in a form (@sec-tpl-meeting-report). The *Meetings* table has one record per report:
+
+| Field | Type | Content |
+|---|---|---|
+| `Id` | Auto number | |
+| `cohort` | Single select | Cohort |
+| `Mentor` | Single select | Name of the mentor. The Program Manager adds the new mentors as options at the start of each cohort |
+| `MeetingMonth` | Text | Month of the meeting |
+| `Status` | Single select | Occurred, Schedule (scheduled), Mentee canceled, Mentee didn't show, Other |
+| `Notes` | Long text | What the pair talked about and the next steps |
+
+The Program Manager reviews the table every month to find pairs that are not meeting and to check in with them early (@sec-mentoring).
+The details in `Notes` give information to the Program Manager to decide how to support Champions and mentors.
+
+### Feedback table
+
+The anonymous feedback form at the end of each training session and cohort meeting (@sec-tpl-session-feedback) stores its answers in the *Feedback* table:
+
+| Field | Type | Content |
+|---|---|---|
+| `Id` | Auto number | |
+| `cohort` | Single select | Cohort |
+| `Meeting` | Text | Name of the session or meeting |
+| `Positive` | Long text | What the person liked |
+| `ToImprove` | Long text | What could be improved |
+| `Scale`, `escala` | Rating, number | Overall rating from 1 to 5. The two fields come from the English and Spanish versions of the form. The rating format is not accesible with screen readers |
+
+The answers are reviewed after each session, to adjust the next ones, and summarized in the evaluation of the cohort (@sec-evaluation).
+
+### Training-Feedback table
+
+The survey at the end of the training phase (@sec-tpl-training-survey) stores one record per Champion:
+
+| Field | Type | Question |
+|---|---|---|
+| `Name` | Auto number | |
+| `cohorte` | Single select | Cohort |
+| `trainingExpectation` | Long text | Did the training meet your expectations? |
+| `trainingStructure` | Long text | Did the structure of the sessions make sense? |
+| `trainingTopics` | Long text | Topics that were missing |
+| `OverallRate` | Long text | Overall rating from 1 to 5, and why |
+| `attend` | Long text | Sessions attended live and with the recording |
+| `recording` | Long text | Use of recordings and materials |
+| `communication` | Long text | Rating of the communication from 1 to 5, and why |
+| `Other` | Long text | Other comments |
+
+### Pledge table
+
+Champions sign the pledge (@sec-tpl-pledge) with a form at the start of the program. The *Pledge* table has one record per Champion: `Id` (auto number), `Full Name`, `email`, `Agree` (checkbox) and `cohorte` (single select).
+
+::: callout-tip
+Lessons from four calls:
+
+- When the language of the call changed, the forms got new select fields in Spanish next to the English ones (for example `pkgDevelopmentSpanish`, `projectSpanish`, `codeReviewSpanish` and `mentorToSpanish`). Before comparing cohorts, map the options of both fields to the same levels, as the mentors rubric does (@sec-tpl-rubric-mentors).
+- Collect only the data you need, at the moment you need it. Phone numbers and pictures are asked only of selected people, in the second form, not in the application.
+:::
+
+
 ## Scripts
 
 Scripts that create the cohort project in GitHub and assign reviewers to applications are described in @sec-app-scripts.
