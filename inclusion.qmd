@@ -52,10 +52,21 @@ We have blind people being participants in our program. Here are practices to co
 - Share all artifact in a call: video, subtitles, transcript, chat and summary of the call.
 - Edit the subtitles or close captions to fix errors, for example people, packages and platforms names.
 
+### Accessible and inclusive meetings
+
+The workshop [How to organize a wonderful event](https://champions-curriculum.ropensci.org/community/wonderful-event.html) of the curriculum collects practices that we use in training sessions, cohort meetings and Community Calls:
+
+- **Plan with the PACT framework.** For virtual events, think about Purpose, Attendees, Community management and Technology before the event ([CSCCE guidebook](https://zenodo.org/record/4987666)).
+- **Share materials in advance.** Send slides, videos and the shared notes document before the session. Post the link to the notes in the chat at the start and again before each exercise.
+- **Remind across time zones.** Send reminders the day before and one hour before, by more than one channel (email and Slack). Write times in a way that does not depend on the time zone, such as "see you in 50 minutes" (@sec-tpl-training-reminders).
+- **Make participation optional on camera.** Say that it is fine to keep the camera off, and check that remote participants can hear and see the speakers.
+- **Code of conduct.** When everyone has joined, remind people of the participation norms and the [Code of Conduct](https://ropensci.org/code-of-conduct/), and explain how to report a problem.
+- **Recording.** Ask for permission before recording, and say how the recording will be used and who will see it. Explain how to hide your name and turn off your camera.
+- **Small groups and clear timing.** Use groups of 3 or 4 people and mix them, say how long each activity takes, and give 1 to 2 minutes of silent writing before a discussion.
+- **Close the loop.** Share a feedback form at the end (@sec-tpl-session-feedback), and send a thank-you message with the main resources.
 
 ::: callout-warning
 ## To do
-- Review and add more advice as the one in our training session for events.
 - Add details on captions, transcripts, summaries with timestamps and accessible note-taking tools used in the sessions.
 - Cultural differences when applicants present themselves and when reviewers evaluate them (from the 2026 rubric blog post).
 :::
