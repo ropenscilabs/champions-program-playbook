@@ -18,7 +18,30 @@ Agendas and activities for the cohort meetings (@sec-mentoring) and the final me
 
 *Used in:* @sec-mentoring.
 
-Mentors have their own cohort meetings, without Champions, to share tips, problems and progress with their pairs. In the 2026-2027 cohort there were two, in the middle and near the end of the mentoring period (months 6 and 12 of the mentors charter, @sec-tpl-monthly-charter). The date of each meeting is chosen with a poll a month before.
+Mentors have their own cohort meetings, without Champions, to share tips, problems and progress with their pairs. In the 2026-2027 cohort there were two, in the middle and near the end of the mentoring period (months 6 and 12 of the mentors charter, @sec-tpl-monthly-charter). The date of each meeting is chosen with a poll a month before. The meetings last about one hour and use a shared document where each mentor writes notes next to their name, so mentors who cannot attend can also contribute.
+
+### Example: check-in in the middle of the program (2026-2027)
+
+Held after the training, when Champions move from the workshops to their projects.
+
+**Purpose.** Share how the mentoring is going, talk about progress and challenges, and think together about how to support mentees in the move from training to the project.
+
+| Block | Time | Question |
+|---|---|---|
+| Welcome | 5 min | |
+| 1. How is the mentoring going? | 12 min | How would you describe your experience as a mentor so far? What is working well and what is most challenging? |
+| 2. Where are our mentees? | 15 min | Now that the training is over, how do you see your mentee? What progress did they make, what did they learn well, and where is there still a gap between what they learned and what the project needs? |
+| 3. Next six months: focus and support | 15 min | What should be the main focus of the project in the coming months? What support will your mentee need from you? Is there an obstacle or resource you need from the program team to give that support? |
+| Closing | 10 min | One idea, strategy or concrete action I want to try with my mentee after this meeting. |
+
+### Example: mentors meeting (2025-2026)
+
+The shared document starts with useful links: the slides of the meeting, the instructions to send the invoice and the contract (@sec-app-stipend), and the form to volunteer as a peer reviewer for rOpenSci. Mentors add their names and answer four questions:
+
+1. What tool, practice or habit has been most useful so far?
+2. What would you like to try or improve in the second half of the program?
+3. What additional support would help you as a mentor?
+4. Do you have questions or comments?
 
 ## Final Reflections activity {#sec-tpl-final-reflections}
 
@@ -35,11 +58,6 @@ After you've added your own reflections, review each other's posts and add comme
 -   Title 3: General notes of gratitude
 
 The wrap-up slides used in the final meeting are linked in @sec-offboarding.
-
-::: callout-warning
-## To do
-- Add the agenda of the mentors cohort meetings.
-:::
 
 ## Certificate of participation {#sec-tpl-certificate}
 
