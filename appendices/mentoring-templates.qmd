@@ -2,14 +2,6 @@
 
 Templates for the mentoring relationship described in @sec-mentoring. The [Mentor Guidelines](https://ropensci-org.github.io/champions-mentor-guidelines/) explain how to use them, and [Supporting rOpenSci Mentors with Practical Tools](https://ropensci.org/blog/2025/04/08/mentoring-tools/) describes them.
 
-Original list in the playbook:
-
-- Meeting Templates - Google Doc Format *(clean template to be added)*
-
-- Mentors Monthly Charter Template - Google Doc Format *(clean template to be added)*
-
-- Meeting Report Template - Google Doc Format *(clean template to be added)*
-
 ## First meeting template {#sec-tpl-first-meeting}
 
 *Used in:* @sec-mentoring.
