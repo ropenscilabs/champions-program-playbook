@@ -303,5 +303,5 @@ The invitation and confirmation emails are the same as for the interviews (@sec-
 
 ::: callout-warning
 ## To do
-- Add the follow-up questions sent 12 and 24 months after the end of the program.
+- Design and add the follow-up questions for 12 and 24 months after the end of the program. 
 :::

@@ -48,13 +48,23 @@ Another R package called `quartificate` creates quarto books from Google Docs au
 
 - [*Transform Google Doc to Quarto book*](https://docs.ropensci.org/quartificate/reference/quartificate.html)
 
+## Events
+
+Recruitment uses two kinds of public events (@sec-recruitment). Both are online, in the language of the cohort, and listed on the rOpenSci website with an event page that later holds the recording and the materials.
+
+| Event | When | Format | Who |
+|---|---|---|---|
+| Community Call about the program | In the first days after the call opens | About one hour. A panel of Champions and mentors of previous cohorts shares their experience and projects, followed by questions. Published in the [Community Calls](https://ropensci.org/commcalls/) section, with recording and shared notes | Program Manager as host, Champions and mentors as panelists |
+| Application clinic | About two weeks before the call closes | Co-working session with open questions. Applicants work on their application and ask questions while they do it | Program Manager |
+
+Examples of past events are in @sec-tpl-rec-events. Reminders and good practices for online sessions are in @sec-tpl-training-reminders and @sec-inclusion.
+
 ## Scripts
 
 Scripts that create the cohort project in GitHub and assign reviewers to applications are described in @sec-app-scripts.
 
 ::: callout-warning
 ## To do
-- Add detail for events (comm call, application clinic)
 - Shared calendar.
 - Communications.
 :::

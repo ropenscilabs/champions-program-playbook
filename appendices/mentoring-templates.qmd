@@ -45,10 +45,24 @@ Based on the charter of the 2026-2027 cohort. Optional workshops are the Champio
 | Month 13 (March 2027) | Last meeting with the Champion, and report on it. |
 | Month 14 (April 2027) | Attend the final cohort meeting. Answer the anonymous exit survey. Join the interview or discussion group about the program. |
 
-::: callout-warning
-## To do
-- Add a clean version of the Champions monthly charter.
-:::
+### Champions monthly charter
+
+Based on the charter of the 2026-2027 cohort. In this cohort the training sessions were on Tuesdays, for two hours.
+
+| Month | Activities |
+|---|---|
+| Month 1 (April 2026) | Confirm participation. Attend the Champions kick-off meeting. |
+| Month 2 (May 2026) | The mentor gets in touch after the Program Manager introduces the pair by email. Review the blog post introducing the Champions. Optional: create an author profile on the rOpenSci website, following the [blog guide](https://blogguide.ropensci.org/authortechnical.html#createauthorfile). Workshops: code style and quality, introduction to Git and GitHub (two sessions), package development for beginners (part 1). |
+| Month 3 (June 2026) | Meet with the mentor, as agreed. Workshops: package development for beginners (parts 2 and 3), advanced package development, advanced Git. |
+| Month 4 (July 2026) | Meet with the mentor. Workshop: advanced Git (history). Vote for the date of the first cohort meeting. |
+| Month 5 (August 2026) | Meet with the mentor. Attend the cohort meeting. Workshops: peer review (introductory and advanced), contributing to open projects, organizing meetings and events. |
+| Month 6 (September 2026) | Meet with the mentor. Workshop: giving a memorable talk. |
+| Month 7 (October 2026) | Meet with the mentor. Start planning the outreach activity. |
+| Month 8 (November 2026) | Meet with the mentor. Attend the cohort meeting. |
+| Month 9 (December 2026) | Meet with the mentor. |
+| Month 10 (January 2027) | Meet with the mentor. Attend the second cohort meeting. |
+| Month 11 (February 2027) | Meet with the mentor. |
+| Month 12 (March 2027) | Last meeting with the mentor. Attend the final cohort meeting. Answer the anonymous exit survey. Join the interview or discussion group about the program.|
 
 ## Meeting report {#sec-tpl-meeting-report}
 

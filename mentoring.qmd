@@ -57,6 +57,19 @@ The last Cohort Meeting was also a good moment to present the results of each pr
 
 Mentors also have their own cohort meetings each quarter, to share tips and tricks and update on their progress. Champions are not invited (@sec-tpl-mentors-cohort-meetings).
 
+### What mentors share in their cohort meetings
+
+In the mentors check-in of the 2026-2027 cohort, mentors shared practices that worked for them:
+
+- Send calendar invites and confirm the monthly meeting a few days before, to avoid last-minute cancellations.
+- Keep a shared "roadmap" document with small tasks and short deadlines, and later move it to a GitHub project linked to the repository.
+- Set concrete goals for each month.
+- When a Champion goes through a hard period (a new job, a move), switch to shorter and more frequent meetings with small goals.
+- Encourage Champions to present their work and ask for feedback from other people in rOpenSci, for example in Community Calls.
+- Define the expected result early. For a new package, a reasonable result is a first version released on GitHub and published on R-universe.
+
+Mentors also asked for clearer guidance on code written with generative AI tools, for example when a Champion inherits code that others wrote with an LLM (@sec-training). They agreed to use the mentors' Slack channel to ask for feedback on their mentees' projects.
+
 ## Office hours and co-working sessions
 
 After training sessions, the Champions may benefit from office hours and / or co-working sessions to ask questions about what they’ve learned and apply it to their own package development projects.
