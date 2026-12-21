@@ -58,8 +58,8 @@ The curriculum grew from 6 sessions of up to 3 hours in version 1.0 to 15 two-ho
 |---|---|---|---|---|
 | Mentoring | Mentor training and orientation | 1 (90 min) | Mentor training and orientation | 1 |
 | Collaborative software development | Contributing to base R; Developing software together | 2 (180 min each) | Developing software together; basic and advanced Git (history, collaboration) | 4 |
-| R package development | Package development mechanics for beginners; advanced package development | 2 (180 min each) | Code quality and style; package development mechanics for beginners (3 sessions); advanced package development; generative AI and R package development | 5 |
-| Software peer review | How rOpenSci does peer review | 1 (120 min) | How rOpenSci does peer review; hands-on review workshop | 2 |
+| R package development | Package development mechanics for beginners; advanced package development | 2 (180 min each) | Code quality and style; package development mechanics for beginners (3 sessions); advanced package development | 5 |
+| Software peer review | How rOpenSci does peer review | 1 (120 min) | How rOpenSci does peer review, including the use of generative AI; hands-on review workshop | 2 |
 | Community management and outreach | Engaging virtual meetings (PACT framework) | 1 (90 min) | Contributing to open projects; how to give a memorable talk; how to organize a wonderful event | 3 |
 
 Source: summary of the Champions curriculum, 2026.

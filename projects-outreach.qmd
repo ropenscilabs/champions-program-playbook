@@ -22,7 +22,7 @@ In 2026 rOpenSci started a preliminary policy on the use of generative AI tools 
 - **Champions in the reviewer track.** Reviewers can use AI tools, for example to get an overview of a package's structure, but the text of the review must reflect their own judgment.
 - **Mentors.** Talk about AI use early, when scoping the project, especially if the Champion builds on code that others wrote with AI tools: the Champion has to understand the code to be responsible for it in the review.
 
-rOpenSci plans to update the guides for authors, reviewers and editors as the pilots progress, so check the current version of the [development guide](https://devguide.ropensci.org/) before each cohort. The training session on generative AI is described in @sec-training.
+rOpenSci plans to update the guides for authors, reviewers and editors as the pilots progress, so check the current version of the [development guide](https://devguide.ropensci.org/) before each cohort. The policy is part of the peer review workshop, and a lesson on AI in the development cycle is described in @sec-training.
 
 ## Scoping the project
 
