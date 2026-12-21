@@ -20,7 +20,7 @@ Forms, questions and FAQs that applicants use. The process is described in @sec-
 
 -   [Mentors Airtable application form in English](https://airtable.com/appF6OXmxkk8VmR8a/shrlrLdQbb4wphosK) and in [Spanish](https://airtable.com/appF6OXmxkk8VmR8a/shrZnWDRKxXUEmLRM). This form is closed if we don't have an open call for applications.
 
--   Mentor application questions in Spanish *(clean template to be added)*.
+-   Mentor application questions in [Spanish](https://champions-program.ropensci.org/mentors/#información-requerida-en-el-formulario).
 
 -   [Frequently Asked Questions (FAQs)](https://champions-program.ropensci.org/resources/faq.html), with a section for mentors. See @sec-tpl-faq.
 
