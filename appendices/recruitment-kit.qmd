@@ -9,11 +9,10 @@ Examples and lists used to announce the open call. The communication plan is des
 -   Announcing the open call for Champions 2022-2023 ([English](https://ropensci.org/blog/2022/09/22/launch-champions-program/), [Spanish](https://ropensci.org/blog/2022/09/22/launch-champions-program-es/))
 -  Announcing the open call for Mentors 2022-2023 ([English](https://ropensci.org/blog/2022/10/20/mentors-champions-program/))
 -   Announcing the open call for Champions and mentors 2023-2024 ([English](https://ropensci.org/blog/2023/07/14/call-champions-program/), [Spanish](https://ropensci.org/es/blog/2023/07/14/launch-champions-program-es/))
+-   Announcing the open call for Champions and mentors 2025-2026, the first in Spanish ([English](https://ropensci.org/blog/2025/03/10/champeons-latin-america/), [Spanish](https://ropensci.org/es/blog/2025/03/10/campeones-america-latina/))
+-   Announcing the open call for Champions and mentors 2026-2027 ([English](https://ropensci.org/blog/2026/01/12/programchamps2026/), [Spanish](https://ropensci.org/es/blog/2026/01/12/programachamps2026/))
 
-::: callout-warning
-## To do
-- Add open call for the last cohorts (2025-2026 y 2026-2027)
-:::
+The 2026-2027 post starts with a table of key dates (opening, Community Call, application clinic and closing) and lists what the program offers, with links to the forms, the requirements on the program website, the FAQs and the projects of previous cohorts.
 
 ## Newsletter announcements {#sec-tpl-rec-newsletter}
 
@@ -23,11 +22,8 @@ Examples and lists used to announce the open call. The communication plan is des
 - [October 2022](https://ropensci.org/blog/2022/10/21/ropensci-news-digest-october-2022/#ropensci-champions-program-call-for-champions-and-call-for-mentors)
 - [July 2023](https://ropensci.org/blog/2023/07/21/news-july-2023/#open-call-for-ropensci-champions-program-applications)
 - [August 2023](https://ropensci.org/blog/2023/08/25/news-august-2023/#open-call-for-ropensci-champions-program-applications)
-
-::: callout-warning
-## To do
-- Add exmaples for the last cohorts (2025-2026 y 2026-2027)
-:::
+- [March 2025](https://ropensci.org/blog/2025/03/27/news-march-2025/)
+- [January 2026](https://ropensci.org/blog/2026/01/29/news-january-2026/)
 
 ## Social media posts {#sec-tpl-rec-social}
 
@@ -60,12 +56,7 @@ Post in Portuguese, Spanish and English sharing the open call for the second coh
 - [English Slides](https://docs.google.com/presentation/d/1Bah05iiIFM4lgOmqSAFNP8dZAfn3LXgoTjlIBxQg5nw/edit?usp=sharing) - Abuja RUG 2022-2023 ([Recording](https://ropensci.org/events/abuja-2022/))
 - [Spanish Slides](https://docs.google.com/presentation/d/1amYxhEIUTUsulOsrJezqjwW4On6ftw-S9Ozbxv-NFaI/edit?usp=sharing) - RenBaires RUG 2022-2023([Recording](https://ropensci.org/events/renbaires-2022/))
 - [Spanish Slides](https://rocp2324.netlify.app) - R-Ladies Buenos Aires and R-Ladies Santa Rosa 2023-2024 ([Recording](https://vimeo.com/854320485))
-
-
-::: callout-warning
-## To do
-- Add more examples for the last cohorts (2025-2026 y 2026-2027)
-:::
+- Talk "Programa de Campeon(a|e)s de rOpenSci en América Latina", Open Source Viernes, January 2026 ([event](https://ropensci.org/events/open-source-viernes/), [recording](https://www.youtube.com/live/Q01Wrp1puP0))
 
 ## Communities where we share the call {#sec-tpl-rec-communities}
 
@@ -264,22 +255,20 @@ Community Calls:
 
 - [2022-2023 Community Call](https://ropensci.org/commcalls/oct2022-champions/)
 - [2023-2024 Community Call](https://ropensci.org/commcalls/july2023-championprogram/)
+- [2025-2026 Community Call](https://ropensci.org/es/commcalls/champions-latino-2025/) "Fomentando la Ciencia Abierta en América Latina", in Spanish, March 12, 2025, two days after the call opened
+- [2026-2027 Community Call](https://ropensci.org/es/commcalls/champions-latino-2026/) "Software Libre de Investigación en América Latina", in Spanish, January 21, 2026, nine days after the call opened
 
-::: callout-warning
-## To do
-- Add the comm calls for the last cohorts (2025-2026 y 2026-2027)
-:::
+In both, Champions and mentors of previous cohorts shared their experience, their projects and why it is worth joining the program, and answered questions.
 
 Application clinics:
 
 - 2022-2023 Champions Program Application Clinic *(clean template to be added)*
 - [2023-2024 Champions Program Application Clinic #1](https://ropensci.org/events/coworking-2023-08-17/)
 - [2023-2024 Champions Program Application Clinic #2](https://ropensci.org/events/coworking-2023-08-23/)
+- [2025-2026 Application Clinic](https://ropensci.org/events/clinica-champions-2025-04/), in Spanish, April 15, 2025, two weeks before the call closed
+- [2026-2027 Application Clinic](https://ropensci.org/events/clinica-champions-2026/), in Spanish, February 5, 2026, two weeks before the call closed
 
-::: callout-warning
-## To do
-- Add aplication clinics for the last cohorts (2025-2026 y 2026-2027)
-:::
+At the clinics, the Program Manager answers questions and helps applicants complete the application form.
 
 ::: callout-warning
 ## To do
