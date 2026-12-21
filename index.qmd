@@ -56,16 +56,12 @@ If you use or adapt this playbook, or learn something from it, we would love to 
 
 ## Acknowledgements
 
-The Chan Zuckerberg Initiative funded the four cohorts of the Champions Program. The first internal version of this playbook was developed with the Center for Scientific Collaboration and Community Engagement (CSCCE).
+The Chan Zuckerberg Initiative funded the four cohorts of the Champions Program. 
 
-The update of the Champions curriculum, this playbook and the new program website was done as part of Yanina Bellini Saibene's 2026 Sovereign Tech Fellowship, from the Sovereign Tech Agency.
+The update of the Champions curriculum, this playbook and the new program website was done as part of Yanina Bellini Saibene's 2026 Sovereign Tech Fellowship, from the Sovereign Tech Agency with the support and contribution of  _Maëlle Salmon_.
 
-The long-term evaluation is developed as part of Yanina Bellini Saibene's 2027 Institute of Research Software Fellowship.
+The long-term evaluation is developed as part of Yanina Bellini Saibene's 2027 [Institute of Research Software Fellowship](https://www.software.ac.uk).
+
+The first internal draft of this playbook was developed with the [Center for Scientific Collaboration and Community Engagement (CSCCE).](https://www.cscce.org) We thanks _Lou Woodley_, _Camille Santistevan_, and _Maya Sanghvi_ for their support in designing the overall program.
 
 Thank you to every Champion, mentor, instructor and reviewer. The program changed with each cohort thanks to your work and your feedback.
-
-
-::: callout-warning
-## To do
-- Check wich names we should add in the acknowledgment  and link to the list of participants in the new website
-:::
