@@ -24,9 +24,30 @@ Original list in the playbook:
 
 *Used in:* @sec-mentoring.
 
+The monthly charter lists the activities of each month. Mentors and Champions receive it at the kick-off meeting and can make a copy to track their progress. Activities can change with the needs of each Champion and the feedback of the cohort.
+
+### Mentors monthly charter
+
+Based on the charter of the 2026-2027 cohort. Optional workshops are the Champions training sessions, open to mentors.
+
+| Month | Activities |
+|---|---|
+| Month 1 (March 2026) | Confirm participation. Review the assigned applications. Share availability for the kick-off and the mentor training. Attend one of the mentor kick-off meetings. |
+| Month 2 (April 2026) | Review the blog post introducing mentors. Choose the final list of Champions. Attend the mentor training. Optional: attend the Champions kick-off. |
+| Month 3 (May 2026) | Contact the Champion after the Program Manager introduces the pair by email. Report on the first meeting. Optional: workshops on code style, Git and GitHub, and package development for beginners (part 1). |
+| Month 4 (June 2026) | Meet with the Champion and report on the meeting. Optional: package development for beginners (parts 2 and 3), advanced package development, advanced Git. |
+| Month 5 (July 2026) | Meet with the Champion and report. Optional: advanced Git (history). Vote for the date of the mentors cohort meeting. |
+| Month 6 (August 2026) | Meet with the Champion and report. Attend the mentors cohort meeting. Optional: peer review workshops (introductory and advanced), contributing to open projects, organizing meetings and events. |
+| Month 7 (September 2026) | Meet with the Champion and report. Optional: Champions cohort meeting, workshop on giving a memorable talk. |
+| Months 8 to 10 (October to December 2026) | Meet with the Champion and report. Optional: Champions cohort meeting in November. |
+| Month 11 (January 2027) | Meet with the Champion and report. Vote for the date of the second mentors cohort meeting. |
+| Month 12 (February 2027) | Meet with the Champion and report. Attend the mentors cohort meeting. |
+| Month 13 (March 2027) | Last meeting with the Champion, and report on it. |
+| Month 14 (April 2027) | Attend the final cohort meeting. Answer the anonymous exit survey. Join the interview or discussion group about the program. |
+
 ::: callout-warning
 ## To do
-- Add clean versions of the mentors and Champions monthly charters (tasks and activities by month).
+- Add a clean version of the Champions monthly charter.
 :::
 
 ## Meeting report {#sec-tpl-meeting-report}

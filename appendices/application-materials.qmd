@@ -6,7 +6,7 @@ Forms, questions and FAQs that applicants use. The process is described in @sec-
 
 *Used in:* @sec-recruitment.
 
--   [Champions Airtable application form](https://airtable.com/shrAsYlSXU0coJ5Ld). This form is closed if we don't have an open call for applications.
+-   [Champions Airtable application form in English](https://airtable.com/shrAsYlSXU0coJ5Ld) and [in Spanish](https://airtable.com/appF6OXmxkk8VmR8a/shrlvgcNz1R4CoaQN). This form is closed if we don't have an open call for applications.
 
 -   Champions application questions in [English](https://ropensci.org/champions/files/champions_template/) and [Spanish](https://ropensci.org/champions/files/champions_template_es/).
 
@@ -18,17 +18,22 @@ Forms, questions and FAQs that applicants use. The process is described in @sec-
 
 *Used in:* @sec-recruitment.
 
--   Mentors Airtable application form *(clean template to be added)*. This form is closed if we don't have an open call for applications.
+-   [Mentors Airtable application form in English](https://airtable.com/appF6OXmxkk8VmR8a/shrlrLdQbb4wphosK) and in [Spanish](https://airtable.com/appF6OXmxkk8VmR8a/shrZnWDRKxXUEmLRM). This form is closed if we don't have an open call for applications.
 
--   Mentor application questions in English *(clean template to be added)* and Spanish *(clean template to be added)*.
+-   Mentor application questions in Spanish *(clean template to be added)*.
 
 -   [Frequently Asked Questions (FAQs)](https://champions-program.ropensci.org/resources/faq.html), with a section for mentors. See @sec-tpl-faq.
 
-::: callout-warning
-## To do
-- Add a clean copy of the mentor application form (list of questions and fields), in English and Spanish.
-- Add the first mentor application form template (2022-23) only if it is still useful.
-:::
+Fields of the mentor application form (from the 2023-2024 template). The questions in the last group are the ones scored with the rubric (@sec-tpl-rubric-mentors).
+
+| Group | Fields |
+|---|---|
+| Personal information | Name, email, country, time zone, pronouns, languages |
+| Online presence | GitHub or GitLab profile, social media, website |
+| Affiliation and community | Affiliation; communities they participate in; whether they self-identify as a member of a group systematically excluded from the open source community |
+| Experience | Experience developing or contributing to R packages (options in @sec-tpl-rubric-mentors); experience reviewing code (options in @sec-tpl-rubric-mentors); which project types they can mentor (new package, peer review as author, reviewer) |
+| Open questions | Why would you like to be a mentor for the rOpenSci Champions Program? Share an example of when you successfully helped someone else. How do you participate in the rOpenSci community? |
+
 
 ## Frequently asked questions {#sec-tpl-faq}
 

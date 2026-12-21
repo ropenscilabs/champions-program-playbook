@@ -55,7 +55,7 @@ The topic of each cohort meeting is in @sec-tpl-cohort-meetings.
 The last Cohort Meeting was also a good moment to present the results of each project and to celebrate what all Champions accomplished.  
 :::
 
-Mentors also have cohort meetings each quarter, to share tips and tricks and update on their progress. Champions are not invited to participated.
+Mentors also have their own cohort meetings each quarter, to share tips and tricks and update on their progress. Champions are not invited (@sec-tpl-mentors-cohort-meetings).
 
 ## Office hours and co-working sessions
 

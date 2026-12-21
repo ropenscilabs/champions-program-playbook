@@ -49,12 +49,12 @@ The [mentors page](https://champions-program.ropensci.org/mentors/) of the 2026-
 | December 2026 | Reflections on the program | 1.5 |
 | March 2027 | End of the program, closing of the cohort and evaluation interview | 2 |
 
-The plan placed the selection and the kick-off in March 2026; mentors and Champions were announced in May and June. Leave room in the calendar for a selection that takes longer than planned, and keep applicants informed (@sec-tpl-selection-emails).
+According to the mentors monthly charter (@sec-tpl-monthly-charter), the mentor training was in April 2026, the Champions kick-off was planned for the same month, and the Champions training ran on Tuesdays from May 5 to September 1, 2026. The plan placed the selection and the kick-off in March 2026; mentors and Champions were announced in May and June. Leave room in the calendar for a selection that takes longer than planned, and keep applicants informed (@sec-tpl-selection-emails).
 
 Sources: [open call](https://ropensci.org/blog/2026/01/12/programchamps2026/), [news digest January 2026](https://ropensci.org/blog/2026/01/29/news-january-2026/), [news digest February 2026](https://www.r-bloggers.com/lang/tag/eoda-news), [mentors 2026](https://ropensci.org/blog/2026/05/06/mentors-2026/), [Champions 2026](https://ropensci.org/blog/2026/06/09/champions-2026/).
 
 ::: callout-warning
 ## To do
-- Add the kick-off and first training dates of the 2026-2027 cohort.
+- Add the exact date of the Champions kick-off of the 2026-2027 cohort.
 - Confirm how long planning takes before the call opens.
 :::
