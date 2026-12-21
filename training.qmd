@@ -26,9 +26,18 @@ The content of every workshop, with slides, exercises and notes for instructors,
 
 How the workshops changed since the first cohort is in @sec-evolution.
 
+### Generative AI and R package development
+
+Version 4.0 of the curriculum adds a session on [generative AI and R package development](https://champions-curriculum.ropensci.org/packages/packages-genai.html). It is new content, and its materials are still being written. The session responds to two needs:
+
+- **rOpenSci policy.** Since 2026, authors who submit a package to software peer review must say whether they used generative AI tools and how (@sec-projects-outreach). Champions in the package tracks need to know what to disclose and how to document it.
+- **Questions from mentors and Champions.** In the 2026-2027 mentors check-in, mentors asked for clearer guidance on what is allowed, for example when a Champion inherits code that other people wrote with an LLM, and noted that getting good-quality results with AI agents is hard (@sec-tpl-mentors-cohort-meetings).
+
+Until the materials are ready, point Champions and mentors to the rOpenSci post [Software Review in the Era of AI](https://ropensci.org/blog/2026/02/26/ropensci-ai-policy/) and to the guidance in the [rOpenSci development guide](https://devguide.ropensci.org/).
+
 ::: callout-warning
 ## To do
-- Explain the generative AI session.
+- Add the goals, contents and duration of the generative AI session when its materials are published, and the cohort where it was first taught.
 :::
 
 ## Training Session Organization
