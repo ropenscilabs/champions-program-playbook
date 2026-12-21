@@ -44,13 +44,9 @@ The tools and spaces used to run the program and to communicate with participant
 
 The package lives in the private `rosadmin/carteropensci` repository. A public version of the same function, with example templates, is in `scripts/send_emails/` (@sec-app-scripts). Keep contact lists and applicant data out of any repository: they contain personal data. The templates used at each stage are listed in @sec-communications.
 
-Another program called Quartificate creates quarto books automatically:
-[*rOpenSci Community Contributing
-Guide*](https://contributing.ropensci.org/) (Yani has one for mentors
-and Champions)
+Another R package called `quartificate` creates quarto books from Google Docs automatically. It was used to create the first structure and content for this play book from the Google Doc with the first draft and internal version. 
 
-- [*Transform Google Doc to Quarto
-  book*](https://docs.ropensci.org/quartificate/reference/quartificate.html)
+- [*Transform Google Doc to Quarto book*](https://docs.ropensci.org/quartificate/reference/quartificate.html)
 
 ## Scripts
 
@@ -60,7 +56,5 @@ Scripts that create the cohort project in GitHub and assign reviewers to applica
 ## To do
 - Add detail for events (comm call, application clinic)
 - Shared calendar.
-- Zoom templates.
 - Communications.
-- Certificate
 :::
