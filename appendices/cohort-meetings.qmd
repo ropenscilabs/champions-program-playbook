@@ -14,6 +14,12 @@ Agendas and activities for the cohort meetings (@sec-mentoring) and the final me
 
 * Fourth Cohort meeting: Reflections on program. Champions will be invited to share takeaways from the program with the cohort and start to define future roles for Champions.
 
+## Mentors cohort meetings {#sec-tpl-mentors-cohort-meetings}
+
+*Used in:* @sec-mentoring.
+
+Mentors have their own cohort meetings, without Champions, to share tips, problems and progress with their pairs. In the 2026-2027 cohort there were two, in the middle and near the end of the mentoring period (months 6 and 12 of the mentors charter, @sec-tpl-monthly-charter). The date of each meeting is chosen with a poll a month before.
+
 ## Final Reflections activity {#sec-tpl-final-reflections}
 
 *Used in:* @sec-offboarding.
@@ -32,5 +38,52 @@ The wrap-up slides used in the final meeting are linked in @sec-offboarding.
 
 ::: callout-warning
 ## To do
-- Add mentors cohort.
+- Add the agenda of the mentors cohort meetings.
 :::
+
+## Certificate of participation {#sec-tpl-certificate}
+
+*Used in:* @sec-offboarding.
+
+The Program Manager issues a certificate to every Champion and mentor who completes the program. It is a PDF on rOpenSci letterhead, signed by the Program Manager, in the language of the cohort. Participants use it before their universities and employers, so it details the training and the hours.
+
+**Page 1: certificate**
+
+> **CERTIFICATE OF PARTICIPATION**
+> rOpenSci Champions Program
+>
+> This certifies that **[NAME]** has actively participated in the rOpenSci Champions Program, [YEARS] edition, in the role of **[Champion / mentor]**, completing a total of training and mentoring equivalent to **[TOTAL] hours**.
+>
+> [SIGNATURE]
+> [NAME OF THE PROGRAM MANAGER], [POSITION]
+> [EMAIL]
+>
+> *Footer:* rOpenSci is a fiscally sponsored project of NumFOCUS. [NUMFOCUS POSTAL ADDRESS]
+
+**Page 2: about the program and the role**
+
+- **About the program.** One paragraph on the goals of the program: training and leadership for people from groups underrepresented in open science and open source, with training, one-to-one mentoring, their own project and a community of practice.
+- **[YEARS] edition: role of [Champion / mentor].** How the person was selected (for example, among [NUMBER] applications) and what the role involved. For Champions: the training areas and the mentoring that supported their project. For mentors: guiding a Champion in their project, technical advice and support for their professional development.
+- **One-to-one mentoring.** Duration in months, number of meetings and their length, and total hours, as reported in the meeting reports. Champions *received* mentoring; mentors *provided* it.
+
+**Pages 3 and following: training received**
+
+For each workshop, grouped by area of the curriculum (@sec-training): title, hours (and number of sessions), instructors, and a short description of the content. Mentors list the mentor training and any optional workshop they attended.
+
+**Last page: summary of hours**
+
+| Activity | Hours |
+|---|---|
+| [WORKSHOP] ([NUMBER] sessions) | [HOURS] |
+| ... | ... |
+| One-to-one mentoring ([NUMBER] meetings × [LENGTH]) | [HOURS] |
+| **Total hours** | **[TOTAL]** |
+
+> This certificate is issued to certify the training and participation of [NAME] in the rOpenSci Champions Program, to be presented before the academic and institutional authorities as appropriate.
+>
+> [SIGNATURE, NAME, POSITION AND EMAIL]
+
+::: callout-tip
+Count only the workshops each person attended, and the mentoring meetings that were reported. 
+:::
+
