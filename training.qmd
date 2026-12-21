@@ -31,7 +31,7 @@ How the workshops changed since the first cohort is in @sec-evolution.
 Generative AI is covered in two places:
 
 - **Peer review workshop.** The workshop on how rOpenSci does peer review includes the rOpenSci policy on generative AI: what authors have to disclose and how reviewers can use these tools (@sec-projects-outreach).
-- **Lesson "La IA en el ciclo de desarrollo".** A lesson of the workshop [Tu primer paquete de R: de la idea al paquete](https://yabellini.github.io/desarrollo_paquetes/index.html), in Spanish, with about 8 minutes of explanation and 12 minutes of exercises ([lesson](https://yabellini.github.io/desarrollo_paquetes/episodios/09-ia-en-el-ciclo.html)). It was tested in person at LatinR 2026. It is not yet part of the Champions curriculum.
+- **[Lesson "AI in the development cicle"](https://yabellini.github.io/desarrollo_paquetes/episodios/09-ia-en-el-ciclo.html).** A [lesson] of the workshop [Your first R package](https://yabellini.github.io/desarrollo_paquetes/index.html), in Spanish. It was tested in person at LatinR 2026 and will be extended and piloted durint 2027 before inclusion on the Champions curriculum.
 
 The lesson starts from the idea that the package development cycle (`load_all()`, `test()`, `document()`, `check()`) is the same with or without AI: knowing how to do each step by hand is what allows you to review what a model produces. It covers:
 
