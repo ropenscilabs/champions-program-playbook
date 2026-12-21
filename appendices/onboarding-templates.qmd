@@ -45,9 +45,9 @@ Emails, the pledge and meeting materials for the onboarding described in @sec-on
 
 *Used in:* @sec-onboarding.
 
-- Web page with mentors' training and instructors notes *(clean template to be added)*
+- [Web page with mentors' training and instructors notes](https://mentors.ropensci.org/), in English and Spanish
 
-- rOpenSci Champions Program Mentor Guidelines v2.0 *(clean template to be added)*
+- [rOpenSci Champions Program Mentor Guidelines v2.0](https://ropensci-org.github.io/champions-mentor-guidelines/)
 
 - Slides *(clean template to be added)*
 
@@ -57,7 +57,7 @@ Emails, the pledge and meeting materials for the onboarding described in @sec-on
 - rOpenSci - Champion Program - Mentorship Training and Orientation Slide deck 2022-2023 cohort *(clean template to be added)*. 
 :::
 
-The training materials are published in the [Champions curriculum](https://champions-curriculum.ropensci.org) and the [Mentorship Training and Orientation course](https://ropensci-training.github.io/ropensci-mentors/). The guidelines are in the [Mentor Guidelines](https://ropensci-org.github.io/champions-mentor-guidelines/).
+The training materials are published in the [Champions curriculum](https://champions-curriculum.ropensci.org) and the [Mentorship Training and Orientation course](https://mentors.ropensci.org/). The guidelines are in the [Mentor Guidelines](https://ropensci-org.github.io/champions-mentor-guidelines/).
 
 ## Champion acceptance letter {#sec-tpl-acceptance-champion}
 
