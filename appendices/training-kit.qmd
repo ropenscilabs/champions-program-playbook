@@ -204,3 +204,17 @@ We ask you for a quick anonymous feedback on the meeting in order to improve the
 4. Can you rate this meeting? *On a scale from 1 (worst) to 5 (best).*
 
 After each session, read the answers and decide what to improve for the next one (step 12 of @sec-tpl-session-checklist).
+
+## End-of-training survey {#sec-tpl-training-survey}
+
+*Used in:* @sec-training and @sec-evaluation. Send it to Champions when the training phase ends, before they focus on their projects. It looks at the training as a whole, while the session feedback survey looks at each session. The questions below are reconstructed from the fields of the form used in the 2026-2027 cohort.
+
+1. Did the training meet your expectations? Why?
+2. Did the structure and the order of the sessions make sense to you?
+3. Were there topics you needed for your project that the training did not cover?
+4. How would you rate the training overall, from 1 to 5? Why?
+5. How many sessions did you attend live, and how many did you follow later with the recording?
+6. Did you use the recordings and materials of the sessions? How?
+7. How would you rate the communication about the training (invitations, reminders, changes), from 1 to 5? Why?
+8. Anything else you would like to tell us?
+
