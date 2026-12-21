@@ -26,6 +26,7 @@ The content of every workshop, with slides, exercises and notes for instructors,
 
 How the workshops changed since the first cohort is in @sec-evolution.
 
+
 ## Training Session Organization
 
 ### Schedule
