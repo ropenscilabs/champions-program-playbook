@@ -18,9 +18,3 @@ Before the call opens, the team makes the decisions that shape the whole cohort.
 - Update the application forms, questions and FAQs (@sec-app-application) and the program web pages (@sec-recruitment).
 - Review the templates in the appendices and update dates, amounts and links.
 - Plan the Slack channels and Drive folders for the new cohort (@sec-infrastructure).
-
-::: callout-warning
-## To do
-- Say who approves the budget and when.
-- Add any other decision the team makes before the call.
-:::

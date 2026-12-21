@@ -96,7 +96,3 @@ Other examples: mapping the countries of applicants led to more outreach in Afri
 - Interim and final reports to the funder (@sec-administration).
 - A blog post about the evaluation of each cohort (@sec-communications).
 
-::: callout-warning
-## To do
-- Add the evaluation results of the 2025-2026 cohort.
-:::

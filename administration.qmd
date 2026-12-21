@@ -25,7 +25,8 @@ When planning the cohort (@sec-planning), add up what each person will receive a
 Participants live in many countries, and the payment process can ask them for different tax forms, bank information or documents depending on where they live. These requirements change over time, so we do not document them here. Tell participants to expect questions specific to their country, and give them time to answer: problems with forms and bank details are the most common cause of delayed payments.
 :::
 
-::: callout-warning
-## To do
-- Interim and final reports to the funder, and requesting a no-cost extension when needed.
-:::
+## Reports to the funder
+
+Most grants require interim and final reports, and some changes, such as a no-cost extension to finish the activities after the planned end date, must be requested to the funder. What to report, when, and how to request changes depend on the agreement with each funder, so check the grant agreement when planning the cohort (@sec-planning) and add the deadlines to the calendar (@sec-calendar).
+
+The evaluation of each cohort (@sec-evaluation) and the public outputs of the program, such as blog posts, workshops and talks, are useful material for these reports.
