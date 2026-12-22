@@ -262,7 +262,7 @@ In both, Champions and mentors of previous cohorts shared their experience, thei
 
 Application clinics:
 
-- 2022-2023 Champions Program Application Clinic *(clean template to be added)*
+- [2022-2023 Champions Program Application Clinic](https://ropensci.org/events/coworking-2022-11/), November 1, 2022, as part of the rOpenSci Social Coworking and Office Hours, with the [shared document](https://docs.google.com/document/d/1axO9nP4uFBY1GH5AZU-BTmINl3_V4m9RKCHmHy5aYyo/) used during the clinic
 - [2023-2024 Champions Program Application Clinic #1](https://ropensci.org/events/coworking-2023-08-17/)
 - [2023-2024 Champions Program Application Clinic #2](https://ropensci.org/events/coworking-2023-08-23/)
 - [2025-2026 Application Clinic](https://ropensci.org/events/clinica-champions-2025-04/), in Spanish, April 15, 2025, two weeks before the call closed
