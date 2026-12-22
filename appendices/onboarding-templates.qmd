@@ -37,6 +37,10 @@ Emails, the pledge and meeting materials for the onboarding described in @sec-on
 
 *Used in:* @sec-onboarding.
 
+* [Kickoff mentor meeting 2026-2027](https://docs.google.com/presentation/d/1Gs4Hd_J8WeZnLHUY6fWdsLgEl9HrwJs1lLlrhc_4SiY/), in Spanish
+
+* [Kickoff mentor meeting 2025-2026](https://docs.google.com/presentation/d/13Q00bgJQUuOIn4BE7bSS-aqaUcGi7vcLt3oSgynI5uU/), in Spanish
+
 * [Kickoff mentor meeting 2023-2024 Slides](https://docs.google.com/presentation/d/1E9SAS_uYOyz9dm6bDsPB6b3pgtQTHCONbLi1WRB1ClE/)
 
 * [Kickoff mentor and Champions meeting 2022-2023](https://docs.google.com/presentation/d/1K4HDAvxk3MkKN2DCr_oYSx1lE73fDI8Ri1Bxo8z83ow/)
@@ -49,12 +53,12 @@ Emails, the pledge and meeting materials for the onboarding described in @sec-on
 
 - [rOpenSci Champions Program Mentor Guidelines v2.0](https://ropensci-org.github.io/champions-mentor-guidelines/)
 
-- Slides *(clean template to be added)*
+- Slides, shared exercise document and feedback survey of the mentor training, in the [Materials](https://mentors.ropensci.org/materials.html) page of the course. The same page links the meeting templates, the meeting report form and the monthly charter.
 
 ::: callout-note
-- rOpenSci Champions Program Mentor Guidelines v1.0 *(clean template to be added)*. Google Doc used with the first cohort.
+- rOpenSci Champions Program Mentor Guidelines v1.0. Google Doc used with the first cohort.
 
-- rOpenSci - Champion Program - Mentorship Training and Orientation Slide deck 2022-2023 cohort *(clean template to be added)*. 
+- [rOpenSci - Champion Program - Mentorship Training and Orientation Slide deck](https://docs.google.com/presentation/d/1qAv8IfSMRRGbQlwOkyM7QvnYQSEvL-cUFPj72ixNgN4/), first used with the 2022-2023 cohort and linked from the course Materials page.
 :::
 
 The training materials are published in the [Champions curriculum](https://champions-curriculum.ropensci.org) and the [Mentorship Training and Orientation course](https://mentors.ropensci.org/). The guidelines are in the [Mentor Guidelines](https://ropensci-org.github.io/champions-mentor-guidelines/).
@@ -123,9 +127,76 @@ The training materials are published in the [Champions curriculum](https://champ
 
 *Used in:* @sec-onboarding.
 
-- Slides Champion Program KickOff 2022-2023 *(clean template to be added)*
+- [Champions kick-off 2026-2027](https://docs.google.com/presentation/d/1JUvI7eAS9GEq2F9Lp7rmwCxAqjeRhBKh5b9UFY4P2Mg/), in Spanish. Offered twice on the same day (28 April 2026), at 09:00 and 19:00 UTC-3, so that Champions in all time zones could attend.
 
-- Template Shared Notes - KickOff 2022-2023 *(clean template to be added)*
+- [Champions kick-off 2025-2026](https://docs.google.com/presentation/d/1dDAR6_0jadUjAjlypc44hGwKxwX1Xnz8auKwOK1ss6g/), in Spanish
+
+- [Champions kick-off 2023-2024](https://docs.google.com/presentation/d/1e88-9AvJQExJlDnj8RkNDSaFLM4bBamtb36eJ08g1kc/)
+
+- [Slides Champion Program KickOff 2022-2023](https://docs.google.com/presentation/d/1K4HDAvxk3MkKN2DCr_oYSx1lE73fDI8Ri1Bxo8z83ow/)
+
+### Agenda
+
+The agenda has been the same since the first cohort:
+
+1. Welcome by the Program Manager.
+2. Introduction to the program.
+3. Everyone introduces themselves.
+4. Logistics of the program: calendar, training, mentoring, tools.
+5. Time to chat in breakout rooms.
+6. Questions and answers.
+7. Anonymous feedback survey (3 minutes, @sec-tpl-session-feedback).
+
+### Shared notes template {#sec-tpl-kickoff-notes}
+
+A shared document for the kick-off meeting, used with small changes in all cohorts. Share the link in the chat at the start of the meeting.
+
+```markdown
+# rOpenSci Champions Program [YEARS]: Kick-off meeting
+
+This document is a place for collaborative note-taking and for adding your
+questions during the meeting. This meeting will be recorded and the recording
+will be shared with other resources on the Slack channel and by email.
+
+## Resources
+
+- Slides: [LINK]
+- Shared calendar: [LINK]
+- Code of Conduct: https://ropensci.org/code-of-conduct/
+- Program website: https://champions-program.ropensci.org/
+- The program on the rOpenSci website: https://ropensci.org/champions/
+- rOpenSci development guide: https://devguide.ropensci.org/
+- rOpenSci contributing guide: https://contributing.ropensci.org/
+
+## Agenda
+
+1. Welcome.
+2. Introduction to the program.
+3. Everyone introduces themselves.
+4. Logistics of the program.
+5. Time to chat in breakout rooms.
+6. Questions and answers.
+
+## 1) While we start, add next to your name the city you are connecting from and [QUESTION] (~5 minutes)
+
+- Name, city, [answer].
+- [One line per participant, with the names already written]
+
+## 2) Notes and resources
+
+-
+
+## 3) Questions for the Program Manager or anyone in the meeting (add them as you think of them)
+
+- Name (optional), question.
+
+## 4) Please complete our anonymous survey so we can improve this kick-off meeting (~3 minutes)
+
+[LINK TO THE FEEDBACK FORM]
+```
+
+For the introduction question, earlier cohorts asked "who is your mentor or mentee". In the 2026-2027 cohort the kick-off happened before the pairs were introduced, so the question was "one thing that excites you about the program". Write the names of all participants in the document beforehand, so each person only adds their answer.
+
 
 ### Kick-off checklist {#sec-tpl-kickoff-checklist}
 
@@ -147,6 +218,33 @@ During the meeting:
 After the meeting:
 
 - [ ] Share the materials and the recording.
+
+## Information for the website and the blog post {#sec-tpl-profile-form}
+
+*Used in:* @sec-onboarding and @sec-communications. An Airtable form that every selected Champion and mentor fills in after accepting, linked from the acceptance letters (@sec-tpl-acceptance-mentor, @sec-tpl-acceptance-champion). The answers are stored in the *SelectedApplicantsData* table (@sec-infrastructure) and used for the program website, the blog post introducing the cohort (@sec-tpl-comm-intro-posts) and the author profile on the rOpenSci website.
+
+**Introduction text of the form**
+
+> Welcome to the rOpenSci Champions Program! We will use this information to introduce you on the program website and in the blog post about the new cohort. Your name, affiliation, short bio and picture will be public. Your email addresses and phone number are only for the program team, to contact you during the program.
+
+**Questions**
+
+| Question | Type | Instructions for participants |
+|---|---|---|
+| Full name | Text | As you want it to appear on the website and the blog post |
+| Cohort | Choose from a list | |
+| Affiliation | Text | Your institution, organization or company. Leave it empty if you prefer not to share it |
+| Short bio for the blog post | Long text | Write it **in the first person**, as you would introduce yourself: where you live, your background, what you do now, the project you will work on in the program and what you expect from it |
+| Picture | Attachment | A picture of you that we can publish |
+| Primary email | Email | The address we will use for all the program communications |
+| Second email | Email | Optional, in case the first one fails |
+| Phone | Text | Optional, with the country code |
+
+::: callout-tip
+Asking for the bio in the first person, with a list of what to include, made the texts more consistent and reduced the time needed to edit them and to have them reviewed by mentors and Champions before publication (@sec-evolution).
+:::
+
+After the form, the Program Manager tracks three onboarding steps for each person in the same table: added to the program website, joined the Slack channel, and author profile created on the rOpenSci website (@sec-tpl-kickoff-checklist).
 
 ## Introducing each mentor and Champion {#sec-tpl-intro-pair}
 
@@ -172,9 +270,3 @@ Thank you both for being part of this community and for investing in growing tog
 Warm regards,
 [NAME]
 ```
-
-::: callout-warning
-## To do
-- Add the form used to collect information for the website and the blog post (fields and instructions, such as writing the bio in first person).
-- Add the slides and other material for the last cohorts.
-:::

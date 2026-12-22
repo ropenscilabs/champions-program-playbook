@@ -47,25 +47,59 @@ Reviewers can add notes about the R packages or code in the repository.
 
 *Used in:* @sec-selection. Step 7.
 
-Dimensions used in the 2026-2027 call:
+Rubric of the 2026-2027 call, translated from Spanish. Reviewers score seven dimensions from the open questions and the profile of the applicant; one more is filled in automatically from the answers to the form. The maximum total is 28 points.
 
-| Dimension | Counted in the adjusted total |
-|---|---|
-| Experience | Yes |
-| Repositories | Yes |
-| Outreach | Yes |
-| Project | Yes |
-| Teamwork | Yes |
-| Motivation | Yes |
-| Health | No: low agreement and unclear definition |
-| Availability | No: low agreement; treat it as a conversation about feasibility and support |
+**Dimensions scored by the reviewer**
+
+| Dimension | What the reviewer reads | Score | What it means |
+|---|---|---|---|
+| Community | Affiliation and communities (`affiliation`, `communities`) | 3 | Is part of communities of practice related to research software or STEM that focus on systematically excluded groups |
+| | | 2 | Is part of communities of practice and has an active or leading role |
+| | | 1 | Self-identifies as a member of communities of practice |
+| | | 0 | Does not belong to any community of practice related to STEM, R or research software engineering |
+| Repositories | GitHub or GitLab profile and repositories (`git`, `pkgRepo`) | 3 | Has repositories that are R packages on CRAN or in rOpenSci peer review |
+| | | 2 | Has repositories that are R packages |
+| | | 1 | Has an account and some repositories with R code: we can see that they know how to work with Git and code in R |
+| | | 0 | Has no account, or the account has few repositories or little activity: we cannot be sure they know how to use Git |
+| Project (new package or peer review) | Project description, up to 400 words (`projectDescription`) | 3 | The project is very clear and realistic, given their experience and the program calendar |
+| | | 2 | The idea is somewhat clear, but ambitious given their experience and the calendar |
+| | | 1 | The idea is unclear or unrealistic given their experience and the calendar |
+| Project (reviewer track) | Project description (`projectDescription`) | 3 | The topics they can review are within the scope of rOpenSci, and their experience fits the role |
+| | | 2 | The topics are within the scope of rOpenSci, but their experience does not fit the role yet |
+| | | 1 | The topics are not within the scope of rOpenSci |
+| Motivation | Why would you like to be part of the program? (`motivationWhy`) | 3 | Shows a strong will to learn and to get more involved in the rOpenSci community |
+| | | 2 | Shows a moderate will to learn and to get involved |
+| | | 1 | Shows little or no will to learn and to get involved |
+| Outreach | How do you expect your role to inform or support your institution, organization or community? (`motivationLocal`) | 3 | Describes a clear plan to share what they learn with their institution, organization or community |
+| | | 2 | Describes a plan to share what they learn |
+| | | 1 | Has no plan to share what they learn |
+| Teamwork | What are the three most important things to do or keep in mind when participating in a community like rOpenSci? (`motivationCommunity`) | 3 | Clearly describes three values or behaviors related to respect, inclusion, listening, working openly, and giving and receiving feedback |
+| | | 2 | Describes three such values or behaviors |
+| | | 1 | Does not describe three such values or behaviors |
+| Availability | How does your current work situation give you the flexibility to meet the responsibilities of the program? (`motivationTime`) | 3 | Can dedicate the time needed to complete the project with the support of the program |
+| | | 2 | May need some flexibility for other professional obligations, but can take part in almost all activities |
+| | | 1 | Has many other obligations that will make completing the project a challenge |
+| Health | Is the project related to health, medicine or bioinformatics? (`projectDescription`) | 3 | Yes, directly |
+| | | 2 | Not directly, but it has a relation or an application |
+| | | 1 | No relation |
+
+Health was a priority topic of the funder in that call (@sec-recruitment). All dimensions, including Health and Availability, counted towards the total used in the selection. The agreement analysis done after the review showed that these two dimensions were the hardest to score consistently. For the next calls, consider redefining them or leaving them out of the total, and treating availability as a conversation about feasibility and support (@sec-rubric-design).
+
+**Dimension filled in from the application form**
+
+*Experience* comes from the answer about experience developing R packages (`pkgDevelopment`), and the score depends on the track the applicant chose:
+
+| Answer in the form | New package | Package to peer review | Reviewer |
+|---|---|---|---|
+| Has never developed an R package | 4 | 0 | 0 |
+| Has not developed a package, but contributes to one or more | 3 | 1 | 1 |
+| Has developed a package not submitted to CRAN | 2 | 3 | 2 |
+| Has developed a package published on CRAN | 2 | 3 | 3 |
+| Has developed a package that went through rOpenSci peer review | 1 | 2 | 4 |
+
+The scale is inverted for the new package track: the program gives priority to people who have not developed a package yet, because they are the ones who benefit most from the training. For the peer review track, it favors people who have a package that could be submitted but has not been reviewed yet: a package that already went through rOpenSci peer review scores less, because its author already knows the process; for the reviewer track, people with more experience.
 
 How to design and review the rubric is in @sec-rubric-design.
-
-::: callout-warning
-## To do
-- For each dimension, add its purpose and limits, the scale, what each score means and examples.
-:::
 
 ## Review spreadsheet {#sec-tpl-review-sheet}
 
@@ -94,7 +128,22 @@ Columns of the scoring template for mentors:
 | Other positive elements | Reviewer | Strengths that the rubric does not capture |
 | Feedback | Reviewer | Feedback that can be shared with the applicant |
 
-The Champions workbook has the same structure, with one column per dimension of the Champions rubric. Since the third cohort, reviewers can also read the applications in Airtable views (@sec-evolution).
+The Champions workbook of the 2026-2027 call had the same four sheets, in Spanish. Its instructions asked each reviewer to review 15 applications by a given date, and explained that the feedback is used when the decision is communicated to the applicant. Columns of its scoring template:
+
+| Column | Filled by | Content |
+|---|---|---|
+| Name, Reviewer | Program Manager | Application and reviewer |
+| Community, Repositories, Project, Motivation, Outreach, Teamwork, Availability, Health | Reviewer | Score for each dimension (@sec-tpl-rubric-champions) |
+| Experience | Formula | Score from the application form, depending on the track |
+| Total | Formula | Sum of all dimensions |
+| Project type | Formula | Track chosen by the applicant |
+| Other positive elements | Reviewer | Strengths that the rubric does not capture |
+| Notes | Reviewer | Reasons for the scores |
+| Reject | Reviewer | The application does not meet the basic criteria |
+| Potential mentor match | Reviewer | Mentors who could be a good match for the project |
+| Feedback | Reviewer | Feedback that can be shared with the applicant (@sec-tpl-champion-not-selected) |
+
+Since the third cohort, reviewers can also read the applications in Airtable views (@sec-evolution).
 
 ## Reviewer assignment and agreement analysis {#sec-tpl-agreement-analysis}
 

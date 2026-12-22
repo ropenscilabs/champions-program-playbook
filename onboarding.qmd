@@ -39,7 +39,7 @@ The community manager update the Champions Program webpage with the picture, aff
 
 The CM create a draft of the author profile of each mentor and the [blog post introducing them](https://ropensci.org/blog/2023/11/29/champions-program-mentors-2023/).  Mentors are invited to review this information before publication.   
 
-Mentors' information use for create this content was share by mentors using an Airtable form. 
+Mentors share the information for this content using an Airtable form (@sec-tpl-profile-form).
 
 #### Mentor training and orientation meeting
 

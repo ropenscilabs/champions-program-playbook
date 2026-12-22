@@ -14,11 +14,13 @@ The very last full cohort and mentor meeting provides an opportunity for Champio
 
 The meeting is mandatory for Champions but optional for mentors. The agenda for the meeting is:
 
--   Program manager recap in all the work done and what are the next step. 15 minutes. Slides: [rOpenSci Champions Program - Wrapup](https://docs.google.com/presentation/d/1tukcGlzDZ2iqwqco-sQZVUEK5gAVAbkbFrLKL58cvAg/edit?usp=sharing) 
+-   Program manager recap in all the work done and what are the next step. 15 minutes. Slides: [rOpenSci Champions Program - Wrapup](https://docs.google.com/presentation/d/1tukcGlzDZ2iqwqco-sQZVUEK5gAVAbkbFrLKL58cvAg/edit?usp=sharing). The structure of the slides is in @sec-tpl-wrapup-slides.
 
 -   A Q&A session  - 10 minute: there were questions related with the process to .
 
 -   Activity: rOpenSci: Final Reflections - 30 minutes.
+
+Add a reminder to the shared document of the meeting with the links to the anonymous exit surveys for Champions and for mentors, and the deadline to answer them.
 
 #### Final Reflections Activity
 
@@ -42,7 +44,9 @@ Champions and mentors who complete the program receive a certificate of particip
 
 ### Public closing event
 
-Champions present their projects to the community in a public event, such as a Community Call. It celebrates their work and gives visibility to the projects. How we support and communicate projects is described in @sec-projects-outreach and @sec-communications.
+Champions present their projects to the community in a public event, such as a Community Call. It celebrates their work and gives visibility to the projects. For the 2025-2026 cohort, the closing event was the Community Call *Más Allá del Código* (Beyond the Code), in Spanish.
+
+Since that cohort, Champions present in a lightning talk format: about 5 minutes each, with at most five slides, followed by questions. Send Champions the presentation guide a few weeks before the event (@sec-tpl-closing-talks), and plan more than one event if the cohort is large, so that each event has 3 or 4 presentations. How we support and communicate projects is described in @sec-projects-outreach and @sec-communications.
 
 ### After the program
 
