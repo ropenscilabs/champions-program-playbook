@@ -59,6 +59,37 @@ After you've added your own reflections, review each other's posts and add comme
 
 The wrap-up slides used in the final meeting are linked in @sec-offboarding.
 
+## Closing event presentation guide {#sec-tpl-closing-talks}
+
+*Used in:* @sec-offboarding. Send it to Champions before the public closing event. First used with the 2025-2026 cohort, in Spanish; the version below is in English.
+
+> **Quick guide: presenting your experience (5 minutes)**
+>
+> To make sure everyone has enough time and the session keeps a good pace, we will use a lightning talk format.
+>
+> **Time (6 minutes per person)**
+>
+> - 5.5 minutes: your presentation.
+> - 0.5 minutes: change to the next speaker.
+>
+> **Structure (at most 5 slides)**
+>
+> 1. **Your project and the problem (1 min).** Type of project (new package, improving a package, peer review) and the name of the package. What need or technical problem does it solve, and for which community?
+> 2. **The technical result (1.5 min).** Something visual: a screenshot, a GIF, representative code in action, or a peer review issue. Key milestone: what was the most interesting, challenging or complex thing you achieved or reviewed?
+> 3. **Outreach and impact (1 min).** How did you share it (blog post, workshop, social media, meetup, documentation)? What feedback, use or learning did you get from the community?
+> 4. **Lessons learned and opportunities (1 min).** Key technical or soft skills you developed. Achievements and new opportunities: scholarships for conferences, invitations to collaborate, new connections.
+> 5. **Closing and resources (1 min).** Link to the repository (GitHub or GitLab), the documentation, and your contact information or social media.
+
+**How the online event runs**
+
+- **Code of Conduct.** The event follows the rOpenSci Code of Conduct.
+- **Agenda.**
+  - Opening (2 minutes): welcome, Code of Conduct, introduction of the cohort, how the event works, link to the shared document for questions, and notice that the event is recorded.
+  - Presentations (30 to 40 minutes): 3 or 4 presentations of 5 minutes, with 1 minute between them.
+  - Questions and closing (15 to 20 minutes): questions selected from the shared document, acknowledgements and formal closing.
+- **Time.** The Program Manager moderates. At 4 minutes they give a visual signal, and at 5.5 minutes they ask the speaker to close.
+- **Questions.** As in every Community Call, a shared document collects comments, questions, answers and notes. The Program Manager copies interesting questions from the chat to the document, and each speaker can answer there before or after their presentation. After the presentations, the Program Manager moderates the questions. The document stays available, read-only, on the rOpenSci website after the event.
+
 ## Certificate of participation {#sec-tpl-certificate}
 
 *Used in:* @sec-offboarding.
