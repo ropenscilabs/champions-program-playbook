@@ -190,6 +190,34 @@ Share the recording only in the private channel and by email: all the material i
 
 Each workshop in the [Champions curriculum](https://champions-curriculum.ropensci.org) has its own shared notes. Copy them from the workshop's chapter to create the collaborative note-taking document for the session (step 1 of @sec-tpl-session-checklist). Check with Champions that the tool is accessible for them; [pad.riseup.net](https://pad.riseup.net) is an alternative to Google Docs.
 
+## Training materials spreadsheet {#sec-tpl-training-tracker}
+
+*Used in:* @sec-training. A spreadsheet shared only with the participants of the cohort. Create it before the first session and add each recording after the session (step 13 of @sec-tpl-session-checklist).
+
+| Column | Content |
+|---|---|
+| Name | Name of the workshop or meeting |
+| Instructor | Who teaches the session |
+| Materials | Link to the slides or the workshop website, or to the curriculum |
+| Recording | Link to the recording (internal, never public) |
+| Passcode | Passcode of the recording, when the platform requires one |
+| Shared notes | Link to the collaborative notes document of the session (@sec-tpl-session-notes) |
+| Session | Number of the session, in teaching order |
+| Date and time | Date, start and end time, with the time zone |
+
+Example rows from the 2026-2027 cohort, without the internal links:
+
+| Name | Instructor | Materials | Recording | Session | Date and time |
+|---|---|---|---|---|---|
+| ¡Código hermoso, porque lo valemos! (code style) | Maëlle Salmon | Workshop slides | [internal] | 3 | 5 May 2026, 09:00 to 10:00 UTC-3 |
+| Desarrollo de paquetes avanzado | Maëlle Salmon | [Workshop website](https://desarrollo-paquetes-avanzado-2026.netlify.app/) | [internal] | 7 | 7 July 2026, 09:00 to 11:00 UTC-3 |
+| Cómo contribuir a proyectos y comunidades abiertas | Yanina Bellini Saibene | [Workshop website](https://yabellini.github.io/osscontribuir/) | [internal] | 8 | 18 August 2026, 09:00 to 11:00 UTC-3 |
+| Champions kick-off, option A and option B | Yanina Bellini Saibene | Slides (@sec-tpl-kickoff-champion) | | 0 | 28 April 2026, 09:00 and 19:00 UTC-3 |
+
+::: callout-tip
+Write the time zone next to every time, and offer meetings that are not recorded twice, at different times of the day. In the 2026-2027 cohort the kick-off and the cohort meetings had two options, one in the morning and one in the evening (UTC-3).
+:::
+
 ## Session feedback survey {#sec-tpl-session-feedback}
 
 *Used in:* @sec-training and @sec-evaluation. Share the link in the chat during the last 5 minutes of every training session, and after kick-off and cohort meetings. The same form works for all of them: the first question says which meeting the answer is about. Before each cohort, update the form, for example to add the cohort.
