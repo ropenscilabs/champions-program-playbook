@@ -15,7 +15,7 @@ The book has three parts and a set of appendices:
 
 - **Part I. The program**: what the program is, the roles needed to run it, the annual calendar and how the program evolved since 2022.
 - **Part II. Running a cohort**: one chapter per phase, in the order they happen, from planning to evaluation. Each chapter explains what to do, when, who does it and why. It also links to templates, tools and examples.
-- **Part III. Cross-cutting topics**: communications, infrastructure, administration, and inclusion, languages and accessibility.
+- **Part III. Cross-cutting topics**: communications, infrastructure, administration and accessibility.
 - **Appendices**: templates, examples and scripts. Chapters point to them as, for example, "Section D.1", and each template says in which chapter it is used.
 
 The content of the workshops is in the [Champions Program curriculum](https://champions-curriculum.ropensci.org), and the guidance for mentors is in the [Mentor Guidelines](https://ropensci-org.github.io/champions-mentor-guidelines/). [The Champions Program website](https://champions-program.ropensci.org) also list paticipants and their projects as programs numbers.
@@ -64,4 +64,4 @@ The long-term evaluation is developed as part of Yanina Bellini Saibene's 2027 [
 
 The first internal draft of this playbook was developed with the [Center for Scientific Collaboration and Community Engagement (CSCCE).](https://www.cscce.org) We thanks _Lou Woodley_, _Camille Santistevan_, and _Maya Sanghvi_ for their support in designing the overall program.
 
-Thank you to every Champion, mentor, instructor and reviewer. The program changed with each cohort thanks to your work and your feedback.
+Thank you to every [Champion, mentor, instructor and reviewer](). The program changed with each cohort thanks to your work and your feedback.
