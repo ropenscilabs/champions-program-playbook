@@ -41,6 +41,14 @@ This configuration is a good mix between flexibility in the timing of training a
 
 Each training session follows a checklist for the day before, the hour before, the session itself and the follow-up. The full checklist and the list of materials shared after each session are in @sec-tpl-session-checklist.
 
+### Sharing the training materials
+
+During the training, the Program Manager keeps one spreadsheet with all the sessions of the cohort, shared only with Champions and mentors (@sec-tpl-training-tracker). Each row is a session, with its instructor, date and time, links to the materials and the shared notes, and the recording. The same sheet lists the other meetings of the cohort (kick-offs, mentor training, office hours and cohort meetings), so it also works as the calendar of the cohort.
+
+Recordings are internal: they are only for participants who could not attend, or who want to review a session. They are never published. In the 2025-2026 cohort the recordings were video files in the cohort folder on Google Drive; in the 2026-2027 cohort they were Zoom cloud recordings with a passcode.
+
+As the materials move to the [Champions curriculum](https://champions-curriculum.ropensci.org), the spreadsheet becomes simpler: the materials column links to the curriculum, and only the dates, the shared notes and the recordings change from cohort to cohort.
+
 ## After the training
 
 Cohort meetings, office hours and coworking sessions are described in @sec-mentoring. Support for Champions' outreach activities is in @sec-projects-outreach.
