@@ -6,13 +6,69 @@ Agendas and activities for the cohort meetings (@sec-mentoring) and the final me
 
 *Used in:* @sec-mentoring.
 
-* First Cohort meeting: Project Presentations. Champions give 5 min presentations of their projects (package review or development) and receive feedback.
+Each cohort meeting lasts about 90 minutes. When the cohort spans many time zones, offer it twice, on different days or at different times.
+
+* First Cohort meeting: Project Presentations. Champions give 5 min presentations of their projects (package review or development) and receive feedback. In the latest cohorts the meeting also includes a team-building activity and an invitation to volunteer as a reviewer for rOpenSci software peer review.
 
 * Second Cohort meeting: Project Reflections. Champions will be invited to share takeaways from their projects with the cohort.	
 
 *	Third Cohort meeting: Reflections on events.	Champions will be invited to share their ideas for their outreach activity and takeaways from their events with the cohort.	
 
 * Fourth Cohort meeting: Reflections on program. Champions will be invited to share takeaways from the program with the cohort and start to define future roles for Champions.
+
+Examples of slides: [first cohort meeting 2023-2024](https://docs.google.com/presentation/d/1qowYwaGSV1txfErrCgcQ67DbFvdy8jBbwuD66u6AlYk/).
+
+### Shared document for cohort meetings {#sec-tpl-cohort-notes}
+
+The first cohort meeting uses a shared document where Champions write about their projects before or during the meeting. Other Champions and mentors can then answer questions in the document, and Champions get help with concrete problems (for example, how to write a function that accepts unquoted variable names).
+
+```markdown
+# rOpenSci Champions Program [YEARS]: Cohort meeting [NUMBER]
+
+## Useful links
+
+- Slides: [LINK]
+- Form to volunteer as a reviewer for rOpenSci software peer review: [LINK]
+
+## Attendees
+
+Please add your name below.
+
+-
+
+## One truth, one lie (10 minutes)
+
+Find your name on the list and write one truth and one lie about yourself
+(5 minutes). When you are done, read what others wrote and mark which you think
+is the truth and which is the lie: write "truth" or "lie", or add +1 to an
+existing guess (5 minutes).
+
+- [Name]
+  a.
+  b.
+
+## Champions projects
+
+Add a short paragraph next to your name about your project and your progress so
+far. If you face a challenge or an obstacle, tell us: someone in the cohort may
+be able to help. Add links to the repository, the website or slides.
+
+- [Name]:
+
+## Do you have other ideas to work together?
+
+Write them here!
+
+-
+```
+
+### Middle of the program: progress and next steps
+
+The second cohort meeting of 2024 combined three blocks: project progress, outreach plans, and a summary of what the cohort had done (training, project development and outreach), with a reminder to answer the training feedback survey. The next steps shared with Champions were:
+
+- **About your project:** share it with your cohort, write a blog post or tech note, and present it at the public closing event (@sec-offboarding).
+- **About your outreach activity:** tell the Program Manager before it happens, share it with your cohort, and share pictures, materials, results and links afterwards (@sec-projects-outreach).
+- **For the last cohort meeting:** bring a last update of your activities, complete the administrative tasks (@sec-administration) and think about how you want to continue being involved in rOpenSci.
 
 ## Mentors cohort meetings {#sec-tpl-mentors-cohort-meetings}
 
@@ -42,6 +98,19 @@ The shared document starts with useful links: the slides of the meeting, the ins
 2. What would you like to try or improve in the second half of the program?
 3. What additional support would help you as a mentor?
 4. Do you have questions or comments?
+
+## Wrap-up slides for the final meeting {#sec-tpl-wrapup-slides}
+
+*Used in:* @sec-offboarding. Structure of the [2023-2024 wrap-up slides](https://docs.google.com/presentation/d/1BuLP_0_-1xWzZA_oDhd4y-fw6HBkfoB3RoD_OkrfGvU/), presented by the Program Manager in the first 15 minutes of the final meeting:
+
+1. **What we have done:** number of training sessions, program meetings (kick-offs and cohort meetings), mentoring meetings and optional co-working sessions.
+2. **Projects:** one line per Champion with the name of their package or review.
+3. **Other activities:** pictures and links of the outreach activities, talks, blog posts and scholarships of the cohort.
+4. **Next steps for the program, based on your feedback:** what will change in the next cohort. In 2024, for example: a Git and GitHub track at the start of the training, more hands-on code review workshops, better training on organizing events, cohorts focused on one region to reduce time zone problems, clearer examples and templates for the outreach activity, and more activities for Champions and mentors to interact.
+5. **Next cohorts:** what comes after this cohort.
+6. **Next steps for Champions:** finish the outreach activities, finish the first version of the package or the reviews, plan a blog post about the package and the journey, and think about how to stay involved.
+7. **Evaluation:** the anonymous exit survey, with its deadline, and the dates of the interviews with Champions and mentors (@sec-evaluation).
+8. **Activity:** instructions and link to the Final Reflections document (@sec-tpl-final-reflections).
 
 ## Final Reflections activity {#sec-tpl-final-reflections}
 
