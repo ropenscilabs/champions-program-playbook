@@ -16,6 +16,8 @@ The tools and spaces used to run the program and to communicate with participant
 
   rOpenSci staff members are in all the channels to provide support and share information.
 
+* **Shared calendar**: a Google Calendar with all the events of the cohort (training sessions, kick-off and cohort meetings, mentors meetings), created in advance by the Program Manager with the Zoom link in each event. Participants add it to their own calendars, so date changes reach everyone.
+
 * **Google Drive**: the Google drive contain:
 
   * a folder for each champion with their application and other material the champion will generate as part of their work on the program.
@@ -184,9 +186,3 @@ Lessons from four calls:
 ## Scripts
 
 Scripts that create the cohort project in GitHub and assign reviewers to applications are described in @sec-app-scripts.
-
-::: callout-warning
-## To do
-- Shared calendar.
-- Communications.
-:::
