@@ -270,8 +270,26 @@ Application clinics:
 
 At the clinics, the Program Manager answers questions and helps applicants complete the application form.
 
+## Testimonial videos {#sec-tpl-rec-testimonials}
+
+*Used in:* @sec-recruitment.
+
+Short clips, of 1 to 3 minutes, in Spanish, where Champions and mentors of previous cohorts talk about their experience. They were cut from the Community Calls about the program (@sec-tpl-rec-events) and published on the rOpenSci Vimeo account. Share them on social media and in personal invitations while the call is open: a short testimonial reaches people who would not watch a one-hour recording.
+
+| Video | Role | Length |
+|---|---|---|
+| [César Aybar Camacho](https://vimeo.com/1160233787) | Champion | 3 min |
+| [Luis D. Verde Arregoitia](https://vimeo.com/1160232952) | Mentor | 2 min |
+| [Erick Navarro Delgado](https://vimeo.com/1160231637) | Champion | 3 min |
+| [Diana García Cortes](https://vimeo.com/1160230339) | Champion | 3 min |
+| [Andrea Gomez Vargas](https://vimeo.com/1160229509) | Champion | 2 min |
+| [Francisco Cardozo](https://vimeo.com/1160220470) | Mentor | 1 min |
+
+::: callout-tip
+When you plan the Community Call, tell the panelists that short clips of their answers will be published, and ask each person to answer one question in two or three minutes: what the program meant for them and why others should apply.
+:::
+
 ::: callout-warning
 ## To do
 - Add a clean list and draft text for the communication channels (it was an internal document for the 2022-23 call).
-- Add the champions and mentors testimonials as videos.
 :::
