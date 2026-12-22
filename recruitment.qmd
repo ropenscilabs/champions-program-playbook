@@ -6,12 +6,7 @@ The recruitment process for Champions and mentors should begin at least four mon
 
 Each call receives many applications (for example, 98 Champions and 28 mentor applications in 2023), so this process can take a significant amount of time. The numbers for every cohort are in @sec-evolution.
 
-::: callout-warning
-## To do
-- Change the map for the full data application for all the cohorts.
-:::
-
-![](images/applications-map.jpg){fig-alt="World map with a colored scales representing the number of applications. America is almost all colored with the maximun number of applications, followed by Europe, Oceania, Africa and Asia."}
+![Applications to the Champions Program by country, all cohorts (2022-2027). The legend, "Solicitudes", shows the number of applications](images/applications-map.png){fig-alt="World map colored by the number of applications to the Champions Program from each country, on a scale from 1 to more than 30. Argentina has the most applications, followed by the United States and Mexico, and then Brazil, Colombia, Peru, Chile, Canada and Australia. Most of Latin America is colored. Europe, India, Nigeria and Kenya have between 3 and 10 applications. Several countries in Africa and Asia have one or two, and many countries, especially in Africa and Central Asia, have none."}
 
 To ensure a broad range of applications from people across the world, we strive to offer information about the program in different languages. Applications are written in the working language of the cohort: English for the first two cohorts and Spanish for the Latin American cohorts.
 
@@ -133,7 +128,7 @@ The community manager should plan two live sessions to support potential applica
 The Community Call is a place where applicants can ask specific questions about the application process. 
 The call will involve former Champions and mentors sharing their experiences and providing advice on how to apply.
 
-Recordings of previous Community Calls are listed in @sec-tpl-rec-events.
+Recordings of previous Community Calls are listed in @sec-tpl-rec-events, and short testimonial clips cut from them are in @sec-tpl-rec-testimonials.
 
 ::: callout-tip
 ## First Community Call
