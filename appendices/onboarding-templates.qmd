@@ -37,6 +37,10 @@ Emails, the pledge and meeting materials for the onboarding described in @sec-on
 
 *Used in:* @sec-onboarding.
 
+* [Kickoff mentor meeting 2026-2027](https://docs.google.com/presentation/d/1Gs4Hd_J8WeZnLHUY6fWdsLgEl9HrwJs1lLlrhc_4SiY/), in Spanish
+
+* [Kickoff mentor meeting 2025-2026](https://docs.google.com/presentation/d/13Q00bgJQUuOIn4BE7bSS-aqaUcGi7vcLt3oSgynI5uU/), in Spanish
+
 * [Kickoff mentor meeting 2023-2024 Slides](https://docs.google.com/presentation/d/1E9SAS_uYOyz9dm6bDsPB6b3pgtQTHCONbLi1WRB1ClE/)
 
 * [Kickoff mentor and Champions meeting 2022-2023](https://docs.google.com/presentation/d/1K4HDAvxk3MkKN2DCr_oYSx1lE73fDI8Ri1Bxo8z83ow/)
@@ -123,9 +127,76 @@ The training materials are published in the [Champions curriculum](https://champ
 
 *Used in:* @sec-onboarding.
 
+- [Champions kick-off 2026-2027](https://docs.google.com/presentation/d/1JUvI7eAS9GEq2F9Lp7rmwCxAqjeRhBKh5b9UFY4P2Mg/), in Spanish. Offered twice on the same day (28 April 2026), at 09:00 and 19:00 UTC-3, so that Champions in all time zones could attend.
+
+- [Champions kick-off 2025-2026](https://docs.google.com/presentation/d/1dDAR6_0jadUjAjlypc44hGwKxwX1Xnz8auKwOK1ss6g/), in Spanish
+
+- [Champions kick-off 2023-2024](https://docs.google.com/presentation/d/1e88-9AvJQExJlDnj8RkNDSaFLM4bBamtb36eJ08g1kc/)
+
 - [Slides Champion Program KickOff 2022-2023](https://docs.google.com/presentation/d/1K4HDAvxk3MkKN2DCr_oYSx1lE73fDI8Ri1Bxo8z83ow/)
 
-- Template Shared Notes - KickOff 2022-2023 *(clean template to be added)*
+### Agenda
+
+The agenda has been the same since the first cohort:
+
+1. Welcome by the Program Manager.
+2. Introduction to the program.
+3. Everyone introduces themselves.
+4. Logistics of the program: calendar, training, mentoring, tools.
+5. Time to chat in breakout rooms.
+6. Questions and answers.
+7. Anonymous feedback survey (3 minutes, @sec-tpl-session-feedback).
+
+### Shared notes template {#sec-tpl-kickoff-notes}
+
+A shared document for the kick-off meeting, used with small changes in all cohorts. Share the link in the chat at the start of the meeting.
+
+```markdown
+# rOpenSci Champions Program [YEARS]: Kick-off meeting
+
+This document is a place for collaborative note-taking and for adding your
+questions during the meeting. This meeting will be recorded and the recording
+will be shared with other resources on the Slack channel and by email.
+
+## Resources
+
+- Slides: [LINK]
+- Shared calendar: [LINK]
+- Code of Conduct: https://ropensci.org/code-of-conduct/
+- Program website: https://champions-program.ropensci.org/
+- The program on the rOpenSci website: https://ropensci.org/champions/
+- rOpenSci development guide: https://devguide.ropensci.org/
+- rOpenSci contributing guide: https://contributing.ropensci.org/
+
+## Agenda
+
+1. Welcome.
+2. Introduction to the program.
+3. Everyone introduces themselves.
+4. Logistics of the program.
+5. Time to chat in breakout rooms.
+6. Questions and answers.
+
+## 1) While we start, add next to your name the city you are connecting from and [QUESTION] (~5 minutes)
+
+- Name, city, [answer].
+- [One line per participant, with the names already written]
+
+## 2) Notes and resources
+
+-
+
+## 3) Questions for the Program Manager or anyone in the meeting (add them as you think of them)
+
+- Name (optional), question.
+
+## 4) Please complete our anonymous survey so we can improve this kick-off meeting (~3 minutes)
+
+[LINK TO THE FEEDBACK FORM]
+```
+
+For the introduction question, earlier cohorts asked "who is your mentor or mentee". In the 2026-2027 cohort the kick-off happened before the pairs were introduced, so the question was "one thing that excites you about the program". Write the names of all participants in the document beforehand, so each person only adds their answer.
+
 
 ### Kick-off checklist {#sec-tpl-kickoff-checklist}
 
@@ -199,8 +270,3 @@ Thank you both for being part of this community and for investing in growing tog
 Warm regards,
 [NAME]
 ```
-
-::: callout-warning
-## To do
-- Add the slides and other material for the last cohorts.
-:::
