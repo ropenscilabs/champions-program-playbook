@@ -32,7 +32,7 @@ For the second cohort the rOpenSci staff team was responsible for selecting ment
 
 In the second cohort, the rubric had six dimensions: core values, community involvement, project proposal, knowledge sharing, technical skill and motivation. The team measured agreement between reviewers with Cohen's kappa and adjusted the scoring scale when agreement was low, from 0.48 to 0.53 ([blog post](https://ropensci.org/blog/2024/04/18/champions-program-2024/)).
 
-In the 2026-2027 cohort, 79 of the 81 Champions applications passed the first check, and 12 reviewers gave two independent reviews to each one. The team measured agreement for each dimension of the rubric with ordinal Krippendorff's alpha and adjusted scores for each reviewer's severity with a mixed-effects model. Two dimensions with low agreement, health and availability, no longer counted towards the total.
+In the 2026-2027 cohort, 79 of the 81 Champions applications passed the first check, and 12 reviewers gave two independent reviews to each one. The team measured agreement for each dimension of the rubric with ordinal Krippendorff's alpha and adjusted scores for each reviewer's severity with a mixed-effects model. This analysis was done after the selection, which used all the dimensions. It showed that two dimensions, health and availability, had low agreement between reviewers.
 
 In the first cohort we shared a spreadsheet with the rubric and the full application the reviewer need to review, but that format can be hard to read, so in the second cohort we also provide a document in PDF format of each application when reviewers requested. 
 
