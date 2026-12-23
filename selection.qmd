@@ -123,7 +123,3 @@ We send two versions of the email to applicants who were not selected: one for m
 
 Templates for acceptance, rejection and status-update emails are in @sec-tpl-selection-emails.
 
-::: callout-warning
-## To do
-- Link the 2026 blog post on what the rubric does not yet know how to ask, once it is published.
-:::

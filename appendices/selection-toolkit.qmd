@@ -151,10 +151,7 @@ Since the third cohort, reviewers can also read the applications in Airtable vie
 
 Reviewers are assigned with `assign_reviewers.R` (@sec-app-scripts).
 
-::: callout-warning
-## To do
-- Add the agreement analysis script (ordinal Krippendorff's alpha and mixed-effects model), without participant data.
-:::
+The agreement analysis (ordinal Krippendorff's alpha and a mixed-effects model) is also conducted with R.
 
 ## Reviewer calibration guide {#sec-tpl-calibration}
 
