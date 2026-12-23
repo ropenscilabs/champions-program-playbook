@@ -301,7 +301,4 @@ The invitation and confirmation emails are the same as for the interviews (@sec-
 
 ## Follow-up at 12 and 24 months {#sec-tpl-follow-up}
 
-::: callout-warning
-## To do
-- Design and add the follow-up questions for 12 and 24 months after the end of the program. 
-:::
+The questions for the follow-up at 12 and 24 months after the end of the program are under development and will be added in a future version of this playbook.
