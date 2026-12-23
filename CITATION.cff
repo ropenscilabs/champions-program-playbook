@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this playbook, please cite it as below."
+title: "rOpenSci Champions Program Playbook"
+type: software
+version: "1.0.0"
+date-released: "2026-12-23"
+license: CC-BY-NC-4.0
+authors:
+  - family-names: "Bellini Saibene"
+    given-names: "Yanina"
+repository-code: "https://github.com/ropenscilabs/champions-program-playbook"
+url: "https://ropenscilabs.github.io/champions-program-playbook/"
+abstract: >-
+  This playbook describes how rOpenSci runs the Champions Program: a
+  12-month program of training, mentoring and project development for
+  people from historically and systematically excluded groups who want to
+  contribute to rOpenSci and the broader open source, research software
+  and open science communities.
+keywords:
+  - rOpenSci
+  - mentoring
+  - community
+  - open source
+  - open science
+  - research software
+preferred-citation:
+  type: book
+  title: "rOpenSci Champions Program Playbook"
+  authors:
+    - family-names: "Bellini Saibene"
+      given-names: "Yanina"
+  publisher:
+    name: "rOpenSci"
+  year: 2026
+  url: "https://github.com/ropenscilabs/champions-program-playbook"
