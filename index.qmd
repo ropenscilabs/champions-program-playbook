@@ -20,7 +20,6 @@ The book has three parts and a set of appendices:
 
 The content of the workshops is in the [Champions Program curriculum](https://champions-curriculum.ropensci.org), and the guidance for mentors is in the [Mentor Guidelines](https://ropensci-org.github.io/champions-mentor-guidelines/). [The Champions Program website](https://champions-program.ropensci.org) also list paticipants and their projects as programs numbers.
 
-Boxes marked **To do** show content that is still missing. Tips share advice from previous cohorts.
 
 ## License
 
@@ -42,12 +41,6 @@ Bellini Saibene, Y., ..., .... (2026). *rOpenSci Champions Program Playbook*. rO
 }
 ```
 
-::: callout-warning
-## To do
-- Add the DOI (for example, from Zenodo) and the URL of the published site.
-- Confirm the list of authors.
-:::
-
 ## How to contribute
 
 To report a problem or suggest a change, open an issue in the [GitHub repository](https://github.com/ropenscilabs/champions-program-playbook). Pull requests are welcome. All contributions follow the [rOpenSci Code of Conduct](https://ropensci.org/code-of-conduct/).
@@ -58,10 +51,10 @@ If you use or adapt this playbook, or learn something from it, we would love to 
 
 The Chan Zuckerberg Initiative funded the four cohorts of the Champions Program. 
 
-The update of the Champions curriculum, this playbook and the new program website was done as part of Yanina Bellini Saibene's 2026 Sovereign Tech Fellowship, from the Sovereign Tech Agency with the support and contribution of  _Maëlle Salmon_.
+The update of the Champions curriculum, this playbook and the new program website was done as part of Yanina Bellini Saibene's 2026 [Sovereign Tech Fellowship](https://www.sovereign.tech/programs/fellowship), from the Sovereign Tech Agency with the support and contribution of  _Maëlle Salmon_ and _Steffi LaZerte_.
 
-The long-term evaluation is developed as part of Yanina Bellini Saibene's 2027 [Institute of Research Software Fellowship](https://www.software.ac.uk).
+The long-term evaluation is developed as part of Yanina Bellini Saibene's 2027 [Institute of Research Software Fellowship](https://www.software.ac.uk) with the support and contribution of _Francisco Cardozo_.
 
-The first internal draft of this playbook was developed with the [Center for Scientific Collaboration and Community Engagement (CSCCE).](https://www.cscce.org) We thanks _Lou Woodley_, _Camille Santistevan_, and _Maya Sanghvi_ for their support in designing the overall program.
+The first internal draft of this playbook was developed with the [Center for Scientific Collaboration and Community Engagement (CSCCE).](https://www.cscce.org) We thanks _Lou Woodley_, _Camille Santistevan_, and _Maya Sanghvi_ from CSCCE, for their support in designing the overall program.
 
 Thank you to every [Champion, mentor, instructor and reviewer](). The program changed with each cohort thanks to your work and your feedback.
