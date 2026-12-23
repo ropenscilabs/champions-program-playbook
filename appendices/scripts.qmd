@@ -7,6 +7,7 @@ These scripts automate repetitive parts of running a cohort. The code and full d
 | `github_projects/gh_project_manager.R` | Creates a GitHub Project v2 for a cohort, with every program task as an issue (labels and milestones included). Downloads a cohort's issues to reuse them in the next one. | All chapters |
 | `github_projects/issues-cp.csv` | The task list for a cohort: 124 issues in 10 milestones, based on the 2026-2027 cohort. Base for the next cohort. | All chapters |
 | `assign_reviewers/assign_reviewers.R` | Randomly assigns two independent reviewers to each application, with balanced workload, conflicts of interest and a connected reviewer network. | @sec-selection |
+| `onboarding_issues/onboarding_issues.R` | Invites participants to the private onboarding repository, creates one onboarding issue per person from the issue templates, and removes their access at the end of the cohort. | @sec-onboarding |
 | `send_emails/send_emails.R` | Sends personalized emails in bulk from Markdown templates, through Gmail. Includes example templates and a made-up contact list. | @sec-recruitment, @sec-selection, @sec-communications |
 
 **Never commit data about participants.** Use application IDs instead of names and keep links to internal forms as placeholders.
@@ -26,3 +27,12 @@ These scripts automate repetitive parts of running a cohort. The code and full d
 
 The sender and the Google credentials are read from environment variables, so they are never stored in the code. See `scripts/README.md` for the setup.
 
+## Onboarding issues
+
+1. Create a private repository for the cohort's onboarding, separate from the repository with the cohort tasks, and copy `onboarding_issues/ISSUE_TEMPLATE/` to `.github/ISSUE_TEMPLATE/` in it.
+2. Prepare the list of people, outside the repository, with one row per person: `role` (`champion`, `mentor`, `instructor` or `reviewer`), `name`, `gh_user` and the columns the template uses, such as `mentor_gh_user` or `kickoff_date`. `example-people.csv` shows the format with made-up people.
+3. Invite them with `invite_participants()` and wait until they accept: GitHub does not let you assign an issue to someone without access to the repository.
+4. Create the issues with `create_onboarding_issues()`. Preview them first: every function has `dry_run = TRUE` by default.
+5. At the end of the cohort, remove their access with `remove_participants()`.
+
+The templates are in @sec-tpl-onboarding-issues.

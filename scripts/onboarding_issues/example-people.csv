@@ -1,0 +1,5 @@
+role,name,gh_user,mentor_gh_user,review_deadline,kickoff_date,training_date,workshop,workshop_date,materials_deadline,n_applications
+champion,Ana Example,ana-example,mentor-example,,April 28,,,,,
+mentor,Mentor Example,mentor-example,,March 20,April 21,April 30,,,,
+instructor,Instructor Example,instructor-example,,,,,Code review,June 10,May 27,
+reviewer,Reviewer Example,reviewer-example,,March 20,,,,,,12
