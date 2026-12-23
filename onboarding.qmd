@@ -99,6 +99,10 @@ Kick-off meeting materials are in @sec-tpl-kickoff-champion.
 For accessibility reason Google docs are not always the best option to share notes. We use ,https://pad.riseup.net> as an alternative to share document and collaborative note taking. 
 :::
 
+### Onboarding issues
+
+After the acceptance email, each Champion, mentor, instructor and application reviewer gets an onboarding issue on GitHub, with what the program team will do and what the person needs to do. The issues are in a private repository used only for onboarding, separate from the repository with the cohort tasks, so participants do not get access to the program's internal tasks. The templates and the instructions are in @sec-tpl-onboarding-issues.
+
 ### Champion and mentor 1-on-1 meetings
 
 After onboarding, mentors and Champions start their monthly one-on-one meetings. They are described in @sec-mentoring.

@@ -9,6 +9,7 @@ described in **Appendix K. Scripts and automation** of the playbook.
 | [`github_projects/`](#cohort-task-list-with-github-projects) | `issues-cp.csv` | The task list for a cohort: 124 issues in 10 milestones, based on the 2026-2027 cohort. Base for the next cohort. | All chapters in Part II |
 | [`github_projects/`](#cohort-task-list-with-github-projects) | `issues_template.csv` | A short example of the CSV format. | Appendix K |
 | [`assign_reviewers/`](#assigning-reviewers-to-applications) | `assign_reviewers.R` | Randomly assigns two independent reviewers to each application, with balanced workload, conflicts of interest and a connected reviewer network. | Selection and matching |
+| [`onboarding_issues/`](#onboarding-issues) | `onboarding_issues.R`, `ISSUE_TEMPLATE/` | Creates one onboarding issue per Champion, mentor, instructor or reviewer in a private onboarding repository, from GitHub issue templates. | Onboarding |
 | [`send_emails/`](#sending-personalized-emails) | `send_emails.R` | Sends personalized emails in bulk from Markdown templates, through Gmail. | Recruitment; Selection and matching; Communications |
 
 > TODO: turn these scripts into an R package.
@@ -31,6 +32,7 @@ and keep real reviewer lists and assignments in the private cohort folder.
   - [Requirements](#requirements-1)
   - [Templates](#templates)
   - [Workflow](#workflow)
+- [Onboarding issues](#onboarding-issues): one onboarding issue per person, in a private repository.
 
 ## Cohort task list with GitHub Projects
 
@@ -259,3 +261,76 @@ personal data. Include in every invitation a way to ask not to receive more
 emails.
 
 [Back to contents](#contents)
+
+## Onboarding issues
+
+`onboarding_issues/` has GitHub issue templates to onboard each Champion,
+mentor, instructor and application reviewer, and functions to create one
+issue per person from a table. The templates are also in the onboarding
+templates appendix of the playbook.
+
+Use a **private repository only for onboarding**, one per cohort, separate
+from the repository with the cohort tasks: everyone invited to a repository
+can see all its issues. Never ask for personal information in the issues.
+
+### Requirements
+
+```r
+install.packages(c("gh", "cli", "purrr", "tibble", "yaml", "readr"))
+```
+
+A GitHub token with the `repo` scope (`gitcreds::gitcreds_set()`), from an
+account with admin access to the onboarding repository (needed to invite
+people).
+
+### Templates
+
+| File | For |
+|---|---|
+| `ISSUE_TEMPLATE/champion.md` | Champions |
+| `ISSUE_TEMPLATE/mentor.md` | Mentors |
+| `ISSUE_TEMPLATE/instructor.md` | Instructors of a workshop |
+| `ISSUE_TEMPLATE/reviewer.md` | Application reviewers |
+| `ISSUE_TEMPLATE/config.yml` | Turns off blank issues in the repository |
+
+Copy the folder to `.github/ISSUE_TEMPLATE/` in the onboarding repository
+to use them from the "New issue" menu. The words between curly braces, such
+as `{name}` or `{kickoff_date}`, are replaced by `create_onboarding_issues()`,
+or by hand when you create an issue from the menu. `{cohort}`, `{year}` and
+`{pm_gh_user}` are arguments of the function; the rest are columns of the
+table of people.
+
+### Functions
+
+| Function | What it does |
+|---|---|
+| `invite_participants()` | Invites each person to the repository. With `permission = "push"` (default) they can tick the boxes in their issue; with `"pull"` they can only comment. |
+| `create_onboarding_issues()` | Creates one issue per person from the template of their `role`, fills in the placeholders and assigns it to the person. Skips people who have not accepted the invitation yet. Stops if a placeholder has no value. |
+| `remove_participants()` | Removes access at the end of the cohort, and cancels invitations never accepted. |
+
+All of them have `dry_run = TRUE` by default: they show what they would do
+without changing anything.
+
+### Workflow
+
+```r
+source("onboarding_issues/onboarding_issues.R")
+
+# A table with one row per person, kept outside the repository.
+# example-people.csv shows the columns with made-up people.
+people <- readr::read_csv("people.csv", col_types = readr::cols(.default = "c"))
+
+# 1. Invite people, and wait until they accept
+invite_participants(people, "<OWNER>", "champions-onboarding-2027-2028", dry_run = FALSE)
+
+# 2. Preview and then create the issues
+create_onboarding_issues(people, "<OWNER>", "champions-onboarding-2027-2028",
+                         cohort = "2027-2028", year = "2028",
+                         pm_gh_user = "<PM_GH_USER>")
+create_onboarding_issues(people, "<OWNER>", "champions-onboarding-2027-2028",
+                         cohort = "2027-2028", year = "2028",
+                         pm_gh_user = "<PM_GH_USER>", dry_run = FALSE)
+
+# 3. At the end of the cohort
+remove_participants(people, "<OWNER>", "champions-onboarding-2027-2028", dry_run = FALSE)
+```
