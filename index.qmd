@@ -18,18 +18,18 @@ The book has three parts and a set of appendices:
 - **Part III. Cross-cutting topics**: communications, infrastructure, administration and accessibility.
 - **Appendices**: templates, examples and scripts. Chapters point to them as, for example, "Section D.1", and each template says in which chapter it is used.
 
-The content of the workshops is in the [Champions Program curriculum](https://champions-curriculum.ropensci.org), and the guidance for mentors is in the [Mentor Guidelines](https://ropensci-org.github.io/champions-mentor-guidelines/). [The Champions Program website](https://champions-program.ropensci.org) also list paticipants and their projects as programs numbers.
+The content of the workshops is in the [Champions Program curriculum](https://champions-curriculum.ropensci.org), and the guidance for mentors is in the [Mentor Guidelines](https://ropensci-org.github.io/champions-mentor-guidelines/). [The Champions Program website](https://champions-program.ropensci.org) also lists participants, their projects and the program in numbers.
 
 
 ## License
 
-This work is licensed under a [Creative Commons Attribution-NonCommercial-ShareAlike 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en) License.
+This work is licensed under a [Creative Commons Attribution-NonCommercial 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.en) License.
 
 The materials of the [Champions curriculum](https://champions-curriculum.ropensci.org) have their own license, CC BY 4.0.
 
 ## How to cite this work
 
-Bellini Saibene, Y., ..., .... (2026). *rOpenSci Champions Program Playbook*. rOpenSci. <https://github.com/ropenscilabs/champions-program-playbook>
+Bellini Saibene, Y. (2026). *rOpenSci Champions Program Playbook*. rOpenSci. <https://github.com/ropenscilabs/champions-program-playbook>
 
 ```bibtex
 @book{ropensci_champions_playbook_2026,
@@ -55,6 +55,6 @@ The update of the Champions curriculum, this playbook and the new program websit
 
 The long-term evaluation is developed as part of Yanina Bellini Saibene's 2027 [Institute of Research Software Fellowship](https://www.software.ac.uk) with the support and contribution of _Francisco Cardozo_.
 
-The first internal draft of this playbook was developed with the [Center for Scientific Collaboration and Community Engagement (CSCCE).](https://www.cscce.org) We thanks _Lou Woodley_, _Camille Santistevan_, and _Maya Sanghvi_ from CSCCE, for their support in designing the overall program.
+The first internal draft of this playbook was developed with the [Center for Scientific Collaboration and Community Engagement (CSCCE).](https://www.cscce.org) We thank _Lou Woodley_, _Camille Santistevan_, and _Maya Sanghvi_ from CSCCE, for their support in designing the overall program.
 
-Thank you to every [Champion, mentor, instructor and reviewer](). The program changed with each cohort thanks to your work and your feedback.
+Thank you to every [Champion, mentor, instructor and reviewer](https://ropensci.org/champions/). The program changed with each cohort thanks to your work and your feedback.
