@@ -5,8 +5,7 @@ project:
 book:
   title: "rOpenSci Champions Program Playbook"
   author: "Yanina Bellini Saibene"
-  editor: "Steffi LaZerte"
-  date: "2026-12-12"
+  date: "2026-12-23"
   repo-url: https://github.com/ropenscilabs/champions-program-playbook
   repo-actions: [edit, issue]
   chapters:
