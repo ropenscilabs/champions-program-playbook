@@ -86,7 +86,7 @@ One of the goals of this program was to ensure that all participants gained new 
 :::
 
 ::: callout-note
-    [**How to contribute to base R**](https://ropensci.org/events/2023-05-18-how-to-contribute-base-r/) 1-hour workshop with a walk-through of how to contribute to base R. It included how to contribute to a bug, confirm a bug, diagnose a bug, and propose a fix to code/documentation hosted by R Foundation member Heather Turner for the first cohort.
+[How to contribute to base R](https://ropensci.org/events/2023-05-18-how-to-contribute-base-r/) 1-hour workshop with a walk-through of how to contribute to base R. It included how to contribute to a bug, confirm a bug, diagnose a bug, and propose a fix to code/documentation hosted by R Foundation member Heather Turner for the first cohort.
 :::
 
 #### Community Track
