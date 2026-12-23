@@ -8,7 +8,7 @@ The offboarding is an opportunity to officially close the participation in the C
 
 The stipend payment process is described in @sec-administration.
 
-### Final meeting 
+### Final meeting
 
 The very last full cohort and mentor meeting provides an opportunity for Champions to reflect on their projects and progress, offer thanks to each other and their mentors, and talk about next steps.
 
@@ -16,7 +16,7 @@ The meeting is mandatory for Champions but optional for mentors. The agenda for 
 
 -   Program manager recap in all the work done and what are the next step. 15 minutes. Slides: [rOpenSci Champions Program - Wrapup](https://docs.google.com/presentation/d/1tukcGlzDZ2iqwqco-sQZVUEK5gAVAbkbFrLKL58cvAg/edit?usp=sharing). The structure of the slides is in @sec-tpl-wrapup-slides.
 
--   A Q&A session  - 10 minute: there were questions related with the process to .
+-   A Q&A session - 10 minute: there were questions related with the process to continue participating in rOpenSci and next open call for other cohorts.
 
 -   Activity: rOpenSci: Final Reflections - 30 minutes.
 
