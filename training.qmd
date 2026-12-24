@@ -16,6 +16,8 @@ While the Community Manager has led and helped organize many of the training ses
 
 The content of every workshop, with slides, exercises and notes for instructors, is in the [Champions curriculum](https://champions-curriculum.ropensci.org), in Spanish, Portuguese and English. Version 4.0 has two-hour sessions in five areas:
 
+![Champions Program elements](images/concept-maps/training-topics.png){fig-alt="'}
+
 | Area | Workshops | Sessions |
 |---|---|---|
 | [Mentoring](https://champions-curriculum.ropensci.org/mentoring/mentors.html) | Mentor training and orientation | 1 (mentors) |
