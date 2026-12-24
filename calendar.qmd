@@ -2,6 +2,8 @@
 
 A cohort takes about a year and a half from planning to the end of the program: about 2 months of planning, 1 month with the call open, about 3 months of selection, and 12 months of program, followed by evaluation and follow-ups at 12 and 24 months.
 
+![Champions Program elements](images/concept-maps/02-cycle.png){fig-alt=""}
+
 ## Phases
 
 | Phase | When | Duration | Chapter |
